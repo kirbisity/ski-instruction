@@ -1,0 +1,26 @@
+title: {en: "Skiing on one ski", zh: "单脚滑行"}
+about: {en: "Learn to balance and turn on just one ski.", zh: "只用一块雪板，练习平衡和转弯。"}
+before: {en: "Carve well on two skis first. Take a ski off only when the lifting steps feel easy on both legs. Wear a helmet, go slowly, and use a gentle, smooth, quiet run.", zh: "先用两块雪板滑好刻滑。两条腿都能轻松完成抬板练习后，才可以脱掉一块雪板。戴好头盔，慢慢滑，选一条平整、人少的缓坡。"}
+steps:
+  - {en: "Press your shin into the boot and keep your hands in front.", zh: "小腿贴住雪鞋前侧，双手放在身前。", src: [V2, V3]}
+  - {en: "Lift the old outside ski as you change edges.", zh: "换刃时，抬起原来的外侧板。", src: [V1]}
+  - {en: "Next, stay on the old outside ski to start a turn.", zh: "接着，踩住原来的外侧板进入新弯。", src: [V1]}
+  - {en: "Keep one ski lifted for a whole run.", zh: "整条雪道都抬着一块雪板滑。", src: [V1]}
+  - {en: "Take one ski off and make slow, sliding turns.", zh: "脱掉一块雪板，慢慢搓雪转弯。", src: [V1]}
+feel: {en: "You make a full set of turns, and the free foot never touches.", zh: "完成一组转弯，抬起的脚一次也没碰雪。"}
+mistakes:
+  - see: {en: "You lean in and fall.", zh: "身体往弯里倒，摔倒了。"}
+    fix: {en: "Slow down and practise with both skis on.", zh: "放慢速度，穿着两块雪板练。"}
+  - see: {en: "You cannot tip the ski onto its edge.", zh: "雪板立不起刃。"}
+    fix: {en: "Pull your foot back under your hip.", zh: "把脚收回到髋部下方。"}
+  - see: {en: "Your free foot keeps touching down.", zh: "抬起的脚老是碰到雪。"}
+    fix: {en: "Hold it closer to the other boot.", zh: "让它更靠近另一只雪鞋。"}
+watch:
+  - {video: "AUNRxszvXxs", start: 304, see: {en: "Free ski level, just off the snow", zh: "抬起的雪板保持水平，刚离开雪面"}}
+  - {video: "AUNRxszvXxs", start: 148, see: {en: "Upper body out over the ski", zh: "上身移到雪板上方"}}
+  - {video: "6ZRIP2wlU5A", start: 56, see: {en: "Hands in front, shin on the boot", zh: "双手在前，小腿贴住雪鞋"}}
+  - {video: "6ZRIP2wlU5A", start: 243, see: {en: "Bent leg, with the ski brushing the snow", zh: "腿弯曲，雪板搓着雪滑"}}
+sources:
+  V1: {video: "AUNRxszvXxs"}
+  V2: {video: "MTwo0Ij3GSs"}
+  V3: {video: "6ZRIP2wlU5A"}

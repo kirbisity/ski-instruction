@@ -1,0 +1,28 @@
+title: {en: "Rotary", zh: "旋转"}
+about: {en: "Rotary means turning your skis with your legs, not your shoulders.", zh: "旋转就是用腿转动雪板，不是用肩膀。"}
+before: {en: "Learn on a gentle, quiet, groomed run and look uphill first. Go steep only with a helmet, when you can side-slip and stop both ways, with no rocks, trees or cliffs below.", zh: "先在人少的机压缓坡上学，出发前先看山上。去陡坡必须戴头盔，左右两个方向都能横滑降、都能停下，而且下方没有石头、树和悬崖。"}
+steps:
+  - {en: "Bend your ankles, knees and hips.", zh: "脚踝、膝盖和髋部都弯一点。", src: [V2]}
+  - {en: "Let your skis go flatter so they can turn.", zh: "雪板放平一些，才容易转动。", src: [V4, I]}
+  - {en: "Turn your thighs from the hips, and let your feet follow.", zh: "从髋部转动大腿，双脚跟着转。", src: [V3, V4]}
+  - {en: "Keep your chest quiet, facing downhill in short turns.", zh: "胸口保持稳定，转小弯时朝向山下。", src: [V3, V4]}
+  - {en: "Turn both skis together, and turn them slower for longer turns.", zh: "双板一起转，转大弯时转得慢一点。", src: [V2]}
+feel: {en: "Your legs turn under you while your chest stays quiet.", zh: "双腿在身体下方转，胸口很稳。"}
+mistakes:
+  - see: {en: "Your shoulders swing first.", zh: "肩膀先甩过去。"}
+    fix: {en: "Hold your chest still and turn your legs under it.", zh: "胸口不动，让双腿在下面转。"}
+  - see: {en: "Your turns are sharp, like the letter Z.", zh: "弯很尖，像字母 Z。"}
+    fix: {en: "Spread the turning over the whole turn.", zh: "把转动分散到整个弯里。"}
+  - see: {en: "One ski turns after the other.", zh: "雪板一只先转，另一只后转。"}
+    fix: {en: "Let both skis go flat at the same time.", zh: "让双板同时放平。"}
+watch:
+  - {video: "lw6zuBo5nCo", start: 610, see: {en: "Skis turn under a steady body", zh: "雪板在转，身体保持稳定"}}
+  - {video: "lw6zuBo5nCo", start: 611, see: {en: "Skis sideways, chest still facing downhill", zh: "雪板横过来，胸口还朝山下"}}
+  - {video: "W65ySVTs7Xs", start: 70, see: {en: "Compare the chest line with the ski line", zh: "对比胸口和雪板的方向"}}
+sources:
+  V1: {video: "oarJhhg25W8"}
+  V2: {video: "qa52l0Uw9ks"}
+  V3: {video: "lw6zuBo5nCo"}
+  V4: {video: "_BoHnTFZHL0"}
+  V5: {video: "W65ySVTs7Xs"}
+  D1: {name: "Alpine Skiing Technical Skills Performance Guide", url: "https://thesnowpros.org/wp-content/uploads/2025/01/alpine-ski-performance_guide-jan24.pdf"}

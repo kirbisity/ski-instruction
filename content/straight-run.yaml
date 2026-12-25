@@ -1,0 +1,24 @@
+title: {en: "Straight run", zh: "直滑降"}
+about: {en: "Slide straight down a gentle slope and stay balanced.", zh: "在缓坡上直着往下滑，保持平衡。"}
+before: {en: "Wear a helmet. Start a few metres up a very gentle, empty slope. Check that it goes flat or uphill at the bottom, because you have no brake.", zh: "戴好头盔。找一个很缓、没有人的坡，往上走几米就出发。先确认坡底是平地或上坡，因为直滑降没有刹车。"}
+steps:
+  - {en: "Stand on flat skis, side by side, about as wide as your hips.", zh: "双板放平、平行，大约和髋部一样宽。", src: [V1, V2]}
+  - {en: "Bend your ankles so your shins lean on the boot fronts.", zh: "屈脚踝，让小腿靠住雪鞋前侧。", src: [V1]}
+  - {en: "Hold your arms forward and out to the side.", zh: "双臂向前、向两侧打开。", src: [V1]}
+  - {en: "Look where you are going, not at your skis.", zh: "看你要去的地方，不要看雪板。", src: [V2]}
+  - {en: "Push off gently with your poles and let your skis run.", zh: "用雪杖轻轻一推，让雪板自己滑。", src: [V2]}
+feel: {en: "You glide quietly with the same weight on both feet.", zh: "滑得很稳，两只脚承重一样多。"}
+mistakes:
+  - see: {en: "You look at your ski tips and fall.", zh: "盯着板头看，结果摔倒。"}
+    fix: {en: "Look at a point down the hill.", zh: "看着山下的一个点。"}
+  - see: {en: "You jab your poles in to stop.", zh: "用雪杖戳雪来刹车。"}
+    fix: {en: "Leave your poles alone and let the flat snow stop you.", zh: "别用雪杖刹车，让平地把你停下来。"}
+  - see: {en: "You sit back and your skis run away.", zh: "身体后坐，雪板往前跑。"}
+    fix: {en: "Press your shins forward and keep your hips over your feet.", zh: "小腿往前压，髋部保持在双脚上方。"}
+watch:
+  - {video: "_2zESNSSckA", start: 141, see: {en: "Skis side by side, hands forward and wide", zh: "双板平行，双手在前并打开"}}
+  - {video: "_2zESNSSckA", start: 146, see: {en: "Soft legs, eyes looking downhill", zh: "双腿放松，眼睛看山下"}}
+  - {video: "_2zESNSSckA", start: 55, see: {en: "Ski flat, shin leaning forward", zh: "雪板放平，小腿往前靠"}}
+sources:
+  V1: {video: "n-UBie4Ioqo"}
+  V2: {video: "_2zESNSSckA"}

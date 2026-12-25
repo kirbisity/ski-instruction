@@ -1,0 +1,25 @@
+title: {en: "J-turns", zh: "J型弯"}
+about: {en: "Make one clean turn, then coast uphill until you stop.", zh: "干净地转一个弯，再向山上滑到停下。"}
+steps:
+  - {en: "Look uphill before every start.", zh: "每次出发前，先看山上有没有人。", src: [V1, V2]}
+  - {en: "Start by skiing across the hill for a short, shallow turn.", zh: "先斜滑降，再做一个又短又浅的弯。", src: [V1]}
+  - {en: "Roll your ankles to tip your skis.", zh: "转动脚踝，让雪板立起来。", src: [V1]}
+  - {en: "Bend your inside leg and keep your outside leg long.", zh: "内侧腿弯曲，外侧腿保持伸长。", src: [V1]}
+  - {en: "Keep tipping more until you coast uphill and stop.", zh: "不断加大立刃角度，直到滑向山上并停下。", src: [V1, V2]}
+feel: {en: "The turn gets tighter, and you leave two clean, thin lines.", zh: "弯越转越小，留下两条干净的细线。"}
+mistakes:
+  - see: {en: "The start of your track is smeared.", zh: "弯刚开始时，雪痕就糊了。"}
+    fix: {en: "Slow down, tip your skis, and wait.", zh: "慢一点，倾斜雪板，然后等它转。"}
+  - see: {en: "The turn stops getting tighter.", zh: "弯转到一半，不再变小。"}
+    fix: {en: "Keep bending your inside leg.", zh: "内侧腿继续弯。"}
+  - see: {en: "Both of your knees bend.", zh: "两个膝盖都弯了。"}
+    fix: {en: "Bend only the inside leg.", zh: "只弯内侧腿。"}
+watch:
+  - {video: "iK4ECXkwqMY", start: 607, see: {en: "Skis parallel, with the inside leg bent deeply", zh: "雪板平行，内侧腿弯得很深"}}
+  - {video: "iK4ECXkwqMY", start: 176, see: {en: "Outside leg long, inside leg folded", zh: "外侧腿伸长，内侧腿收起"}}
+  - {video: "iK4ECXkwqMY", start: 186, see: {en: "Inside foot slides under the hip", zh: "内侧脚滑到髋部下方"}}
+  - {video: "iK4ECXkwqMY", start: 341, see: {en: "Mistake: skis twist sideways and smear the snow", zh: "错误：雪板横着扭，把雪搓开"}}
+sources:
+  V1: {video: "iK4ECXkwqMY"}
+  V2: {video: "6B6icv_HX84"}
+  V3: {video: "copZoFMLW50"}

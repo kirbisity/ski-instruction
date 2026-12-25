@@ -1,0 +1,25 @@
+title: {en: "Hockey stop", zh: "冰球刹"}
+about: {en: "Turn both skis sideways and stop fast.", zh: "双板同时横过来，快速停下。"}
+steps:
+  - {en: "Slide slowly with your hands forward and shins on the boot fronts.", zh: "慢慢滑，双手在前，小腿贴住雪鞋前侧。", src: [V1, V2, I]}
+  - {en: "Rise a little so your skis go flat.", zh: "身体稍微站高，让雪板放平。", src: [V2]}
+  - {en: "Turn both feet sideways and keep your chest facing downhill.", zh: "双脚一起转成横向，胸口保持朝山下。", src: [V2]}
+  - {en: "Sink down and tip your legs into the hill.", zh: "身体往下蹲，双腿往山上倾。", src: [V2]}
+  - {en: "Press the edges into the snow until you stop.", zh: "用板刃压住雪，直到停下。", src: [V1]}
+feel: {en: "Both skis spray snow evenly and you come to a full stop.", zh: "双板扬起的雪很均匀，人也完全停住。"}
+mistakes:
+  - see: {en: "Your skis shoot out from under you.", zh: "雪板从脚下冲出去。"}
+    fix: {en: "Press your shins into the boot fronts.", zh: "小腿压住雪鞋前侧。"}
+  - see: {en: "You keep sliding and never stop.", zh: "一直滑，停不下来。"}
+    fix: {en: "Tip your knees and ankles more into the hill.", zh: "膝盖和脚踝再往山上多倾一点。"}
+  - see: {en: "Your whole body swings round.", zh: "整个身体都跟着转。"}
+    fix: {en: "Keep your arms in front and your chest facing downhill.", zh: "双臂在前，胸口保持朝山下。"}
+watch:
+  - {video: "pKlY8J15g_c", start: 50, see: {en: "Standing taller, skis still point ahead", zh: "身体站高，雪板还朝前"}}
+  - {video: "0e7-mNDgIXw", start: 59, see: {en: "Skis across, chest still facing downhill", zh: "雪板横过来，胸口还朝山下"}}
+  - {video: "pKlY8J15g_c", start: 57, see: {en: "Sinking down as the snow flies", zh: "身体下蹲，雪开始飞起来"}}
+  - {video: "pKlY8J15g_c", start: 97, see: {en: "Legs tipped uphill, upper body upright", zh: "双腿往山上倾，上身直立"}}
+sources:
+  V1: {video: "DQxHQUF8P04"}
+  V2: {video: "0e7-mNDgIXw"}
+  V3: {video: "pKlY8J15g_c"}

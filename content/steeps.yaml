@@ -1,0 +1,26 @@
+title: {en: "Steep slopes", zh: "陡坡"}
+about: {en: "Make short, finished turns to stay in control on steep slopes.", zh: "在陡坡上，用短而完整的转弯控制速度。"}
+before: {en: "Master short turns and side slips first, in a helmet. Never ski icy steeps, or above rocks, trees or drops. Outside controlled runs, you need avalanche training, gear, partners and a forecast, or a guide.", zh: "先练好小弯和横滑降，戴好头盔。绝不要滑结冰的陡坡，也不要滑下方有石头、树或断崖的坡。离开有管控的雪道，必须受过雪崩培训，带好装备，有同伴，看过雪崩预报，或者跟着向导。"}
+steps:
+  - {en: "Keep your body at a right angle to the slope.", zh: "身体与坡面保持垂直。", src: [V1]}
+  - {en: "Keep both hands in front of your hips.", zh: "双手始终在髋部前面。", src: [V1]}
+  - {en: "Plant your pole lower down the hill than usual.", zh: "点杖的位置，比平时更靠山下。", src: [V1]}
+  - {en: "Move your hips downhill until your skis go flat.", zh: "髋部移向山下，直到雪板放平。", src: [V2, V3]}
+  - {en: "Turn your skis, then stand firmly on the new outside ski.", zh: "转动雪板，然后稳稳站在新的外侧板上。", src: [V2, V3]}
+feel: {en: "Every turn ends on a firm edge, with your speed under control.", zh: "每个弯结束时板刃都站得很稳，速度可控。"}
+mistakes:
+  - see: {en: "Your skis run away and your thighs burn.", zh: "雪板往前冲，大腿发酸。"}
+    fix: {en: "Stop leaning back and reach your pole downhill.", zh: "别往后靠，雪杖伸向山下。"}
+  - see: {en: "You spin around and end up backward.", zh: "身体转过头，变成倒着滑。"}
+    fix: {en: "Keep your uphill hand in front of you.", zh: "山上侧的手保持在身前。"}
+  - see: {en: "You freeze and feel unsure.", zh: "不敢动，心里没底。"}
+    fix: {en: "Side slip to easier ground.", zh: "横滑降到更容易的地方。"}
+watch:
+  - {video: "D-obX6CuyyM", start: 163, see: {en: "Pole reaches downhill, chest faces downhill", zh: "雪杖伸向山下，胸口朝向山下"}}
+  - {video: "D-obX6CuyyM", start: 169, see: {en: "Body tips forward with the slope", zh: "身体顺着坡向前倾"}}
+  - {video: "D-obX6CuyyM", start: 181, see: {en: "Body at a right angle to the slope", zh: "身体与坡面垂直"}}
+  - {video: "D-obX6CuyyM", start: 150, see: {en: "Mistake: body leans back from the slope", zh: "错误：身体往后靠，不敢朝山下"}}
+sources:
+  V1: {video: "D-obX6CuyyM"}
+  V2: {video: "KBibkQdbIxw"}
+  V3: {video: "8QJgGWib3KA"}

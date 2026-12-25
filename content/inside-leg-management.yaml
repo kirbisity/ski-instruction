@@ -1,0 +1,24 @@
+title: {en: "Inside leg"}
+about: {en: "Bend and tip your inside leg to make tighter turns.", zh: "内侧腿弯起来、倾进去，弯就能转得更小。"}
+steps:
+  - {en: "Bend your inside leg on purpose as the turn starts.", zh: "入弯时，主动弯内侧腿。", src: [V2, V3]}
+  - {en: "Tip your inside foot toward its little toe.", zh: "内侧脚往小脚趾一侧倾。", src: [V3]}
+  - {en: "Press on the outer side of the boot, not straight down.", zh: "力量压向雪鞋外侧，不要直着往下踩。", src: [V2]}
+  - {en: "Keep your inside knee pointing the same way as the ski.", zh: "内侧膝盖和雪板朝同一个方向。", src: [V2]}
+  - {en: "Let your outside ski hold you up, not your inside foot.", zh: "靠外侧板支撑身体，不要靠内侧脚。", src: [V2]}
+feel: {en: "Your inside leg is busy, but your outside ski holds you up.", zh: "内侧腿一直在工作，但支撑你的是外侧板。"}
+mistakes:
+  - see: {en: "Your hips wobble or drop.", zh: "髋部晃动，或者往下掉。"}
+    fix: {en: "Bend your inside leg with effort, and do not let it flop.", zh: "用力弯内侧腿，不要让它软掉。"}
+  - see: {en: "Your inside knee falls in toward the other leg.", zh: "内侧膝盖往另一条腿倒。"}
+    fix: {en: "Press on the little-toe side of your inside boot.", zh: "压向内侧雪鞋的小脚趾一侧。"}
+  - see: {en: "You sit on your inside foot on steep slopes.", zh: "在陡坡上，身体坐在内侧脚上。"}
+    fix: {en: "Trust your outside ski and keep your shoulders level.", zh: "相信外侧板，肩膀保持水平。"}
+watch:
+  - {video: "Gb7QttJDgrs", start: 64, see: {en: "Inside knee bends much more", zh: "内侧膝盖弯得多很多"}}
+  - {video: "Gb7QttJDgrs", start: 191, see: {en: "Uphill leg bent, uphill ski tipped", zh: "山上腿弯着，山上板倾斜"}}
+  - {video: "Gb7QttJDgrs", start: 212, see: {en: "Between turns: both legs bent the same", zh: "两个弯之间：双腿弯得一样多"}}
+sources:
+  V1: {video: "9VjjfIzDhos"}
+  V2: {video: "HHMm4MNqElo"}
+  V3: {video: "Gb7QttJDgrs"}

@@ -1,0 +1,26 @@
+title: {en: "Rails"}
+about: {en: "Slide sideways along a metal rail with your boots over it.", zh: "雪鞋踩在金属 rail 上方，横着滑过去。"}
+before: {en: "Slide a box fully sideways many times and ski backward easily first. Wear a helmet and start on a short, low, wide, flat tube. Check the end and landing, and go one at a time.", zh: "先在 box 上多次完成完全横着的滑行，并能轻松倒滑。戴好头盔，从短、低、宽、平的 rail 开始。检查尽头和落地处，一次只上一个人。"}
+steps:
+  - {en: "Ride in with enough speed to reach the end.", zh: "速度要够，能一直滑到尽头。", src: [V1]}
+  - {en: "Aim to land a little way along the rail.", zh: "瞄准 rail 上稍微靠前的位置落下。", src: [V1]}
+  - {en: "Jump gently and turn your skis fully across.", zh: "轻轻跳起，雪板转到完全横过来。", src: [V1, V2]}
+  - {en: "Bend your knees and press a little more on the front foot.", zh: "膝盖弯曲，前脚多压一点。", src: [V1, V2]}
+  - {en: "Keep your eyes on the end of the rail.", zh: "眼睛一直看着 rail 的尽头。", src: [V1, V2]}
+feel: {en: "You land softly, stop turning and slide without wobbling.", zh: "轻轻落上去，停止转动，稳稳滑过。"}
+mistakes:
+  - see: {en: "Your feet slip and you fall back.", zh: "脚下打滑，人往后倒。"}
+    fix: {en: "Put more weight on your front foot.", zh: "前脚多放一点重量。"}
+  - see: {en: "You fall off the far side.", zh: "从 rail 的另一侧掉下去。"}
+    fix: {en: "Ride in at a smaller angle and turn less.", zh: "滑入角度小一点，少转一点。"}
+  - see: {en: "You wobble.", zh: "身体摇晃。"}
+    fix: {en: "Bend your knees and look at the end.", zh: "膝盖弯曲，眼睛看尽头。"}
+watch:
+  - {video: "SZWs2l72QSY", start: 148, see: {en: "Almost straight line toward the rail", zh: "几乎直着滑向 rail"}}
+  - {video: "SZWs2l72QSY", start: 150, see: {en: "Skis across, rail under the boots", zh: "雪板横着，rail 在雪鞋下面"}}
+  - {video: "SZWs2l72QSY", start: 267, see: {en: "Wide, bent legs, head toward the end", zh: "双腿分开弯曲，头朝向尽头"}}
+  - {video: "SZWs2l72QSY", start: 225, see: {en: "Mistake: straight legs lose balance", zh: "错误：双腿伸直，容易失去平衡"}}
+sources:
+  V1: {video: "SZWs2l72QSY"}
+  V2: {video: "vVQ-rOjU-kI"}
+  V3: {video: "zPfJ3W1QVQY"}

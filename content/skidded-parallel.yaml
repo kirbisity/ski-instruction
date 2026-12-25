@@ -1,0 +1,25 @@
+title: {en: "Skidded parallel turns"}
+about: {en: "Turn with both skis side by side and let them slide a little.", zh: "双板平行转弯，允许雪板稍微搓雪。"}
+before: {en: "Learn controlled wedge turns first. Start on a gentle, quiet run with a helmet on. Go steep only when you can side-slip and stop both ways, with a clear slope below.", zh: "先学会能控制速度的犁式转弯。戴好头盔，从人少的缓坡开始。左右两个方向都能横滑降、都能停下，而且下方开阔，才可以去陡坡。"}
+steps:
+  - {en: "Stand on your outside ski so your inside ski is free.", zh: "站稳外侧板，内侧板就能自由活动。", src: [V1, V2]}
+  - {en: "Rise a little and let both skis go flat together.", zh: "身体稍微站高，让双板一起放平。", src: [V1, V2]}
+  - {en: "Move your body across your skis and down the hill.", zh: "身体越过雪板，往山下移动。", src: [V2]}
+  - {en: "Turn both skis together and tip them the same way.", zh: "双板一起转，往同一个方向倾。", src: [V1]}
+  - {en: "Bend your legs as the push from the snow grows.", zh: "感觉雪的推力变大时，屈腿缓冲。", src: [V1, V2]}
+feel: {en: "Both skis turn and slide together, and your speed feels under control.", zh: "双板一起转、一起搓雪，速度在你的控制之中。"}
+mistakes:
+  - see: {en: "Your inside ski stays stuck in a wedge.", zh: "内侧板一直停在犁式的位置。"}
+    fix: {en: "Balance on your outside ski.", zh: "重心放在外侧板上。"}
+  - see: {en: "Your skis will not turn.", zh: "雪板转不动。"}
+    fix: {en: "Bring your feet closer and make your skis flatter.", zh: "双脚靠近一点，把雪板放平一点。"}
+  - see: {en: "Your ski tails catch.", zh: "板尾卡住。"}
+    fix: {en: "Move your weight back to the middle.", zh: "重心移回中间。"}
+watch:
+  - {video: "OPHxQ6_AWCY", start: 222, see: {en: "Both lower legs tipped the same way", zh: "两条小腿往同一个方向倾"}}
+  - {video: "S4hioJ4ThJA", start: 80, see: {en: "Flat skis turn under the body", zh: "放平的雪板在身体下方转"}}
+  - {video: "OPHxQ6_AWCY", start: 246, see: {en: "Mistake: hips behind the boots", zh: "错误：髋部在雪鞋后面"}}
+sources:
+  V1: {video: "OPHxQ6_AWCY"}
+  V2: {video: "tyB7Wu_aCq8"}
+  V3: {video: "S4hioJ4ThJA"}

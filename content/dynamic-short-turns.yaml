@@ -1,0 +1,27 @@
+title: {en: "Short turns", zh: "小弯"}
+about: {en: "Make quick, linked turns to control speed in a narrow space.", zh: "在窄的地方，用快速连续的转弯控制速度。"}
+before: {en: "Have solid parallel turns and a hockey stop both ways. Wear a helmet and start slowly on a gentle, open run. Add steeper, narrower or harder snow one at a time.", zh: "先练稳平行转弯，左右两边都会冰球刹。戴好头盔，在开阔的缓坡上慢慢开始。更陡、更窄、更硬的雪，一次只增加一项。"}
+steps:
+  - {en: "Keep your chest and hips facing down the hill.", zh: "胸口和髋部始终朝向山下。", src: [V1, V2]}
+  - {en: "Flatten your skis and start to turn them.", zh: "放平雪板，开始转动。", src: [V4]}
+  - {en: "Move onto the new outside ski early.", zh: "早一点站到新的外侧板上。", src: [V1, V2]}
+  - {en: "Roll your ankles and knees into the hill.", zh: "脚踝和膝盖向山上侧倾。", src: [V1, V2]}
+  - {en: "Stretch your legs out into the next turn.", zh: "双腿向外伸，进入下一个弯。", src: [V2]}
+feel: {en: "Your legs swing side to side while your chest stays calm.", zh: "双腿左右摆动，胸口保持稳定。"}
+mistakes:
+  - see: {en: "Your speed keeps building.", zh: "速度越来越快。"}
+    fix: {en: "Keep your hips and poles facing downhill.", zh: "髋部和雪杖保持朝向山下。"}
+  - see: {en: "Your shoulders start the turn.", zh: "用肩膀带着转弯。"}
+    fix: {en: "Turn only your legs.", zh: "只转双腿。"}
+  - see: {en: "Your skis skid at the top of the turn.", zh: "刚入弯雪板就打滑。"}
+    fix: {en: "Wait for the outside ski to grip.", zh: "等外侧板抓住雪。"}
+watch:
+  - {video: "WTX21DO7Qsc", start: 114, see: {en: "Chest faces downhill while the legs turn", zh: "双腿转动，胸口朝向山下"}}
+  - {video: "WTX21DO7Qsc", start: 298, see: {en: "Legs bend deeply, and snow sprays", zh: "双腿深弯，雪花飞起"}}
+  - {video: "WTX21DO7Qsc", start: 228, see: {en: "Feet turn while the body stays behind", zh: "双脚转动，身体不跟着转"}}
+  - {video: "a9bcuEpg3yM", start: 127, see: {en: "Mistake: rushed turn with no grip", zh: "错误：转得太急，没有抓雪"}}
+sources:
+  V1: {video: "WTX21DO7Qsc"}
+  V2: {video: "NzyaqhzvrI4"}
+  V3: {video: "4R26_ykGQxU"}
+  V4: {video: "a9bcuEpg3yM"}

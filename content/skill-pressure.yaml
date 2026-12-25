@@ -1,0 +1,28 @@
+title: {en: "Pressure", zh: "压力"}
+about: {en: "Pressure is the push between your skis and the snow.", zh: "压力就是雪板和雪之间互相推的力。"}
+steps:
+  - {en: "Stand over the middle with your ankles, knees and hips bent.", zh: "站在雪板中间，脚踝、膝盖和髋部弯着。", src: [V4]}
+  - {en: "Let your outside leg get longer as the turn grows.", zh: "弯越转越深，外侧腿慢慢伸长。", src: [V3]}
+  - {en: "Bend your inside leg so it does not take the weight.", zh: "弯内侧腿，不要让它承重。", src: [V3]}
+  - {en: "Balance on your outside ski instead of pushing down on it.", zh: "在外侧板上保持平衡，不要使劲往下踩。", src: [V6]}
+  - {en: "Soften your outside leg at the end of the turn.", zh: "出弯时，外侧腿放软。", src: [V3]}
+feel: {en: "The push grows under your outside foot, then fades as the turn ends.", zh: "外侧脚下的力越来越大，出弯时慢慢变小。"}
+mistakes:
+  - see: {en: "Your ski tips feel light and your skis run away.", zh: "板头发飘，雪板往前跑。"}
+    fix: {en: "Bend your ankles and come back to the middle.", zh: "弯脚踝，让重心回到中间。"}
+  - see: {en: "Your leg gets tired from pushing.", zh: "腿一直用力蹬，很累。"}
+    fix: {en: "Stand in balance and let the push come to you.", zh: "站稳保持平衡，让力自己过来。"}
+  - see: {en: "Bumps throw you off balance.", zh: "遇到雪包就失去平衡。"}
+    fix: {en: "Bend your legs over the bump, then stretch into the dip.", zh: "上雪包时屈腿，到低处再把腿伸长。"}
+watch:
+  - {video: "lw6zuBo5nCo", start: 93, see: {en: "Both skis tipped and pressing the snow", zh: "双板倾斜，压住雪面"}}
+  - {video: "UcB3Os-EKWw", start: 1013, see: {en: "Long, strong outside leg", zh: "外侧腿伸长，稳稳承重"}}
+  - {video: "W65ySVTs7Xs", start: 470, see: {en: "Knees and hips bend over the bumps", zh: "膝盖和髋部弯曲，吸收雪包"}}
+  - {video: "4IxMvvn-l50", start: 470, see: {en: "Pressing on a tipped ski bends it", zh: "压住倾斜的雪板，它就会弯"}}
+sources:
+  V1: {video: "lw6zuBo5nCo"}
+  V2: {video: "4IxMvvn-l50"}
+  V3: {video: "UcB3Os-EKWw"}
+  V4: {video: "W65ySVTs7Xs"}
+  V5: {video: "oarJhhg25W8"}
+  V6: {video: "RGgF-hQrZqc"}

@@ -1,0 +1,25 @@
+title: {en: "Spin wind-up"}
+about: {en: "Your arms and shoulders start the spin before you leave the snow.", zh: "离开雪面之前，手臂和肩膀先开始转。"}
+before: {en: "Practise standing still first. On a jump, you need easy straight jumps and backward skiing, and 180s before 360s. Wear a helmet, use a small jump, and check the landing and beyond.", zh: "先原地站着练习。上跳台前，要能轻松完成不转体的跳跃和倒滑，先学转体180度，再学转体360度。戴好头盔，选小跳台，检查落地处和前方空间。"}
+steps:
+  - {en: "Ride straight in with your arms in front.", zh: "直着滑进去，双臂放在身前。", src: [V1, V2]}
+  - {en: "Move both hands to the side opposite the spin.", zh: "双手移到转体方向的反侧。", src: [V1]}
+  - {en: "Jump with your legs and swing your arms into the spin.", zh: "双腿起跳，手臂甩向转体方向。", src: [V1]}
+  - {en: "Turn your head and shoulders the same way.", zh: "头和肩膀也转向同一边。", src: [V1]}
+  - {en: "Find the landing early and keep looking at it.", zh: "早点找到落地处，一直看着它。", src: [V1]}
+feel: {en: "Your body is already turning, and you stay upright.", zh: "离开跳台时身体已经在转，而且保持直立。"}
+mistakes:
+  - see: {en: "You tip backward in the air.", zh: "在空中往后仰。"}
+    fix: {en: "Practise the jump alone, then add your arms.", zh: "先单独练起跳，再加上手臂。"}
+  - see: {en: "Your spin stops halfway.", zh: "转到一半停住了。"}
+    fix: {en: "Keep turning your head until you see the landing.", zh: "头继续转，直到看见落地处。"}
+  - see: {en: "An edge catches when you spin on flat snow.", zh: "在平地上转体时板刃卡住。"}
+    fix: {en: "Stay on your uphill edges the whole time.", zh: "全程用靠山上那侧的板刃。"}
+watch:
+  - {video: "X8UjK4toh60", start: 130, see: {en: "Hands move to one side, skis stay straight", zh: "双手移到一侧，雪板保持直线"}}
+  - {video: "X8UjK4toh60", start: 183, see: {en: "Legs long, arms wide, skis together", zh: "双腿伸直，双臂打开，雪板并着"}}
+  - {video: "9IblNN_9P1w", start: 144, see: {en: "Both skis on the same edges", zh: "两块雪板倾向同一侧"}}
+sources:
+  V1: {video: "X8UjK4toh60"}
+  V2: {video: "sGnRUkBalgg"}
+  V3: {video: "9IblNN_9P1w"}

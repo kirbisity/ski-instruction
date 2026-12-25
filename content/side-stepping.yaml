@@ -1,0 +1,24 @@
+title: {en: "Side-stepping", zh: "横向蹬坡"}
+about: {en: "Walk sideways up or down the hill without sliding.", zh: "横着往山上或山下走，雪板不打滑。"}
+before: {en: "Learn on a gentle groomed slope, off to the side. On steep or icy ground, take only a few steps, with a safe, open slope below. If your edges slip, stop and get help.", zh: "先在平缓的机压雪道边上学。在陡坡或冰面上只走几步，下方要开阔安全。如果板刃抓不住雪，就停下来找人帮忙。"}
+steps:
+  - {en: "Put both skis straight across the hill.", zh: "双板横在山坡上，和下坡方向垂直。", src: [V1, V2]}
+  - {en: "Tip your knees and ankles uphill so the uphill edges bite.", zh: "膝盖和脚踝往山上倾，让靠山上的板刃咬住雪。", src: [V1, V2]}
+  - {en: "Stand on the downhill ski and lift the uphill ski a small step.", zh: "站稳山下板，把山上板往上抬一小步。", src: [I]}
+  - {en: "Put it down on its edge and move all your weight onto it.", zh: "板刃先落雪，再把全部重量移过去。", src: [V2]}
+  - {en: "Bring the lower ski up beside it.", zh: "把山下板收上来，放在旁边。", src: [V1]}
+feel: {en: "Your skis cut thin lines in the snow and do not slip.", zh: "雪板在雪上留下细细的线，而且不打滑。"}
+mistakes:
+  - see: {en: "Your skis slide sideways down the hill.", zh: "雪板横着往山下滑。"}
+    fix: {en: "Tip both knees more toward the hill.", zh: "两个膝盖再往山上倾一点。"}
+  - see: {en: "You slip back on every step.", zh: "每走一步都往下滑一点。"}
+    fix: {en: "Move all your weight before you lift the other ski.", zh: "先把重量全部移过去，再抬另一只板。"}
+  - see: {en: "You trip or cross your skis.", zh: "绊倒自己，或者雪板交叉。"}
+    fix: {en: "Take smaller steps.", zh: "步子迈小一点。"}
+watch:
+  - {video: "RbaFneTc2Ks", start: 96, see: {en: "One ski lifted, level with the other", zh: "抬起一只板，和另一只一样平"}}
+  - {video: "n-UBie4Ioqo", start: 209, see: {en: "Skis together across the slope", zh: "双板并排，横在山坡上"}}
+  - {video: "RbaFneTc2Ks", start: 69, see: {en: "Stepping down, with the downhill pole low", zh: "往下走，山下侧的雪杖撑得低"}}
+sources:
+  V1: {video: "n-UBie4Ioqo"}
+  V2: {video: "RbaFneTc2Ks"}

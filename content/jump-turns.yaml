@@ -1,0 +1,26 @@
+title: {en: "Jump turns"}
+about: {en: "Hop your skis around in the air on very steep slopes.", zh: "在很陡的坡上跳起来，在空中转动雪板。"}
+before: {en: "This is for experts. Wear a helmet, have a shop check your bindings, and never go where a fall would not stop. Off marked runs, you need avalanche training, gear, a partner and a forecast.", zh: "这个动作只适合高手。戴好头盔，请雪具店检查固定器，摔倒后停不下来的坡绝对不要去。离开有标记的雪道，必须受过雪崩培训，带好装备，有同伴，并看过雪崩预报。"}
+steps:
+  - {en: "Learn the hop on flat ground, then on an easy slope.", zh: "先在平地学跳，再到缓坡上跳。", src: [V2]}
+  - {en: "Bend your ankles and face your chest downhill.", zh: "脚踝弯曲，胸口朝向山下。", src: [V1, V2]}
+  - {en: "Plant your downhill pole firmly.", zh: "山下侧雪杖用力点稳。", src: [V2]}
+  - {en: "Spring off your uphill leg and turn your legs.", zh: "用山上腿蹬起，双腿转动。", src: [V1, V2]}
+  - {en: "Land on the downhill ski and bend your legs.", zh: "落在山下板上，双腿弯曲缓冲。", src: [V1, V2]}
+feel: {en: "You land softly across the hill, ready to hop again.", zh: "轻轻落下，雪板横在坡上，随时可以再跳。"}
+mistakes:
+  - see: {en: "Your skis slip when you land.", zh: "落地时雪板打滑。"}
+    fix: {en: "Keep your chest downhill and do not lean into the hill.", zh: "胸口朝向山下，不要往山上靠。"}
+  - see: {en: "Your landings are hard and tiring.", zh: "落地很重，也很累。"}
+    fix: {en: "Jump lower and turn less in the air.", zh: "跳低一点，空中少转一点。"}
+  - see: {en: "You bend at the waist to jump.", zh: "弯腰去跳。"}
+    fix: {en: "Jump with your legs.", zh: "用双腿跳。"}
+watch:
+  - {video: "v7CSfYcb9_s", start: 226, see: {en: "Push off the uphill leg, chest downhill", zh: "山上腿蹬起，胸口朝向山下"}}
+  - {video: "v7CSfYcb9_s", start: 270, see: {en: "Tails up, tips low", zh: "板尾抬高，板头放低"}}
+  - {video: "438La_uHJyw", start: 275, see: {en: "Small hop with a balanced body", zh: "小跳一下，身体平衡"}}
+  - {video: "v7CSfYcb9_s", start: 108, see: {en: "Mistake: leaning uphill makes the edges slip", zh: "错误：往山上靠，板刃打滑"}}
+sources:
+  V1: {video: "v7CSfYcb9_s"}
+  V2: {video: "438La_uHJyw"}
+  V3: {video: "Y4e1tRkmbPA"}

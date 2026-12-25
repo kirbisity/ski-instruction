@@ -1,0 +1,27 @@
+title: {en: "180 spin", zh: "转体180度"}
+about: {en: "Turn halfway around in the air and land skiing backward.", zh: "在空中转半圈，落地后变成倒滑。"}
+before: {en: "Ski backward easily and land small straight jumps every time. Wear a helmet and use a tiny jump with a clear, sloped landing. Have a friend watch behind you when you ride backward.", zh: "先能轻松倒滑，每次小的直线跳跃都能稳稳落地。戴好头盔，选很小的跳台，落地坡要没人、没障碍。倒滑时，请朋友帮你看着后方。"}
+steps:
+  - {en: "Ride straight in with your hands in front.", zh: "直着滑进去，双手放在身前。", src: [V1, V2]}
+  - {en: "Turn your head and shoulders as you jump.", zh: "起跳时，头和肩膀一起转。", src: [V1, V2]}
+  - {en: "Look at the landing right away.", zh: "马上看向落地处。", src: [V1, V2]}
+  - {en: "Let your hips and skis follow.", zh: "让髋部和雪板跟着转。", src: [V1]}
+  - {en: "Land backward and ride away before you turn again.", zh: "倒滑落地，先滑一段再转回来。", src: [V1, V2]}
+feel: {en: "Your shoulders turn first, and your skis catch up easily.", zh: "肩膀先转，雪板轻松跟上。"}
+mistakes:
+  - see: {en: "You do not turn far enough.", zh: "转得不够。"}
+    fix: {en: "Turn your head and chest as you jump.", zh: "起跳时就转头和胸口。"}
+  - see: {en: "An edge catches after you land.", zh: "落地后板刃卡住。"}
+    fix: {en: "Ride backward for longer before you turn forward.", zh: "多倒滑一段，再转回向前。"}
+  - see: {en: "You land heavily on your tips.", zh: "落地时板头重重砸下。"}
+    fix: {en: "Keep your chest up and look around your body.", zh: "胸口抬起，从身体侧面看落地处。"}
+watch:
+  - {video: "kG36OSzZCWk", start: 132, see: {en: "Shoulders turn first, skis still on snow", zh: "肩膀先转，雪板还在雪上"}}
+  - {video: "kG36OSzZCWk", start: 139, see: {en: "Head already looks at the landing", zh: "头已经看向落地处"}}
+  - {video: "bazzKY9QiRI", start: 55, see: {en: "Body upright as the skis leave", zh: "雪板离地时，身体直立"}}
+  - {video: "bazzKY9QiRI", start: 68, see: {en: "Lands backward with soft knees", zh: "倒滑落地，膝盖放软"}}
+sources:
+  V1: {video: "bazzKY9QiRI"}
+  V2: {video: "kG36OSzZCWk"}
+  V3: {video: "qgaPvFv-ySc"}
+  V4: {video: "HGquG0cQA5E"}

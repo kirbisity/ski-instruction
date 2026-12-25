@@ -1,0 +1,24 @@
+title: {en: "Quiet upper body", zh: "上下身分离"}
+about: {en: "Turn your legs under a calm upper body to turn faster.", zh: "上身保持稳定，双腿在下面转，转弯更快。"}
+steps:
+  - {en: "Stand across the hill and turn your chest downhill.", zh: "横站在山坡上，胸口转向山下。", src: [V2]}
+  - {en: "Slide your uphill ski a little ahead so your hips can follow.", zh: "山上板往前滑一点，让髋部跟着转过去。", src: [V2]}
+  - {en: "Side-slip while you hold that shape.", zh: "保持这个姿势，做横滑降。", src: [V2]}
+  - {en: "Start your turns with your feet and legs, not your shoulders.", zh: "用双脚和双腿开始转弯，不用肩膀。", src: [V2]}
+  - {en: "Point your jacket zip at one far object in short turns.", zh: "转小弯时，外套拉链对准远处一个目标。", src: [V2]}
+feel: {en: "In short turns, your legs turn but your jacket zip stays still.", zh: "转小弯时，腿在转，外套拉链不动。"}
+mistakes:
+  - see: {en: "Your whole body swings and you turn slowly.", zh: "整个身体一起甩，转得很慢。"}
+    fix: {en: "Turn your feet and legs first.", zh: "先转双脚和双腿。"}
+  - see: {en: "You feel twisted and weak in long turns.", zh: "转大弯时，身体拧着，使不上力。"}
+    fix: {en: "Let your chest follow your skis more.", zh: "让胸口多跟着雪板转一点。"}
+  - see: {en: "Your hip swings into the turn first.", zh: "髋部先甩进弯里。"}
+    fix: {en: "Keep your hips with your outside ski or behind it.", zh: "髋部和外侧板同步，或者比它慢一点。"}
+watch:
+  - {video: "JQ1NmzY6PbI", start: 150, see: {en: "Skis across the hill, chest facing downhill", zh: "双板横在山坡上，胸口朝山下"}}
+  - {video: "JQ1NmzY6PbI", start: 265, see: {en: "Short turns and long turns compared", zh: "对比小弯和大弯"}}
+  - {video: "r-eGEZOLHMs", start: 180, see: {en: "Chest and hips face outside the turn", zh: "胸口和髋部朝向弯的外侧"}}
+sources:
+  V1: {video: "r-eGEZOLHMs"}
+  V2: {video: "JQ1NmzY6PbI"}
+  V3: {video: "HEsORLTlCuo"}

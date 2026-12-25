@@ -1,0 +1,25 @@
+title: {en: "Hip dump"}
+about: {en: "Your hip twists back and drops into the turn, which is weak.", zh: "髋部向后扭，又掉进弯内，这个姿势使不上力。"}
+steps:
+  - {en: "Hold your poles across your hips by hand, never strapped on.", zh: "用手把雪杖横握在髋部前，千万别绑在身上。", src: [V1]}
+  - {en: "Roll slowly from edge to edge on a flat green run.", zh: "在平缓的绿道上，慢慢从一侧刃换到另一侧刃。", src: [V2]}
+  - {en: "Slide your hips sideways into the turn as your skis tip.", zh: "雪板倾斜时，髋部横向移入弯内。", src: [V2]}
+  - {en: "Lift your inside leg and hip to keep your hips level.", zh: "提起内侧腿和内侧髋部，保持髋部水平。", src: [V3]}
+  - {en: "Keep your weight on the outside ski.", zh: "重量保持在外侧板上。", src: [V2, V3]}
+feel: {en: "Your hips stay level, and your outside ski feels strong.", zh: "髋部保持水平，外侧板踩得很有力。"}
+mistakes:
+  - see: {en: "Your outside hip swings back.", zh: "外侧髋部向后甩。"}
+    fix: {en: "Keep the poles square across your skis.", zh: "让雪杖与雪板保持垂直。"}
+  - see: {en: "Your inside leg gets in the way.", zh: "内侧腿挡住了自己。"}
+    fix: {en: "Pull your inside leg and hip up.", zh: "把内侧腿和内侧髋部往上提。"}
+  - see: {en: "Your weight moves onto the inside ski.", zh: "重量移到了内侧板上。"}
+    fix: {en: "Slide your hips in a little less.", zh: "髋部往弯内少移一点。"}
+watch:
+  - {video: "QPycnnJqavg", start: 125, see: {en: "Inside leg and hip pulled up", zh: "内侧腿和内侧髋部提起"}}
+  - {video: "QPycnnJqavg", start: 110, see: {en: "Hips much more level than the outside leg", zh: "髋部比外侧腿平得多"}}
+  - {video: "6hy5S7CjSak", start: 431, see: {en: "Poles across the hips show any twist", zh: "雪杖横在髋部，扭没扭一看就知道"}}
+  - {video: "6hy5S7CjSak", start: 360, see: {en: "Mistake: seat drops far in and back", zh: "错误：臀部掉向弯内，又靠后"}}
+sources:
+  V1: {video: "6hy5S7CjSak"}
+  V2: {video: "FB_wxKs363k"}
+  V3: {video: "QPycnnJqavg"}

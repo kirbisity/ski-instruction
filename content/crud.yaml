@@ -1,0 +1,26 @@
+title: {en: "Crud"}
+about: {en: "Crud is chopped, uneven snow, so stay loose and keep your skis light.", zh: "Crud 是被滑乱、高低不平的雪，身体要放松，雪板要轻。"}
+before: {en: "Link parallel turns and stop well first. Wear a helmet and go slowly, because rough snow can twist a knee. Stay on open, patrolled runs, because avalanches can happen elsewhere.", zh: "先学会连续的平行转弯，并能稳稳停下。戴好头盔，慢慢滑，因为乱雪可能会扭伤膝盖。只在开放、有巡逻的雪道滑，因为其他地方可能发生雪崩。"}
+steps:
+  - {en: "Stand over the middle of your feet.", zh: "站在双脚正中。", src: [V2]}
+  - {en: "Keep your legs soft so they soak up the lumps.", zh: "双腿放松，用来吸收起伏。", src: [V2]}
+  - {en: "Press down as the turn ends, then rise up.", zh: "弯快结束时往下压，然后起身。", src: [V1, V3]}
+  - {en: "Turn while your skis are light, on a bump if possible.", zh: "趁雪板变轻时转弯，最好借一个雪包。", src: [V3]}
+  - {en: "Make wide, round turns.", zh: "弯要转得又大又圆。", src: [V2]}
+feel: {en: "The lumps move your legs, but your body stays calm.", zh: "双腿随着雪堆起伏，身体保持平稳。"}
+mistakes:
+  - see: {en: "Your skis will not turn.", zh: "雪板转不动。"}
+    fix: {en: "Rise up to make them light first.", zh: "先起身，让雪板变轻。"}
+  - see: {en: "The lumps knock you around.", zh: "被雪堆撞得东倒西歪。"}
+    fix: {en: "Loosen your legs and breathe.", zh: "双腿放松，保持呼吸。"}
+  - see: {en: "Your skis split apart.", zh: "两块雪板分开了。"}
+    fix: {en: "Stand narrower and move both skis together.", zh: "双脚站窄一点，两块雪板一起动。"}
+watch:
+  - {video: "wKP7A6KtDZ8", start: 115, see: {en: "Loose, bent legs with hands forward", zh: "双腿放松弯曲，双手向前"}}
+  - {video: "uGK9W4li61w", start: 510, see: {en: "Outside ski slides and throws snow", zh: "外侧板搓雪，雪花飞起"}}
+  - {video: "uGK9W4li61w", start: 517, see: {en: "Body upright as skis cut through lumps", zh: "上身直立，雪板切过雪堆"}}
+  - {video: "uGK9W4li61w", start: 185, see: {en: "Mistake: weight back on the tails", zh: "错误：重量落在板尾"}}
+sources:
+  V1: {video: "02ds0DzK8T0"}
+  V2: {video: "wKP7A6KtDZ8"}
+  V3: {video: "uGK9W4li61w"}

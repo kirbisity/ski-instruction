@@ -1,0 +1,26 @@
+title: {en: "Pole drills"}
+about: {en: "Use your poles to see what your upper body is doing.", zh: "用雪杖检查上身在做什么。"}
+steps:
+  - {en: "Ski across the hill and drag both poles lightly.", zh: "斜滑降时，两根雪杖轻轻拖在雪上。", src: [V2]}
+  - {en: "In turns, drag the outside pole from the middle to the end.", zh: "转弯时，从弯中到弯尾拖着外侧雪杖。", src: [V1]}
+  - {en: "Next, hold both poles level in front of you.", zh: "然后双手把两根雪杖平举在身前。", src: [V3]}
+  - {en: "Keep the poles facing downhill while your legs turn.", zh: "双腿转动，雪杖始终朝向山下。", src: [V3]}
+feel: {en: "The poles stay facing downhill while your legs turn under you.", zh: "双腿在身体下面转，雪杖一直朝向山下。"}
+mistakes:
+  - see: {en: "Only your inside pole drags.", zh: "只有内侧雪杖拖到雪。"}
+    fix: {en: "Reach your outside hand down and forward.", zh: "外侧手向下、向前伸。"}
+  - see: {en: "You bend over to reach the snow.", zh: "弯腰去够雪面。"}
+    fix: {en: "Stay up and move your hips instead.", zh: "上身别弯，改为移动髋部。"}
+  - see: {en: "The poles swing toward the trees.", zh: "雪杖转向两边的树。"}
+    fix: {en: "Turn only your legs.", zh: "只转双腿。"}
+watch:
+  - {video: "SpQ_JpsTyQY", start: 126, see: {en: "Both poles drag, body over the outside ski", zh: "两根雪杖拖雪，身体在外侧板上方"}}
+  - {video: "01oQP5F9vao", start: 265, see: {en: "Outside hand low, pole near the snow", zh: "外侧手放低，雪杖靠近雪面"}}
+  - {video: "JYezFCSeTE0", start: 32, see: {en: "Poles level, held away from the chest", zh: "雪杖平举，离开胸口"}}
+  - {video: "JYezFCSeTE0", start: 39, see: {en: "Legs bent, poles still level", zh: "双腿弯曲，雪杖保持水平"}}
+sources:
+  V1: {video: "01oQP5F9vao"}
+  V2: {video: "SpQ_JpsTyQY"}
+  V3: {video: "JYezFCSeTE0"}
+  V4: {video: "NzyaqhzvrI4"}
+  V5: {video: "JzH8MW0Olco"}

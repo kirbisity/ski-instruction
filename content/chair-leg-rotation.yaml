@@ -1,0 +1,23 @@
+title: {en: "Chair leg turns"}
+about: {en: "Learn to turn your legs from the hips while you sit.", zh: "坐在椅子上，学会从髋部转动双腿。"}
+steps:
+  - {en: "Sit tall on the front of a firm chair with no wheels.", zh: "找一把没有轮子的稳固椅子，坐直，靠前坐。", src: [I]}
+  - {en: "Hold your hips, with heels down and legs almost straight.", zh: "双手扶住髋部，脚跟着地，腿几乎伸直。", src: [I]}
+  - {en: "Roll each whole leg in and out from the hip.", zh: "从髋部开始，整条腿往里转，再往外转。", src: [I]}
+  - {en: "Stand on one foot and turn the other leg out and in.", zh: "单脚站立，另一条腿往外转，再往里转。", src: [V1]}
+  - {en: "Put skis on and pivot both together down a smooth, gentle slope.", zh: "穿上雪板，在平整的缓坡上，边下滑边左右转双板。", src: [V2, I]}
+feel: {en: "Your kneecap and toes turn together while your hips stay almost still.", zh: "膝盖和脚趾一起转，髋部几乎不动。"}
+mistakes:
+  - see: {en: "Your hips turn with your feet.", zh: "髋部跟着双脚一起转。"}
+    fix: {en: "Keep your hands on your hips to check them.", zh: "双手一直扶着髋部，检查它动没动。"}
+  - see: {en: "Your knee wobbles and your foot hardly turns.", zh: "膝盖晃，脚却没怎么转。"}
+    fix: {en: "Straighten your knee a little.", zh: "膝盖再伸直一点。"}
+  - see: {en: "Your skis do not turn together.", zh: "双板没有一起转。"}
+    fix: {en: "Slow down.", zh: "放慢速度。"}
+watch:
+  - {video: "sBiZk_XfAG8", start: 40, see: {en: "Leg rolled out, hips facing front", zh: "腿往外转，髋部朝前"}}
+  - {video: "sBiZk_XfAG8", start: 38, see: {en: "Same leg rolled in, body unchanged", zh: "同一条腿往里转，身体不变"}}
+  - {video: "JzH8MW0Olco", start: 124, see: {en: "Skis turn more than the hips", zh: "雪板转得比髋部多"}}
+sources:
+  V1: {video: "sBiZk_XfAG8"}
+  V2: {video: "JzH8MW0Olco"}

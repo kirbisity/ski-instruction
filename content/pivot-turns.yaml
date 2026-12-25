@@ -1,0 +1,25 @@
+title: {en: "Pivot turns"}
+about: {en: "Swing flat skis around under you in a very small space.", zh: "在很小的空间里，让放平的雪板在脚下转过来。"}
+before: {en: "Side slip and stop on both edges first. Learn on an easy blue run, wearing a helmet. On steep ground, choose soft snow with clear, empty space below, because falls can slide far.", zh: "先学会横滑降，并能用两侧板刃停下。戴好头盔，在简单的蓝道上学。到陡坡上，要选雪软、下方开阔没人的地方，因为摔倒后可能滑很远。"}
+steps:
+  - {en: "Stand on your edges across the hill, chest facing down.", zh: "用板刃站在坡上，胸口朝向山下。", src: [V1]}
+  - {en: "Plant your downhill pole and lean on it.", zh: "点下山下侧雪杖，把重量靠上去。", src: [V1]}
+  - {en: "Move your hips downhill until your skis go flat.", zh: "髋部移向山下，直到雪板放平。", src: [V1]}
+  - {en: "Turn your skis with your legs.", zh: "用双腿转动雪板。", src: [V1]}
+  - {en: "Keep turning until your skis point fully across the hill.", zh: "一直转到雪板完全横在坡上。", src: [V1]}
+feel: {en: "Your skis swing around under you, and you barely move forward.", zh: "雪板在脚下转过来，人几乎不往前走。"}
+mistakes:
+  - see: {en: "You cannot get your skis flat.", zh: "雪板放不平。"}
+    fix: {en: "Move your pole out of the way of your hips.", zh: "把雪杖移开，别挡住髋部。"}
+  - see: {en: "Your shoulders throw the skis around.", zh: "用肩膀甩雪板。"}
+    fix: {en: "Keep your chest downhill and turn your legs.", zh: "胸口朝向山下，用双腿转。"}
+  - see: {en: "Your skis stop halfway and speed up.", zh: "雪板转到一半停住，速度变快。"}
+    fix: {en: "Keep turning until they point across the hill.", zh: "继续转，直到雪板横在坡上。"}
+watch:
+  - {video: "_BoHnTFZHL0", start: 137, see: {en: "Weight on the downhill pole, skis on edge", zh: "重量压在山下侧雪杖上，雪板立刃"}}
+  - {video: "_BoHnTFZHL0", start: 162, see: {en: "Hips move out over the feet", zh: "髋部向外移，越过双脚"}}
+  - {video: "_BoHnTFZHL0", start: 196, see: {en: "Chest faces downhill, skis point across", zh: "胸口朝向山下，雪板横着"}}
+  - {video: "_BoHnTFZHL0", start: 245, see: {en: "Skis come fully around", zh: "雪板完全转过来"}}
+sources:
+  V1: {video: "_BoHnTFZHL0"}
+  V2: {video: "k1UaOzz5BRQ"}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build the website in docs/ from lessons/, course.txt, videos.json and site/.
+"""Build the website in docs/, in English and Chinese, from content/, course.yaml, videos.json and site/.
 
-  uvx --with markdown python build.py
+  uvx --with pyyaml python build.py
 """
 import html
 import json
@@ -9,220 +9,184 @@ import re
 import shutil
 from pathlib import Path
 
-import markdown
-
-from diagrams import FOR_LESSON
+import yaml
 
 HERE = Path(__file__).parent
 OUT = HERE / "docs"
 SITE = "https://kirbisity.github.io/ski-instruction/"
-VIDEOS = json.loads((HERE / "videos.json").read_text())
-MOMENT = re.compile(r"\[(\d+:\d\d)\]\(https://www\.youtube\.com/watch\?v=([\w-]{11})&t=(\d+)s\)")
-TAG = r"[VDW]\d|\b[MI]\b"
 FONTS = "https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Saira:wght@400;500;650&display=swap"
-
-esc = html.escape
-
-
-def course():
-    units = []
-    for row in (HERE / "course.txt").read_text().splitlines():
-        if row.startswith("## "):
-            name, goal = [p.strip() for p in row[3:].split("|")]
-            units.append({"name": name, "goal": goal, "lessons": []})
-        elif units and row.strip():
-            units[-1]["lessons"] += row.split()
-    return units
+VIDEOS = json.loads((HERE / "videos.json").read_text())
+COURSE = yaml.safe_load((HERE / "course.yaml").read_text())
+UNITS, WORDS = COURSE["units"], COURSE["words"]
+LESSONS = {p.stem: yaml.safe_load(p.read_text()) for p in (HERE / "content").glob("*.yaml")}
+ORDER = [k for u in UNITS for k in u["lessons"]]
+UNIT_OF = {k: i for i, u in enumerate(UNITS) for k in u["lessons"]}
 
 
-def inline(text):
-    """Markdown to HTML, with any raw HTML shown as text."""
-    return markdown.markdown(esc(text, quote=False), extensions=["tables", "sane_lists"], tab_length=2)
+def tidy(value):
+    return html.escape(str(value))
 
 
-def link_tags(body, links):
-    def one(match):
-        parts = []
-        for tag in re.findall(TAG, match.group(1)):
-            if tag in links:
-                parts.append(f'<a class="t v" href="{links[tag]}">{tag}</a>')
-            elif tag in "MI":
-                parts.append(f'<span class="t {tag.lower()}">{"unsourced" if tag == "I" else "by eye"}</span>')
-        return "".join(parts) or match.group(0)
-    return re.sub(r"\[((?:[VDW]\d|M|I)\b[^\]]*)\]", one, body)
+class Page:
+    """One language's view of the site. `depth` is how many folders the page sits below its language's home."""
 
+    def __init__(self, lang, path):
+        self.lang, self.path = lang, path
+        self.home = "../" if path else "./"
+        self.root = ("../" if path else "") + ("../" if lang == "zh" else "")
 
-def link_times(row, video):
-    def one(match):
-        h, m, s = (["0"] + match.group(0).split(":"))[-3:]
-        seconds = int(h) * 3600 + int(m) * 60 + int(s)
-        return f'<a href="https://www.youtube.com/watch?v={video}&amp;t={seconds}s">{match.group(0)}</a>'
-    return re.sub(r"(?<![\w:/=])\d{1,2}:\d{2}(?::\d{2})?(?![\w:])", one, row)
+    def say(self, text):
+        """The words in this language. Anything not translated stays in English and is marked as English."""
+        if self.lang == "en" or "zh" in text:
+            return tidy(text[self.lang])
+        return f'<span lang="en">{tidy(text["en"])}</span>'
 
+    def plain(self, text):
+        return tidy(text.get(self.lang, text["en"]))
 
-def split_moments(text):
-    """Take the table rows that point at a video moment out of the text."""
-    moments, kept = [], []
-    for row in text.splitlines():
-        found = MOMENT.search(row)
-        if row.startswith("|") and found:
-            view, _, note = [c.strip() for c in row.strip().strip("|").split("|")]
-            moments.append({"at": found[1], "video": found[2], "start": found[3], "view": view, "note": note})
-        else:
-            kept.append(row)
-    text = re.sub(r"(?m)^\| View \| Video \| Look for \|\n\|[-:| ]+\|\s*$", "", "\n".join(kept))
-    return text, moments
+    def w(self, key, **fill):
+        return tidy(WORDS[key][self.lang]).format(**fill)
 
+    def lesson_link(self, k):
+        return f"{self.home}{k}/"
 
-def read(path):
-    head, *parts = re.split(r"(?m)^## ", path.read_text())
-    title, _, intro = head.strip().partition("\n")
-    warning = re.search(r"(?m)^\*\*Before you try it:?\*\*.*$", intro)
-    links = {}
-    for row in next(p for p in parts if p.startswith("Sources")).splitlines():
-        found = re.search(r"\b([VDW]\d)\b.*?\((https?://[^)\s]+)\)", row)
-        if found:
-            links[found[1]] = esc(found[2])
-    lesson = {"id": path.stem, "title": title.lstrip("# "), "moments": [], "parts": [],
-              "warning": link_tags(inline(warning[0]), links) if warning else "",
-              "summary": "", "intro": ""}
-    if warning:
-        intro = intro.replace(warning[0], "")
-    lesson["intro"] = link_tags(inline(intro.strip()), links)
-    lesson["summary"] = re.sub(r"\s*\[[^\]]*\]|[*_`]", "", intro.strip().split("\n\n")[0]).replace("\n", " ")
-    for part in parts:
-        name, _, text = part.partition("\n")
-        text, moments = split_moments(text)
-        lesson["moments"] += [m | {"note": link_tags(inline(m["note"])[3:-4], links), "view": inline(m["view"])[3:-4]} for m in moments]
-        body = inline(text.strip())
-        if name.startswith("Sources"):
-            rows = []
-            for row in body.split("\n"):
-                video = re.search(r"watch\?v=([\w-]{11})", row)
-                rows.append(link_times(row, video[1]) if video else row)
-            body = "\n".join(rows)
-        else:
-            body = link_tags(body, links)
-        body = label_cells(body)
-        if body:
-            lesson["parts"].append((name.strip(), body))
-    return lesson
+    def card(self, k):
+        lesson = LESSONS[k]
+        return (f'<li data-id="{k}"><a href="{self.lesson_link(k)}"><img src="{self.root}pictures/{k}.jpg" alt="" width="640" height="440" loading="lazy">'
+                f'<strong>{self.say(lesson["title"])}</strong><span>{self.say(lesson["about"])}</span></a></li>')
 
-
-def label_cells(body):
-    """Give each table cell its column name, so tables can stack on a phone."""
-    def table(match):
-        names = [esc(re.sub(r"<[^>]+>", "", n)) for n in re.findall(r"<th[^>]*>(.*?)</th>", match[0])]
-        def row(r):
-            left = iter(names)
-            return re.sub(r"<td", lambda _: f'<td data-l="{next(left, "")}"', r[0])
-        return '<div class="scroll">' + re.sub(r"<tr>.*?</tr>", row, match[0], flags=re.S).replace("<table>", '<table class="stack">') + "</div>"
-    return re.sub(r"<table>.*?</table>", table, body, flags=re.S)
-
-
-def page(title, summary, path, body, up="", script="", attributes=""):
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+    def write(self, title, summary, body, script="", attributes="", picture="carving"):
+        other = "zh" if self.lang == "en" else "en"
+        swap = f"{self.root}zh/{self.path}" if other == "zh" else f"{self.root}{self.path}"
+        here = {"en": SITE + self.path, "zh": SITE + "zh/" + self.path}
+        fonts = f'<link rel="stylesheet" href="{FONTS}" media="print" onload="this.media=\'all\'">' if self.lang == "en" else ""
+        at = lambda name: ' aria-current="page"' if self.path == name else ""
+        text = f"""<!DOCTYPE html>
+<html lang="{'zh-CN' if self.lang == 'zh' else 'en'}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(summary)}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(summary)}">
-<link rel="canonical" href="{SITE}{path}">
-<link rel="icon" href="{up}icon.svg">
-<link rel="stylesheet" href="{FONTS}">
-<link rel="stylesheet" href="{up}style.css">
+<title>{title}</title>
+<meta name="description" content="{summary}">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{summary}"><meta property="og:image" content="{SITE}pictures/{picture}.jpg">
+<link rel="canonical" href="{here[self.lang]}"><link rel="alternate" hreflang="en" href="{here['en']}"><link rel="alternate" hreflang="zh-CN" href="{here['zh']}">
+<link rel="icon" href="{self.root}icon.svg">{fonts}
+<link rel="stylesheet" href="{self.root}style.css">
 </head><body{attributes}>
+<nav id="top" aria-label="{self.w('menu')}"><div class="in"><a class="brand" href="{self.home}">{self.w('brand')}</a>
+<a href="{self.home}#lessons">{self.w('lessons')}</a><a href="{self.home}fix/"{at('fix/')}>{self.w('fix')}</a>
+<a id="lang" href="{swap or './'}" lang="{'zh-CN' if other == 'zh' else 'en'}">{'中文' if other == 'zh' else 'English'}</a></div></nav>
 {body}
-<footer><div class="in"><a href="{up or './'}">All lessons</a><a href="{up}about/">Safety, sources and credits</a></div></footer>
-{f'<script src="{up}{script}"></script>' if script else ''}
+<footer><div class="in"><p>{self.w('caution')}</p><a href="{self.home}about/">{self.w('about')}</a></div></footer>
+{script}
 </body></html>
 """
+        folder = OUT / ("zh" if self.lang == "zh" else "") / self.path
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / "index.html").write_text(text)
+
+    def stage(self, k, hero=False):
+        return f'<div class="stage" data-stage="{k}" data-models="{self.root}models/"{" data-hero" if hero else ""}><img src="{self.root}pictures/{k}.jpg" alt=""></div>'
+
+    def script(self, *names):
+        return "".join(f'<script type="module" src="{self.root}{n}"></script>' for n in names)
 
 
-def watch(lesson):
-    if not lesson["moments"]:
-        return ""
-    rows, playable = [], False
-    for m in lesson["moments"]:
+def video_link(video, start=None):
+    return f"https://www.youtube.com/watch?v={video}" + (f"&amp;t={start}s" if start else "")
+
+
+def lesson_page(p, k):
+    lesson, i = LESSONS[k], UNIT_OF[k]
+    unit, n = UNITS[i], ORDER.index(k)
+    strip = "".join(f'<a href="../{j}/"{" aria-current=page" if j == k else ""}>{p.say(LESSONS[j]["title"])}</a>' for j in unit["lessons"])
+    before = f'<div class="warn"><strong>{p.w("before")}</strong> {p.say(lesson["before"])}</div>' if "before" in lesson else ""
+    steps = "".join(f"<li>{p.say(s)}</li>" for s in lesson["steps"])
+    mistakes = "".join(f'<li><p>{p.say(m["see"])}</p><p>{p.say(m["fix"])}</p></li>' for m in lesson["mistakes"])
+    clips = ""
+    for m in lesson["watch"]:
         video = VIDEOS[m["video"]]
-        credit = f"{video['title']}, by {video['channel']}"
-        data = "" if video.get("link_only") else f' data-video="{m["video"]}" data-start="{m["start"]}" data-credit="{esc(credit)}"'
-        playable |= bool(data)
-        rows.append(f'<li><a href="https://www.youtube.com/watch?v={m["video"]}&amp;t={m["start"]}s"{data}><time>{m["at"]}</time>'
-                    f'<div><strong>{m["view"]}</strong><span>{plain_tags(m["note"])}</span><small>{esc(video["channel"])}</small></div></a></li>')
-    button = "<button>Play the first moment</button>" if playable else "<span>These open on YouTube</span>"
-    return f"""<div id="watch"><div id="player"><div class="frame">{button}</div><p>Videos play from YouTube once you press play. Pick any moment in the list.</p></div>
-<ol id="moments">{''.join(rows)}</ol></div>"""
+        play = "" if video.get("link_only") else f' data-video="{m["video"]}" data-start="{m["start"]}"'
+        clips += (f'<li><a href="{video_link(m["video"], m["start"])}"{play}><strong>{p.say(m["see"])}</strong>'
+                  f'<small>{tidy(video["channel"])}, {m["start"] // 60}:{m["start"] % 60:02}</small></a></li>')
+    sources = ""
+    for tag, s in lesson["sources"].items():
+        name, link = (f'{VIDEOS[s["video"]]["title"]}, {VIDEOS[s["video"]]["channel"]}', video_link(s["video"])) if "video" in s else (s["name"], tidy(s.get("url", "")))
+        used = [str(j) for j, step in enumerate(lesson["steps"], 1) if tag in step.get("src", [])]
+        label = f'<a href="{link}" lang="en">{tidy(name)}</a>' if link else tidy(name)
+        sources += f'<li>{label}{" (" + p.w("used", steps=", ".join(used)) + ")" if used else ""}</li>'
+    back = f'<a href="../{ORDER[n - 1]}/">{p.w("back")}: {p.say(LESSONS[ORDER[n - 1]]["title"])}</a>' if n else ""
+    go = f'<a class="go" href="../{ORDER[n + 1]}/">{p.w("next")}: {p.say(LESSONS[ORDER[n + 1]]["title"])}</a>' if n + 1 < len(ORDER) else ""
+    body = f"""<nav id="strip" aria-label="{p.w('unit', n=i + 1)}"><div class="in"><a class="unit-name" href="../#unit-{i + 1}">{i + 1}. {p.say(unit['name'])}</a>{strip}</div></nav>
+<main class="in"><header><h1>{p.say(lesson['title'])}</h1><p>{p.say(lesson['about'])}</p></header>
+<div id="learn"><div id="show">{p.stage(k)}</div>
+<section id="steps">{before}<h2>{p.w('do')}</h2><ol>{steps}</ol><p class="feel"><strong>{p.w('feel')}</strong> {p.say(lesson['feel'])}</p></section></div>
+<section id="mistakes"><h2>{p.w('mistakes')}</h2><ul>{mistakes}</ul></section>
+<section id="watch"><h2>{p.w('watch')}</h2><div id="player" hidden></div><ul>{clips}</ul><p class="note">{p.w('youtube')}</p></section>
+<div id="next">{back}<button id="mark" data-off="{p.w('mark')}" data-on="{p.w('marked')}">{p.w('mark')}</button>{go}</div>
+<details><summary>{p.w('sources')}</summary><ul>{sources}</ul></details></main>"""
+    p.write(f"{p.plain(lesson['title'])} | {p.w('brand')}", p.plain(lesson["about"]), body, p.script("stage.js", "lesson.js"), f' data-id="{k}"', k)
 
 
-def plain_tags(note):
-    """The moments are links themselves, so source tags inside them become nothing."""
-    return re.sub(r'\s*<(a|span) class="t[^>]*>.*?</\1>', "", note)
+def home_page(p):
+    units = "".join(f'<section class="unit" id="unit-{i}"><h2><b>{i}</b>{p.say(u["name"])}</h2><p>{p.say(u["goal"])}</p><ul class="cards">{"".join(map(p.card, u["lessons"]))}</ul></section>' for i, u in enumerate(UNITS, 1))
+    jump = "".join(f'<a href="#unit-{i}"><b>{i}</b>{p.say(u["name"])}</a>' for i, u in enumerate(UNITS, 1))
+    body = f"""<main><div id="hero">{p.stage('carving', True)}<div class="in"><h1>{p.w('headline')}</h1><p>{p.w('intro', n=len(ORDER))}</p>
+<p class="start"><a class="go" id="start" href="{ORDER[0]}/" data-on="{p.w('continue')}">{p.w('start')}</a><a href="fix/">{p.w('fix')}</a></p></div></div>
+<div class="in" id="lessons"><div id="tools"><input id="find" type="search" placeholder="{p.w('search')}" aria-label="{p.w('search')}"><p id="count" data-text="{p.w('count')}"></p></div>
+<nav id="jump" aria-label="{p.w('units')}">{jump}</nav><p id="none" hidden>{p.w('none')}</p>{units}</div></main>"""
+    p.write(p.w("headline"), p.w("intro", n=len(ORDER)), body, p.script("stage.js", "home.js"))
 
 
-def lesson_page(lesson, unit, number, before, after):
-    drawings = "".join(f"<figure>{svg}<figcaption><strong>{t}</strong>{note}</figcaption></figure>" for svg, t, note in FOR_LESSON.get(lesson["id"], []))
-    parts = "".join(f'<section class="part"><h2>{esc(name)}</h2><div>{body}</div></section>' for name, body in lesson["parts"])
-    back = f'<a href="../{before["id"]}/">Back: {esc(before["title"])}</a>' if before else ""
-    go = f'<a class="go" href="../{after["id"]}/">Next: {esc(after["title"])}</a>' if after else '<a class="go" href="../">Back to the run</a>'
-    body = f"""<main id="lesson"><header><div class="in"><a href="../#unit-{number}">Unit {number}: {esc(unit['name'])}, lesson {unit['lessons'].index(lesson['id']) + 1} of {len(unit['lessons'])}</a>
-<h1>{esc(lesson['title'])}</h1>{lesson['intro']}</div></header>
-{f'<div class="warn"><div class="in">{lesson["warning"]}</div></div>' if lesson["warning"] else ''}
-<div class="in">{f'<div id="draw">{drawings}</div>' if drawings else ''}{watch(lesson)}{parts}
-<div class="next">{back}<button id="mark">Mark as done</button>{go}</div></div></main>"""
-    body = re.sub(r'href="(?:[\w./-]*/)?([\w-]+)\.md"', r'href="../\1/"', body)   # links between lessons
-    return page(f"{lesson['title']} | Ski technique course", lesson["summary"], f"{lesson['id']}/", body, "../", "lesson.js", f' data-id="{lesson["id"]}"')
+def fix_page(p):
+    groups = ""
+    for i, u in enumerate(UNITS, 1):
+        rows = "".join(f'<li><a href="../{k}/#mistakes"><strong>{p.say(m["see"])}</strong><span>{p.say(m["fix"])}</span><small>{p.say(LESSONS[k]["title"])}</small></a></li>' for k in u["lessons"] for m in LESSONS[k]["mistakes"])
+        groups += f'<section class="unit"><h2><b>{i}</b>{p.say(u["name"])}</h2><ul class="faults">{rows}</ul></section>'
+    body = f"""<main class="in"><header><h1>{p.w('fix')}</h1><p>{p.w('fix_intro')}</p></header>
+<div id="tools"><input id="find" type="search" placeholder="{p.w('fix_search')}" aria-label="{p.w('fix_search')}"></div><p id="none" hidden>{p.w('none')}</p>{groups}</main>"""
+    p.write(f"{p.w('fix')} | {p.w('brand')}", p.w("fix_intro"), body, p.script("home.js"))
 
 
-def home(units, lessons):
-    rows = "".join(
-        f'<section class="unit" id="unit-{i}"><div><h2>{i}. {esc(u["name"])}</h2><p>{esc(u["goal"])}.</p></div><ol>'
-        + "".join(f'<li data-id="{k}"><a href="{k}/">{esc(lessons[k]["title"])}</a></li>' for k in u["lessons"]) + "</ol></section>"
-        for i, u in enumerate(units, 1))
-    body = f"""<main id="home"><div id="hero"><div class="in"><h1>Ski technique course</h1><p>Nine units, from the first glide to the halfpipe. Pick a gate to start there, or ski them in order.</p></div><svg id="run" role="group" aria-label="The nine units as gates on a run"></svg></div>
-<div class="in"><div id="tools"><input id="find" type="search" placeholder="Search lessons and faults" aria-label="Search lessons"><div id="bar"><span></span><i><b></b></i></div></div>
-<p id="none" hidden>No lesson matches. Try one word, such as "edge" or "backseat".</p>{rows}
-<div id="about"><h2>Before you use this</h2><p>These are study notes, written by an AI (Claude) from public ski videos. No ski instructor has reviewed them. Skiing can seriously injure you, so take the notes to a qualified instructor and stay on terrain you can already handle. <a href="about/">Safety, sources and credits</a></p></div></div></main>"""
-    return page("Ski technique course", f"A free step-by-step ski course: {len(lessons)} lessons from the first glide to carving, moguls, powder and park, each with steps, faults and fixes, and exact video moments to watch.", "", body, script="home.js")
-
-
-def about(lessons):
+def about_page(p):
     channels = {}
-    for lesson in lessons.values():
-        for video in {*(m["video"] for m in lesson["moments"]), *re.findall(r"watch\?v=([\w-]{11})", dict(lesson["parts"])["Sources"])}:
+    for lesson in LESSONS.values():
+        for video in [m["video"] for m in lesson["watch"]] + [s["video"] for s in lesson["sources"].values() if "video" in s]:
             channels.setdefault(VIDEOS[video]["channel"], set()).add(video)
-    credits = "".join(
-        f"<li><strong>{esc(name)}</strong>: " + ", ".join(f'<a href="https://www.youtube.com/watch?v={v}">{esc(VIDEOS[v]["title"])}</a>' for v in sorted(videos, key=lambda v: VIDEOS[v]["title"])) + "</li>"
-        for name, videos in sorted(channels.items(), key=lambda c: c[0].lower()))
-    body = f"""<main id="lesson"><header><div class="in"><h1>Safety, sources and credits</h1></div></header><div class="in page">
-<h2>Safety</h2><p>This course is not a substitute for lessons with a qualified instructor, and nobody with an instructor certificate has reviewed it. Skiing can cause serious injury or death. Learn each movement on easy terrain, wear a helmet, follow the resort's signs and closures, and leave jumps, rails, the halfpipe, steep slopes and deep snow until an instructor says you are ready. Have a certified ski shop mount bindings and set and test their release.</p>
-<h2>How it was made</h2><p>Claude, an AI made by Anthropic, condensed each lesson from the captions and pictures of the videos listed below, in its own words. A second pass compared each lesson with its sources. Mistakes are still possible.</p>
-<ul><li><span class="t v">V1</span> links to the video or document a claim comes from.</li><li><span class="t m">by eye</span> marks an angle or distance judged by looking at a video frame.</li><li><span class="t i">unsourced</span> marks general ski knowledge or an estimate that isn't tied to a source.</li></ul>
-<h2>Privacy</h2><p>The site has no accounts, ads or tracking of its own. The lessons you mark as done are stored only in your browser. Fonts load from Google, and a video loads from YouTube only after you press play.</p>
-<h2>Video credits</h2><p>All videos belong to their makers, who have no connection with this site and have not endorsed it. They play from the makers' own YouTube channels. If you made one and want it removed, open an issue on <a href="https://github.com/kirbisity/ski-instruction/issues">GitHub</a>.</p><ul>{credits}</ul></div></main>"""
-    return page("Safety, sources and credits | Ski technique course", "How the ski technique course was made, how far to trust it, and the video makers it draws on.", "about/", body, "../")
+    title = lambda v: VIDEOS[v]["title"]
+    credits = "".join(f"<li><strong>{tidy(name)}</strong>: " + ", ".join(f'<a href="{video_link(v)}">{tidy(title(v))}</a>' for v in sorted(videos, key=title)) + "</li>" for name, videos in sorted(channels.items(), key=lambda c: c[0].lower()))
+    parts = "".join(f"<h2>{p.say(part['name'])}</h2>" + "".join(f"<p>{p.say(t)}</p>" for t in part["text"]) for part in COURSE["about"])
+    body = f'<main class="in page"><header><h1>{p.w("about")}</h1></header>{parts}<p><a href="https://github.com/kirbisity/ski-instruction/issues">GitHub</a></p><h2>{p.w("credits")}</h2><ul lang="en">{credits}</ul></main>'
+    p.write(f"{p.w('about')} | {p.w('brand')}", p.w("caution"), body)
+
+
+def search_words(lang):
+    """Chinese pages can be searched in both languages."""
+    def every(node):
+        if isinstance(node, dict) and "en" in node:
+            return [node["en"], node.get("zh", "")] if lang == "zh" else [node["en"]]
+        if isinstance(node, (dict, list)):
+            return [t for child in (node.values() if isinstance(node, dict) else node) for t in every(child)]
+        return []
+    return {k: re.sub(r"\s+", " ", " ".join(every({x: v for x, v in lesson.items() if x != "sources"}))).lower() for k, lesson in LESSONS.items()}
 
 
 def main():
-    units = course()
-    lessons = {p.stem: read(p) for p in sorted((HERE / "lessons").glob("*/*.md"))}
-    order = [k for u in units for k in u["lessons"]]
-    assert sorted(order) == sorted(lessons), set(order) ^ set(lessons)
+    assert sorted(ORDER) == sorted(LESSONS), set(ORDER) ^ set(LESSONS)
+    missing = [k for k in ORDER if not (HERE / "site/pictures" / f"{k}.jpg").exists()]
+    assert not missing, f"no picture for {missing}"
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(HERE / "site", OUT)
     (OUT / ".nojekyll").touch()
-    (OUT / "index.html").write_text(home(units, lessons))
-    pages = {"about": about(lessons)}
-    where = {k: (u, i) for i, u in enumerate(units, 1) for k in u["lessons"]}
-    for n, k in enumerate(order):
-        pages[k] = lesson_page(lessons[k], *where[k], lessons[order[n - 1]] if n else None, lessons[order[n + 1]] if n + 1 < len(order) else None)
-    for name, text in pages.items():
-        (OUT / name).mkdir()
-        (OUT / name / "index.html").write_text(text)
-    words = {k: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", " ".join([l["title"], l["intro"], *(b for _, b in l["parts"]), *(m["view"] + " " + m["note"] for m in l["moments"])]))).lower() for k, l in lessons.items()}
-    (OUT / "search.json").write_text(json.dumps(words, ensure_ascii=False))
-    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{k}</loc></url>" for k in ["", *(f"{p}/" for p in pages)]) + "</urlset>")
-    print(len(lessons), "lessons,", sum(len(l["moments"]) for l in lessons.values()), "video moments")
+    for lang in ["en", "zh"]:
+        home_page(Page(lang, ""))
+        fix_page(Page(lang, "fix/"))
+        about_page(Page(lang, "about/"))
+        for k in ORDER:
+            lesson_page(Page(lang, f"{k}/"), k)
+        (OUT / ("zh" if lang == "zh" else "") / "search.json").write_text(json.dumps(search_words(lang), ensure_ascii=False))
+    paths = ["", "fix/", "about/", *(f"{k}/" for k in ORDER)]
+    urls = "".join(f"<url><loc>{SITE}{lang}{x}</loc></url>" for lang in ["", "zh/"] for x in paths)
+    (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
+    print(len(ORDER), "lessons in 2 languages,", sum(len(x["watch"]) for x in LESSONS.values()), "clips,", sum("before" in x for x in LESSONS.values()), "safety notes")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,24 @@
+title: {en: "Leaning back", zh: "后坐"}
+about: {en: "Stop sitting back so you can steer and control your speed.", zh: "改掉后坐，才能更好地转弯和控制速度。"}
+steps:
+  - {en: "Move your whole body forward from your ankles.", zh: "从脚踝开始，整个身体往前移。", src: [V1, I]}
+  - {en: "Press your shins into the boot fronts, with your hands in front.", zh: "小腿压住雪鞋前侧，双手放在前面。", src: [V3]}
+  - {en: "Lean your back and your lower legs forward at the same angle.", zh: "后背和小腿往前倾的角度要一样。", src: [V2]}
+  - {en: "Keep your ankles bent as the turn ends.", zh: "出弯时，脚踝保持弯曲。", src: [V2]}
+  - {en: "Plant your pole down the hill at the end of the turn.", zh: "出弯时，往山下侧点杖。", src: [V2]}
+feel: {en: "Your shins touch the boots and your hips stay over your feet.", zh: "小腿贴着雪鞋，髋部保持在双脚上方。"}
+mistakes:
+  - see: {en: "You just stand up taller to fix it.", zh: "为了改后坐，只是把身体站直。"}
+    fix: {en: "Keep your hips bent and move your whole shape forward.", zh: "髋部保持弯曲，整个姿势一起往前移。"}
+  - see: {en: "Your boots will not bend.", zh: "雪鞋弯不动。"}
+    fix: {en: "Open the front a little, but keep the boots snug.", zh: "前面稍微松一点，但雪鞋还是要包紧脚。"}
+  - see: {en: "You sit back again when you go faster.", zh: "速度一快，又坐回去了。"}
+    fix: {en: "Film yourself and keep practising.", zh: "拍视频看看自己，继续练。"}
+watch:
+  - {video: "AMySE8KQQK8", start: 47, see: {en: "Ankles bent, hips over the feet", zh: "脚踝弯着，髋部在双脚上方"}}
+  - {video: "lT4DYWruf_M", start: 94, see: {en: "Shoulder, knee and boot in line", zh: "肩膀、膝盖和雪鞋在一条线上"}}
+  - {video: "AMySE8KQQK8", start: 25, see: {en: "Mistake: seat far behind the feet", zh: "错误：臀部远远落在双脚后面"}}
+sources:
+  V1: {video: "AMySE8KQQK8"}
+  V2: {video: "lT4DYWruf_M"}
+  V3: {video: "CLR0E_fGxgc"}

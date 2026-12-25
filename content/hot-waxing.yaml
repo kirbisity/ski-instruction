@@ -1,0 +1,27 @@
+title: {en: "Hot waxing", zh: "打蜡"}
+about: {en: "Melted wax protects your skis and helps them glide.", zh: "融化的板蜡能保护雪板，也让雪板更好滑。"}
+before: {en: "Work in fresh air, wear gloves, and never leave a hot iron. Keep your skin off the iron and wax. Dry all cleaner fully and move bottles away first, because they catch fire.", zh: "在通风的地方操作，戴好手套，热熨斗旁边不能离人。皮肤不要碰到熨斗和热蜡。清洁剂会着火，所以开始前先等它完全干透，并把瓶子拿远。"}
+steps:
+  - {en: "Clean the base and let it dry fully.", zh: "清洁板底，等它完全干透。", src: [V1, V2]}
+  - {en: "Set a ski iron to the heat on the wax packet.", zh: "用雪板专用熨斗，按蜡包装上的温度设定。", src: [V1, V2]}
+  - {en: "Drip on wax and spread it with a moving iron.", zh: "滴上板蜡，熨斗不停移动，把蜡抹开。", src: [V1, V2]}
+  - {en: "Let the ski cool for at least an hour.", zh: "让雪板冷却至少一小时。", src: [V1]}
+  - {en: "Scrape off almost all the wax, then brush the base.", zh: "几乎刮掉所有的蜡，再刷板底。", src: [V1, V2]}
+feel: {en: "You brush, and no more wax dust comes off.", zh: "刷的时候，不再有蜡粉掉下来。"}
+mistakes:
+  - see: {en: "The iron smokes.", zh: "熨斗冒烟。"}
+    fix: {en: "Lift it, let it cool, and do not breathe the smoke.", zh: "拿起熨斗，等它降温，不要吸入烟。"}
+  - see: {en: "Your skis feel slow with new wax.", zh: "刚打完蜡，雪板却很涩。"}
+    fix: {en: "Scrape and brush more.", zh: "再多刮、多刷。"}
+  - see: {en: "The base has blisters or pale spots.", zh: "板底起泡或发白。"}
+    fix: {en: "Take it to a shop, and keep the iron moving.", zh: "送到雪具店，以后熨斗要一直移动。"}
+watch:
+  - {video: "1Xt1gZfZ2Rw", start: 58, see: {en: "Wax drips from the iron to the base", zh: "蜡从熨斗滴到板底"}}
+  - {video: "1Xt1gZfZ2Rw", start: 66, see: {en: "Flat iron moves, wet wax follows", zh: "熨斗平放移动，后面留下湿蜡"}}
+  - {video: "1Xt1gZfZ2Rw", start: 101, see: {en: "Scraper held in both hands", zh: "双手握住刮板"}}
+  - {video: "1Xt1gZfZ2Rw", start: 123, see: {en: "Long, quick strokes toward the tail", zh: "朝板尾快速长刷"}}
+sources:
+  V1: {video: "1Xt1gZfZ2Rw"}
+  V2: {video: "MewcBdF5TJk"}
+  V3: {video: "IP622fZJxlo"}
+  W1: {name: "Swix HS6 Blue glide wax", url: "https://swixsport.com/us/hs6-blue-6c-12c-180g--HS06-18-V"}

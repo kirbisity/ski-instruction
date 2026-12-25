@@ -1,0 +1,24 @@
+title: {en: "A-frame"}
+about: {en: "Your knees pinch together, so your shins make an A shape.", zh: "两个膝盖夹在一起，小腿形成字母 A 的形状。"}
+steps:
+  - {en: "Ask a shop to check your edges and your boot fit.", zh: "请雪具店检查板刃，还有雪鞋是否合适。", src: [V2, V3]}
+  - {en: "Make slow, sliding turns and turn both legs the same amount.", zh: "慢慢搓雪转弯，两条腿转得一样多。", src: [V1]}
+  - {en: "Turn your legs until a gap opens between your knees.", zh: "继续转腿，直到膝盖之间出现空隙。", src: [V1]}
+  - {en: "Roll your inside knee into the turn.", zh: "内侧膝盖向弯内倾。", src: [V2]}
+  - {en: "Keep your inside ski light.", zh: "内侧板保持轻。", src: [V2]}
+feel: {en: "Your shins lean the same way, with space between your knees.", zh: "两条小腿倾向同一侧，膝盖之间有空隙。"}
+mistakes:
+  - see: {en: "Only your outside leg works.", zh: "只有外侧腿在用力。"}
+    fix: {en: "Roll your inside foot onto its little-toe side.", zh: "内侧脚向外刃方向倾。"}
+  - see: {en: "You stand on your inside ski.", zh: "重量站在内侧板上。"}
+    fix: {en: "Drag your outside pole lightly and keep your chest upright.", zh: "轻轻拖着外侧雪杖，胸口保持直立。"}
+  - see: {en: "Your hip twists out.", zh: "髋部向外扭。"}
+    fix: {en: "Hold your poles across your hips and keep them square.", zh: "雪杖横放在髋部前，别让它转。"}
+watch:
+  - {video: "oWKkcE1bn04", start: 72, see: {en: "Shins almost parallel in a turn", zh: "转弯时，两条小腿几乎平行"}}
+  - {video: "oWKkcE1bn04", start: 94, see: {en: "Both legs turned, with space between the knees", zh: "两条腿都转，膝盖之间有空隙"}}
+  - {video: "oWKkcE1bn04", start: 42, see: {en: "Mistake: knees close together, feet wide", zh: "错误：膝盖靠拢，双脚分开"}}
+sources:
+  V1: {video: "oWKkcE1bn04"}
+  V2: {video: "6hy5S7CjSak"}
+  V3: {video: "r4D-cfWlERo"}

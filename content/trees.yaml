@@ -1,0 +1,25 @@
+title: {en: "Tree skiing", zh: "树林滑雪"}
+about: {en: "Link quick turns through the gaps between trees.", zh: "在树与树的空隙之间，快速连续转弯。"}
+before: {en: "Keep far from trunks, because tree wells, the soft holes there, can kill. Ski with a partner in sight, a helmet, a whistle and no pole straps. Stay out of closed trees, which can avalanche.", zh: "离树干远一点，因为树干周围松软的雪坑叫树井，掉进去会致命。和同伴一起滑，互相看得见，戴头盔，带哨子，手不要套杖带。不要进入关闭的树林，那里可能发生雪崩。"}
+steps:
+  - {en: "Start on a gentle run where the trees are far apart.", zh: "从树木稀疏的缓坡开始。", src: [V1, V2]}
+  - {en: "Look at the gaps, not at the trees.", zh: "看空隙，不要看树。", src: [V1, V2]}
+  - {en: "Plan two or three turns ahead.", zh: "提前想好后面两三个弯。", src: [V2]}
+  - {en: "Make quick, round turns with your chest facing downhill.", zh: "弯要又快又圆，胸口朝向山下。", src: [V1, V2]}
+  - {en: "Stop after a few turns, look, then go again.", zh: "转几个弯就停下看看，再继续滑。", src: [V1]}
+feel: {en: "You always know your next gap, and you can stop at once.", zh: "你总知道下一个空隙在哪，也能马上停下。"}
+mistakes:
+  - see: {en: "You drift toward a tree.", zh: "滑着滑着靠近一棵树。"}
+    fix: {en: "Look at the space beside it.", zh: "看树旁边的空隙。"}
+  - see: {en: "You cannot stop in time.", zh: "来不及停下。"}
+    fix: {en: "Leave the trees and practise fast stops on an open run.", zh: "离开树林，到开阔雪道上练急停。"}
+  - see: {en: "Your partner falls into a tree well.", zh: "同伴掉进树井。"}
+    fix: {en: "Call for help and clear snow from their face at once.", zh: "马上呼救，并立刻清开同伴脸部周围的雪。"}
+watch:
+  - {video: "w1n4RESKj-o", start: 558, see: {en: "Skier follows the open gap", zh: "沿着树间的空隙滑"}}
+  - {video: "HlTKtm28ii4", start: 139, see: {en: "Hands forward, eyes looking ahead", zh: "双手向前，眼睛看前方"}}
+  - {video: "w1n4RESKj-o", start: 330, see: {en: "Skis turn across for a quick stop", zh: "雪板横过来，快速停下"}}
+  - {video: "w1n4RESKj-o", start: 632, see: {en: "Pole reaches down the hill", zh: "雪杖伸向山下"}}
+sources:
+  V1: {video: "w1n4RESKj-o"}
+  V2: {video: "HlTKtm28ii4"}

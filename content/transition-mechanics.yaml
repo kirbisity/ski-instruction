@@ -1,0 +1,27 @@
+title: {en: "Changing edges", zh: "换刃"}
+about: {en: "Let go of one turn and move smoothly into the next.", zh: "放开上一个弯，顺畅进入下一个弯。"}
+steps:
+  - {en: "Soften your outside leg before the old turn ends.", zh: "上一个弯结束前，先放松外侧腿。", src: [V3]}
+  - {en: "Let your body move across your skis.", zh: "让身体越过雪板。", src: [V1, V3]}
+  - {en: "Rise a little when slow, but stay low when fast.", zh: "慢速时稍微起身，快速时保持低姿态。", src: [V1, V2]}
+  - {en: "Roll your feet and knees onto the new edges.", zh: "双脚和膝盖一起倾到新的板刃上。", src: [V1]}
+  - {en: "Let your new outside leg get long slowly.", zh: "新的外侧腿慢慢伸长。", src: [V5]}
+feel: {en: "Your skis feel flat and light, then the new edges catch you.", zh: "雪板先变平、变轻，然后新的板刃接住你。"}
+mistakes:
+  - see: {en: "You ride across the hill and start the turn late.", zh: "斜着滑很久，转弯开始得晚。"}
+    fix: {en: "Soften your outside leg earlier.", zh: "早一点放松外侧腿。"}
+  - see: {en: "You stand up tall and lose contact with the snow.", zh: "站得太高，雪板离开雪面。"}
+    fix: {en: "Stay lower as you change edges.", zh: "换刃时身体放低。"}
+  - see: {en: "You fall to the inside.", zh: "身体倒向弯内。"}
+    fix: {en: "Let go of the old turn more gently.", zh: "更柔和地放开上一个弯。"}
+watch:
+  - {video: "OKCvnIV6pQU", start: 171, see: {en: "From one side, through flat, to the other", zh: "从一侧经过放平，再到另一侧"}}
+  - {video: "I4lz19bZK2U", start: 10, see: {en: "Skis flat, legs bent, hands forward", zh: "雪板放平，双腿弯曲，双手向前"}}
+  - {video: "OKCvnIV6pQU", start: 57, see: {en: "Outside leg long, inside leg very short", zh: "外侧腿伸长，内侧腿收得很短"}}
+sources:
+  V1: {video: "OKCvnIV6pQU"}
+  V2: {video: "I4lz19bZK2U"}
+  V3: {video: "ElOhJyNPjUE"}
+  V4: {video: "LWnRtzmlB0Y"}
+  V5: {video: "04lRa4TffGs"}
+  V6: {video: "nc4a929kRM4"}

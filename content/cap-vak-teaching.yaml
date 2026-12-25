@@ -1,0 +1,28 @@
+title: {en: "Teaching a skier"}
+about: {en: "Show it, say it, and let the skier feel it.", zh: "做给对方看，讲给对方听，让对方自己感受。"}
+steps:
+  - {en: "Agree on a goal and choose a run that feels safe.", zh: "一起定好目标，选一条让人安心的雪道。", src: [V2, D1]}
+  - {en: "Show the move and name it in a few words.", zh: "示范动作，用几个字说出名字。", src: [I]}
+  - {en: "Let the skier try it and explore.", zh: "让学员自己试，自己摸索。", src: [V2]}
+  - {en: "Praise the exact moment it works.", zh: "动作做对的那一刻，马上表扬。", src: [V3]}
+  - {en: "Ask what they felt before you correct them.", zh: "先问对方有什么感觉，再纠正。", src: [V3]}
+feel: {en: "The skier can tell you what changed and how it felt.", zh: "学员能说出哪里变了，是什么感觉。"}
+mistakes:
+  - see: {en: "The skier stops listening.", zh: "学员不再听了。"}
+    fix: {en: "Talk less and ski more.", zh: "少讲，多滑。"}
+  - see: {en: "The skier looks scared or lost.", zh: "学员看起来害怕或迷茫。"}
+    fix: {en: "Try the same task on an easier run.", zh: "换更简单的雪道，做同样的练习。"}
+  - see: {en: "You teach only to a learning style.", zh: "只按某一种“学习风格”来教。"}
+    fix: {en: "Use showing, telling and feeling with everyone.", zh: "对每个人都要示范、讲解和体会。"}
+watch:
+  - {video: "I5wzlTX6W2M", start: 31, see: {en: "The student is at the centre of teaching", zh: "教学以学员为中心"}}
+  - {video: "QkI7p4QzysE", start: 1340, see: {en: "The steps of a good lesson", zh: "一堂好课的步骤"}}
+  - {video: "7HZ9jmq4kwo", start: 114, see: {en: "Coach tells the group before they try", zh: "学员尝试之前，教练先讲解"}}
+sources:
+  V1: {video: "I5wzlTX6W2M"}
+  V2: {video: "QkI7p4QzysE"}
+  V3: {video: "ew3XNVo9gKQ"}
+  D1: {name: "The Learning Connection and Discipline-Specific Fundamentals", url: "https://thesnowpros.org/wp-content/uploads/2025/01/PSIA-AASI_LearningConnection_and_Discipline-Specific_Fundamentals_2023-compressed-2.pdf"}
+  D2: {name: "Psychomotor: What the heck is that?", url: "https://www.psia-rm.org/2024/12/05/psychomotor-what-the-heck-is-that-by-katie-mchugh/"}
+  D3: {name: "The Modality-Specific Learning Style Hypothesis: A Mini-Review", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6113575/"}
+  V4: {video: "7HZ9jmq4kwo"}

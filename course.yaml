@@ -1,0 +1,74 @@
+# The order to learn in, and the words around the lessons.
+units:
+  - {name: {en: First slides, zh: 第一次滑行}, goal: {en: "Stand, glide, stop and get up again on a gentle slope.", zh: "在缓坡上站稳、滑行、停下，摔倒后自己站起来。"},
+     lessons: [boot-fitting, athletic-stance, side-stepping, getting-up, straight-run, gliding-wedge]}
+  - {name: {en: First turns, zh: 第一次转弯}, goal: {en: "Link round turns and start to bring your skis together.", zh: "连续转弯，并开始让双板平行。"},
+     lessons: [wedge-turns, fore-aft-balance, shuffle, hopping, side-slipping, garlands, wedge-christie]}
+  - {name: {en: Parallel skiing, zh: 平行转弯}, goal: {en: "Ski easy runs with matching skis, and stop when you want.", zh: "双板平行滑简单的雪道，想停就停。"},
+     lessons: [skidded-parallel, outside-ski-pressure, edging-slip-stop, hockey-stops, inside-leg-management, line-choice-vision, skating, mini-wedge, lazy-leg, backseat]}
+  - {name: {en: How a turn works, zh: 转弯的原理}, goal: {en: "Learn each part of a turn, one at a time.", zh: "把转弯拆开，一次学一个部分。"},
+     lessons: [turn-phases, skill-rotary, skill-pressure, skill-edging, dirt, upper-lower-separation, chair-leg-rotation, over-rotation, z-turns]}
+  - {name: {en: Carving, zh: 刻滑}, goal: {en: "Leave two clean lines in the snow.", zh: "在雪上留下两条干净的线。"},
+     lessons: [railroad-tracks, j-turns, carving, inclination-angulation, transition-mechanics, stork-turns, one-ski, pole-drills, white-pass-turns, a-frame, hip-dump, banking]}
+  - {name: {en: Short turns, zh: 小弯}, goal: {en: "Turn quickly while your upper body stays quiet.", zh: "上身保持稳定，双腿快速转弯。"},
+     lessons: [pole-plant, falling-leaf, pivot-slips, pivot-turns, dynamic-short-turns, funnel-turns]}
+  - {name: {en: The whole mountain, zh: 各种雪况}, goal: {en: "Ski ice, bumps, steep slopes, deep snow and trees.", zh: "冰面、蘑菇、陡坡、粉雪和树林。"},
+     lessons: [ice, moguls, dolphin-turns, steeps, jump-turns, crud, powder, trees]}
+  - {name: {en: Air and park, zh: 跳跃和地形公园}, goal: {en: "Jump, spin, slide and land on purpose.", zh: "起跳、转体、滑道具，稳稳落地。"},
+     lessons: [switch, straight-airs, side-hits, t-set, spin-180, butters, box-slides, rails, grabs, spin-360, halfpipe]}
+  - {name: {en: Teaching and ski care, zh: 教学和雪板保养}, goal: {en: "Help a friend learn, and look after your skis.", zh: "帮朋友学滑雪，照顾好自己的雪板。"},
+     lessons: [cap-vak-teaching, binding-mount, hot-waxing, edge-tuning, base-repair, stone-grinding]}
+
+words:
+  brand: {en: Ski in 3D, zh: 3D 学滑雪}
+  headline: {en: Learn to ski in 3D, zh: 用 3D 学滑雪}
+  intro: {en: "{n} short lessons. Watch the move, turn it around, slow it down, then try it.", zh: "{n} 节短课。看动作，换角度，放慢看，再去练。"}
+  menu: {en: Main menu, zh: 主菜单}
+  lessons: {en: Lessons, zh: 课程}
+  fix: {en: Fix a problem, zh: 纠正错误}
+  fix_intro: {en: "Find what goes wrong when you ski, and what to do about it.", zh: "找到你的问题，看看怎么改。"}
+  fix_search: {en: "Search, for example: lean back", zh: "搜索，例如：后坐"}
+  start: {en: Start lesson 1, zh: 从第 1 课开始}
+  continue: {en: Continue, zh: 继续学习}
+  search: {en: "Search lessons, for example: ice", zh: "搜索课程，例如：冰面"}
+  count: {en: "# of # lessons done", zh: "已完成 # / # 课"}
+  units: {en: Units, zh: 单元}
+  unit: {en: "Lessons in unit {n}", zh: "第 {n} 单元的课程"}
+  none: {en: "Nothing found. Try one simple word.", zh: "没有找到。换一个简单的词试试。"}
+  before: {en: "Before you try it:", zh: "练习之前："}
+  do: {en: What to do, zh: 怎么做}
+  feel: {en: "It works when", zh: "做对的感觉"}
+  mistakes: {en: Common mistakes, zh: 常见错误}
+  watch: {en: Watch real skiers, zh: 看真人示范}
+  youtube: {en: "Clips play from YouTube after you press one.", zh: "视频来自 YouTube，点击后播放，多为英文。需要能访问 YouTube。"}
+  back: {en: Back, zh: 上一课}
+  next: {en: Next, zh: 下一课}
+  mark: {en: Mark as done, zh: 标记为已学会}
+  marked: {en: "Done ✓", zh: "已学会 ✓"}
+  sources: {en: Sources for this lesson, zh: 本课资料来源}
+  used: {en: "steps {steps}", zh: "步骤 {steps}"}
+  about: {en: "Safety, sources and credits", zh: 安全、来源和致谢}
+  credits: {en: Video credits, zh: 视频致谢}
+  caution: {en: "Made by an AI from public ski videos. No ski instructor has checked it. Skiing can seriously injure you, so learn with a qualified instructor.", zh: "本站由 AI 根据公开滑雪视频整理，没有经过滑雪教练审核。滑雪可能造成严重受伤，请跟随有资质的滑雪教练学习。"}
+
+about:
+  - name: {en: Stay safe, zh: 注意安全}
+    text:
+      - {en: "This site does not replace lessons with a qualified instructor. Skiing can cause serious injury or death.", zh: "本站不能代替有资质的滑雪教练。滑雪可能造成重伤或死亡。"}
+      - {en: "Learn each move on easy slopes. Wear a helmet. Follow the resort's signs and closures.", zh: "先在简单的雪道上练每个动作。戴好头盔。遵守雪场的标志和封闭规定。"}
+      - {en: "Leave jumps, rails, the halfpipe, steep slopes and deep snow until an instructor says you are ready.", zh: "跳台、rail、U型槽、陡坡和深雪，等滑雪教练说你准备好了再试。"}
+      - {en: "Have a certified ski shop mount your bindings and set and test their release.", zh: "固定器要由有认证的雪具店安装，并由他们设定和测试脱离值。"}
+  - name: {en: How it was made, zh: 本站怎么做的}
+    text:
+      - {en: "Claude, an AI made by Anthropic, wrote each lesson in its own words from the videos below. The words were checked against notes from the videos, but mistakes are still possible.", zh: "每节课由 Anthropic 的 AI Claude 根据下面的视频，用自己的话写成。文字已对照资料检查，但仍可能有错。"}
+      - {en: "The 3D skier is a teaching drawing, not a recording of a real person. Angles and timing are made clear, not exact.", zh: "3D 滑雪者是教学示意，不是真人动作记录。角度和时机是为了看得清楚，并不精确。"}
+      - {en: "The 3D models were made for this project's own ski game. The 3D engine is three.js, used under the MIT License.", zh: "3D 模型来自作者自己的滑雪游戏。3D 引擎是 three.js，采用 MIT 许可证。"}
+  - name: {en: About the Chinese pages, zh: 关于中文}
+    text:
+      - {en: "A Chinese ski term is used only when at least two sources agree on it. The other names stay in English.", zh: "滑雪术语只有在至少两个来源一致时才用中文，其他名称保留英文。"}
+  - name: {en: Privacy, zh: 隐私}
+    text:
+      - {en: "There are no accounts, ads or tracking on this site. Lessons you mark as done are saved only in your browser. The English pages load fonts from Google. A video loads from YouTube only after you press it.", zh: "本站没有账号、广告或跟踪。你标记的课程只保存在自己的浏览器里。英文页面会从 Google 加载字体。点击视频后才会连接 YouTube。"}
+  - name: {en: Videos, zh: 视频}
+    text:
+      - {en: "All videos belong to their makers, who have no connection with this site. If you made one and want it removed, or if you find a mistake, please open an issue on GitHub.", zh: "所有视频归原作者所有，他们与本站没有关系。如果你是作者并希望移除，或者发现错误，请在 GitHub 上提出。"}

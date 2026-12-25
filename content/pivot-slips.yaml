@@ -1,0 +1,24 @@
+title: {en: "Pivot slips", zh: "轴转横滑降"}
+about: {en: "Swing both skis from side to side while you slide straight down.", zh: "一边直线下滑，一边让两块雪板左右转。"}
+before: {en: "Side slip and stop easily on a smooth blue run first. On steeper slopes, wear a helmet and choose a clear, open slope below you with no ice.", zh: "先在平整的蓝道上，能轻松横滑降和停下。到更陡的坡，要戴好头盔，选下方开阔、没有障碍、没有冰的地方。"}
+steps:
+  - {en: "Stand across the hill with your chest facing down.", zh: "横着站在坡上，胸口朝向山下。", src: [V1, V2]}
+  - {en: "Flatten both skis at the same time.", zh: "两块雪板同时放平。", src: [V1]}
+  - {en: "Turn both legs while your hips keep facing downhill.", zh: "转动双腿，髋部始终朝向山下。", src: [V1]}
+  - {en: "Finish with both skis fully across the hill.", zh: "转到两块雪板完全横在坡上。", src: [V1, V2]}
+  - {en: "Slip a little, then turn them back.", zh: "向下滑一小段，再转回来。", src: [V1]}
+feel: {en: "You slide down a narrow, straight path, and your chest never turns.", zh: "你沿着一条窄窄的直线下滑，胸口始终不转。"}
+mistakes:
+  - see: {en: "Your upper body swings first.", zh: "上身先甩。"}
+    fix: {en: "Use a gentler slope and turn only your legs.", zh: "换更缓的坡，只转双腿。"}
+  - see: {en: "One ski turns before the other.", zh: "一块雪板比另一块先转。"}
+    fix: {en: "Flatten and turn both skis together.", zh: "两块雪板一起放平，一起转。"}
+  - see: {en: "You drift to the side or forward.", zh: "身体往旁边或往前飘。"}
+    fix: {en: "Keep your body over your feet.", zh: "身体保持在双脚上方。"}
+watch:
+  - {video: "iUuCWQ_2WOo", start: 30, see: {en: "Skis across the hill, chest facing down", zh: "雪板横在坡上，胸口朝向山下"}}
+  - {video: "iUuCWQ_2WOo", start: 35, see: {en: "Knees swing while the body faces down", zh: "膝盖转动，上身朝向山下"}}
+  - {video: "iUuCWQ_2WOo", start: 89, see: {en: "Hips face downhill, skis lie across", zh: "髋部朝向山下，雪板横着"}}
+sources:
+  V1: {video: "iUuCWQ_2WOo"}
+  V2: {video: "_BoHnTFZHL0"}

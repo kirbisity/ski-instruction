@@ -1,0 +1,26 @@
+title: {en: "Skiing switch", zh: "倒滑"}
+about: {en: "Switch means skiing backward while you look over your shoulder.", zh: "倒滑就是一边回头看，一边向后滑。"}
+before: {en: "Ski parallel and hockey stop well going forward first. Wear a helmet on a gentle, wide, nearly empty run. Have a friend watch behind you, and stay off jumps and rails.", zh: "先学会向前滑的平行转弯和冰球刹。戴好头盔，选宽阔、几乎没人的缓坡。请朋友帮你看着后方，不要上跳台和 rail。"}
+steps:
+  - {en: "Stand tall with your weight over your whole foot.", zh: "身体站高，重量放在整个脚掌上。", src: [V1, V2]}
+  - {en: "Move one foot back and turn your body that way.", zh: "一只脚往后收，身体转向那一侧。", src: [V1]}
+  - {en: "Look over the shoulder on the outside of the turn.", zh: "从弯外侧的肩膀向后看。", src: [V2]}
+  - {en: "Press on the downhill ski to turn.", zh: "压住山下板来转弯。", src: [V1]}
+  - {en: "Turn both skis sideways and hold your edges to stop.", zh: "两块雪板横过来，立住刃停下。", src: [V1]}
+feel: {en: "You see where you are going, and your skis stay almost parallel.", zh: "你看得清要去的方向，雪板也几乎平行。"}
+mistakes:
+  - see: {en: "You bend over to see behind you.", zh: "弯腰去看后面。"}
+    fix: {en: "Move one foot back, turn your hips and stand tall.", zh: "一只脚往后收，转动髋部，身体站高。"}
+  - see: {en: "Your skis push against each other.", zh: "两块雪板互相顶着。"}
+    fix: {en: "Turn the open leg back in.", zh: "把打开的那条腿转回来。"}
+  - see: {en: "An edge catches when you stop.", zh: "停下时板刃卡住。"}
+    fix: {en: "Stay on your uphill edges.", zh: "一直用靠山上那侧的板刃。"}
+watch:
+  - {video: "VauZQu3er8w", start: 30, see: {en: "One foot back, body turned to the side", zh: "一只脚在后，身体侧着"}}
+  - {video: "_uvMTISJ4ZI", start: 75, see: {en: "Hips and chest open, head over the shoulder", zh: "髋部和胸口打开，头转过肩膀"}}
+  - {video: "VauZQu3er8w", start: 123, see: {en: "Eyes look back as the tails lead", zh: "眼睛向后看，板尾在前面走"}}
+  - {video: "_uvMTISJ4ZI", start: 241, see: {en: "Mistake: skis make a big backward wedge", zh: "错误：倒滑时犁式开得太大"}}
+sources:
+  V1: {video: "VauZQu3er8w"}
+  V2: {video: "_uvMTISJ4ZI"}
+  V3: {video: "54j7Jt1jXzc"}

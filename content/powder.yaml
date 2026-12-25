@@ -1,0 +1,26 @@
+title: {en: "Powder", zh: "粉雪"}
+about: {en: "Powder is deep, soft snow, so bounce in rhythm and turn when light.", zh: "粉雪又深又软，要有节奏地起伏，趁雪板变轻时转弯。"}
+before: {en: "Wear a helmet. Never leave controlled runs without avalanche training, rescue gear, a forecast and equipped partners, or a guide. Deep snow and tree wells can suffocate, so avoid trees and watch your partner.", zh: "戴好头盔。绝不要离开有管控的雪道，除非受过雪崩培训，带好救援装备，看过雪崩预报，同伴也有同样的装备，或者跟着向导。深雪和树井会让人窒息，所以要远离树木，并看好同伴。"}
+steps:
+  - {en: "Start on a gentle, open run, a short section at a time.", zh: "从开阔的缓坡开始，一次滑一小段。", src: [V3]}
+  - {en: "Stand over the middle of your skis, feet closer than usual.", zh: "站在雪板正中，双脚比平时更靠近。", src: [V2, V3]}
+  - {en: "Bounce up and down with both legs together.", zh: "双腿并在一起，上下弹动。", src: [V1, V2, V3]}
+  - {en: "Press down until the snow feels firm.", zh: "往下压，直到感觉雪变实。", src: [V1]}
+  - {en: "Turn your skis as they rise.", zh: "雪板浮起来时，转动雪板。", src: [V2, V3]}
+feel: {en: "You float up, turn easily, then sink softly again.", zh: "浮起来，轻松转弯，再轻轻沉下去。"}
+mistakes:
+  - see: {en: "You lean back, and your skis go straight.", zh: "身体后仰，雪板只会直着走。"}
+    fix: {en: "Stand over the middle of your skis.", zh: "站回雪板正中。"}
+  - see: {en: "One ski dives and you spin.", zh: "一块雪板扎进雪里，人被带着转。"}
+    fix: {en: "Bring your feet closer and move both legs together.", zh: "双脚靠近些，双腿一起动。"}
+  - see: {en: "You feel stuck and cannot start a turn.", zh: "像被卡住，转不了弯。"}
+    fix: {en: "Sink and press first, then rise.", zh: "先沉下去压雪，再起来。"}
+watch:
+  - {video: "02ds0DzK8T0", start: 90, see: {en: "Feet and legs close together", zh: "双脚和双腿靠在一起"}}
+  - {video: "b2ixGC5uDCE", start: 229, see: {en: "Legs turn, body faces downhill", zh: "双腿转动，身体朝向山下"}}
+  - {video: "02XL-lBf6eg", start: 253, see: {en: "Skis rise near the top, legs folded", zh: "雪板浮到雪面附近，双腿收起"}}
+  - {video: "02XL-lBf6eg", start: 223, see: {en: "Mistake: weight too far back", zh: "错误：重心太靠后"}}
+sources:
+  V1: {video: "02ds0DzK8T0"}
+  V2: {video: "02XL-lBf6eg"}
+  V3: {video: "b2ixGC5uDCE"}

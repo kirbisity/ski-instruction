@@ -1,0 +1,24 @@
+title: {en: "Garlands"}
+about: {en: "Practise half turns across the hill, always on the same side.", zh: "横着穿过雪道，反复练半个弯，每次练同一侧。"}
+steps:
+  - {en: "Look uphill, then ski across the hill on your uphill edges.", zh: "先看山上，再用靠山上的板刃斜滑降。", src: [V1]}
+  - {en: "Tip your downhill foot toward its little toe until the skis slip.", zh: "山下脚往小脚趾一侧倾，直到雪板打滑。", src: [V3]}
+  - {en: "Let the tips drop, but stop before they point straight down.", zh: "让板头往下转，但不要转到正对山下。", src: [V2]}
+  - {en: "Tip your uphill foot, then the other, and curve back uphill.", zh: "先倾山上脚，再倾另一只，弯回山上。", src: [V3]}
+  - {en: "Let the skis slip again before you stop, and repeat.", zh: "停下之前，再让雪板滑下去，重复练习。", src: [V3]}
+feel: {en: "Your feet and knees do the work while your hips stay quiet.", zh: "脚和膝盖在动，髋部很稳。"}
+mistakes:
+  - see: {en: "Your hips tip or twist to start.", zh: "一开始，髋部就倾斜或扭转。"}
+    fix: {en: "Move only your feet and knees.", zh: "只动双脚和膝盖。"}
+  - see: {en: "Your skis will not slip.", zh: "雪板滑不下去。"}
+    fix: {en: "Tip your downhill foot a little more.", zh: "山下脚再多倾一点。"}
+  - see: {en: "Your skis open into a wedge.", zh: "雪板打开，变成了犁式。"}
+    fix: {en: "Tip your downhill foot first.", zh: "先倾山下脚。"}
+watch:
+  - {video: "rIkVSNUXQu4", start: 133, see: {en: "Skis close together and nearly flat", zh: "双板靠近，几乎放平"}}
+  - {video: "rIkVSNUXQu4", start: 231, see: {en: "Both knees tip uphill, upper body quiet", zh: "两个膝盖都往山上倾，上身稳定"}}
+  - {video: "4r7jTzGZfb0", start: 129, see: {en: "Narrow tracks, side by side", zh: "两条窄窄的平行线"}}
+sources:
+  V1: {video: "EqISrTGj088"}
+  V2: {video: "4r7jTzGZfb0"}
+  V3: {video: "rIkVSNUXQu4"}

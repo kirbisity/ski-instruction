@@ -1,0 +1,27 @@
+title: {en: "Edging", zh: "立刃"}
+about: {en: "Edging means tipping your skis so their sides grip the snow.", zh: "立刃就是让雪板倾斜，用侧边抓住雪。"}
+steps:
+  - {en: "Tip your skis from your feet, ankles and knees.", zh: "从双脚、脚踝和膝盖开始倾斜雪板。", src: [V3, V4]}
+  - {en: "Tip both skis by about the same amount.", zh: "双板倾斜得差不多一样多。", src: [V2]}
+  - {en: "Keep your head and shoulders quiet.", zh: "头和肩膀保持稳定。", src: [V4]}
+  - {en: "Move your hips into the turn when you need more edge.", zh: "想要立刃角度更大，就把髋部移向弯内。", src: [V1]}
+  - {en: "Let both skis go flat together at the end.", zh: "转弯结束时，让双板一起放平。", src: [V2]}
+feel: {en: "You feel a light touch on the matching sides of both boots.", zh: "两只脚的同一侧，都能轻轻碰到雪鞋。"}
+mistakes:
+  - see: {en: "One ski tips more, and your legs look like an A.", zh: "一只板倾得更多，双腿像字母 A。"}
+    fix: {en: "Think about tipping both boots together.", zh: "想着让两只雪鞋一起倾斜。"}
+  - see: {en: "Your skis get pushed out sideways.", zh: "雪板被横着推出去。"}
+    fix: {en: "Tip with your feet and knees, and do not push.", zh: "用双脚和膝盖倾斜雪板，不要推。"}
+  - see: {en: "Your shoulders tip in and you lose balance.", zh: "肩膀往弯里倒，失去平衡。"}
+    fix: {en: "Keep your upper body quiet and tip from your feet.", zh: "上身保持稳定，从双脚开始倾斜。"}
+watch:
+  - {video: "hlxAg7N0p50", start: 99, see: {en: "Both skis tipped about the same", zh: "双板倾斜得差不多一样多"}}
+  - {video: "W65ySVTs7Xs", start: 228, see: {en: "Knees roll uphill, upper body stays quiet", zh: "膝盖往山上倾，上身稳定"}}
+  - {video: "Uev-_x8je9o", start: 157, see: {en: "Legs tipped in, upper body upright", zh: "双腿往弯内倾，上身直立"}}
+sources:
+  V1: {video: "Uev-_x8je9o"}
+  V2: {video: "hlxAg7N0p50"}
+  V3: {video: "R9nCoxwAv7Y"}
+  V4: {video: "W65ySVTs7Xs"}
+  V5: {video: "UcB3Os-EKWw"}
+  D1: {name: "Alpine Skiing Technical Skills Performance Guide", url: "https://thesnowpros.org/wp-content/uploads/2025/01/alpine-ski-performance_guide-jan24.pdf"}

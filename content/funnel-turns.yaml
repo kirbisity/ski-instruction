@@ -1,0 +1,24 @@
+title: {en: "Funnel turns"}
+about: {en: "Start with wide turns, then make each one smaller, like a funnel.", zh: "先转大弯，再一个比一个小，像漏斗一样。"}
+steps:
+  - {en: "Look down the run and choose marks for your turn width.", zh: "往下看雪道，选好标记，确定弯的宽度。", src: [V1]}
+  - {en: "Begin with a big, relaxed turn.", zh: "先滑一个放松的大弯。", src: [V1]}
+  - {en: "Make each turn a little smaller and quicker.", zh: "每个弯都比上一个小一点、快一点。", src: [V1]}
+  - {en: "Press the front of your skis earlier each time.", zh: "每次都更早压住雪板前部。", src: [V1]}
+  - {en: "For the smallest turns, tip your ankles and knees first.", zh: "最小的弯，先倾脚踝和膝盖。", src: [V2]}
+feel: {en: "Your turns shrink evenly, and your speed stays the same.", zh: "弯均匀地变小，速度保持不变。"}
+mistakes:
+  - see: {en: "Your turns stop getting smaller.", zh: "弯不再变小。"}
+    fix: {en: "Press earlier, or finish with a bigger size.", zh: "更早施压，或者用大一点的弯收尾。"}
+  - see: {en: "Your speed builds.", zh: "速度越来越快。"}
+    fix: {en: "Finish every turn across the hill.", zh: "每个弯都转到雪板横过来。"}
+  - see: {en: "Your shoulders turn with your skis.", zh: "肩膀跟着雪板转。"}
+    fix: {en: "Turn your legs and keep your chest downhill.", zh: "转双腿，胸口保持朝向山下。"}
+watch:
+  - {video: "z-E522xhc4M", start: 548, see: {en: "Wide turn, tall and calm", zh: "大弯，身体高，动作从容"}}
+  - {video: "z-E522xhc4M", start: 563, see: {en: "Tighter turns, lower body", zh: "弯变小，身体放低"}}
+  - {video: "ukjl-VE1L5s", start: 245, see: {en: "Ankles and knees tipped, hands forward", zh: "脚踝和膝盖倾斜，双手向前"}}
+sources:
+  V1: {video: "z-E522xhc4M"}
+  V2: {video: "ukjl-VE1L5s"}
+  V3: {video: "o8oDVHT1kws"}

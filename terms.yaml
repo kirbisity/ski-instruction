@@ -1,0 +1,179 @@
+# Alpine ski glossary, English to mainland Simplified Chinese.
+# confirmed: show zh. unsure / english: keep the English.
+
+# Lesson titles
+- {en: "Athletic stance (ankle, knee, hip flexion)", lesson: "athletic-stance", zh: "运动站姿", status: confirmed, sources: ["https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://www.bilibili.com/video/BV1fkKH6yEj1/"]}
+- {en: "Fore/aft balance (centre of mass over the base of support)", lesson: "fore-aft-balance", zh: "前后平衡", status: unsure, note: "only one source pairs it with fore/aft"}
+- {en: "Inclination vs angulation", lesson: "inclination-angulation", zh: "内倾与反弓", status: confirmed, sources: ["https://www.sohu.com/a/278649840_658472", "https://post.smzdm.com/p/a46z3dox/", "https://m.huanqiu.com/article/9CaKrnK3LIo"], note: "内倾 = inclination, 反弓 = angulation; see their own entries"}
+- {en: "Inside leg management (active flexing, knee and ankle roll)", lesson: "inside-leg-management", zh: null, status: english}
+- {en: "Line choice and visual focus (looking ahead)", lesson: "line-choice-vision", zh: "线路选择", status: unsure, note: "only the line-choice half is attested, and not as a named skill"}
+- {en: "Ski-to-ski pressure control (outside ski dominance)", lesson: "outside-ski-pressure", zh: "外侧板承重", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://post.smzdm.com/p/al4m4geg"], note: "names the outside-ski half of the title; coaches also say 外脚承重"}
+- {en: "Pole plant (arm forward, wrist-driven, timing, touch vs solid plant)", lesson: "pole-plant", zh: "点杖", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese"]}
+- {en: "Transition mechanics (release, crossover, early edge, rebound)", lesson: "transition-mechanics", zh: "换刃", status: confirmed, sources: ["https://www.sohu.com/a/118081834_227144", "https://www.fuyuski.co/zh-hans/blog/ski-parallel-turn"], note: "literally edge change; the usual name for this phase"}
+- {en: "Upper/lower body separation (counter, independent leg rotation)", lesson: "upper-lower-separation", zh: "上下身分离", status: confirmed, sources: ["https://www.sohu.com/a/193899518_654928", "https://www.bilibili.com/video/BV12e4y1h7L7/", "https://m.huanqiu.com/article/9CaKrnK3LIo"]}
+- {en: "Teaching models: CAP and VAK (and the Learning Connection)", lesson: "cap-vak-teaching", zh: null, status: english, note: "PSIA model; no Chinese name found"}
+- {en: "DIRT: duration, intensity, rate, timing", lesson: "dirt", zh: null, status: english, note: "PSIA acronym; no Chinese name found"}
+- {en: "Skill: edging", lesson: "skill-edging", zh: "立刃", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://sites.google.com/site/chineseskimoguls/techniques/aboutmogul", "https://www.sohu.com/a/278649840_658472"]}
+- {en: "Skill: pressure", lesson: "skill-pressure", zh: "压力", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf"], note: "one source calls the skill 控压 (pressure control)"}
+- {en: "Skill: rotary", lesson: "skill-rotary", zh: "旋转", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/291938405_120067376", "https://www.sohu.com/a/193899518_654928"]}
+- {en: "Turn phases: initiation, shaping, release", lesson: "turn-phases", zh: "入弯、弯中、出弯", status: unsure, note: "入弯 and 出弯 are confirmed; no settled name for the middle phase or the set"}
+- {en: "Carving (long, medium and short radius)", lesson: "carving", zh: "刻滑", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/278649840_658472", "https://www.xgame.org.cn/xfeature/18662.html"], note: "卡宾 is an equally common loanword among two-ski skiers"}
+- {en: "Crud and variable snow", lesson: "crud", zh: "烂雪", status: unsure, note: "sources disagree: one uses 烂雪 for crud, another for slush"}
+- {en: "Dynamic short turns (skidded and slarve)", lesson: "dynamic-short-turns", zh: "动态小弯", status: unsure, note: "one source; 搓雪小弯 (skidded short turn) is common but narrower"}
+- {en: "Gliding wedge", lesson: "gliding-wedge", zh: "犁式直滑降", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://m.sohu.com/a/437236852_809144/", "https://www.huanqiu.com/article/9CaKrnK4kme"], note: "also 犁式滑行, 犁式滑降"}
+- {en: "Ice and hardpack", lesson: "ice", zh: "冰面", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://news.qq.com/rain/a/20250901A03PHP00"]}
+- {en: "Jump turns", lesson: "jump-turns", zh: "跳转", status: unsure, note: "跳转, 跳跃转弯 and 跳跃式转弯 all appear; no settled form"}
+- {en: "Moguls and bumps", lesson: "moguls", zh: "蘑菇", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.theworldofchinese.com/2022/01/slope-slang-talk-like-a-skier/", "https://sites.google.com/site/chineseskimoguls/techniques/aboutmogul"], note: "猫跳 is moguls as a discipline; 雪包 is the plain word for a bump"}
+- {en: "Pivot turns", lesson: "pivot-turns", zh: null, status: english, note: "only pivot itself (轴转) was found, in one source"}
+- {en: "Powder", lesson: "powder", zh: "粉雪", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.xgame.org.cn/xfeature/18662.html"]}
+- {en: "Skating (on alpine skis)", lesson: "skating", zh: "蹬冰式滑行", status: confirmed, sources: ["https://jingyan.baidu.com/article/456c463bb3baed4a5931442b.html", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html"], note: "Beijing standard writes 蹬冰滑行"}
+- {en: "Skidded parallel turns", lesson: "skidded-parallel", zh: "搓雪平行转弯", status: unsure, note: "搓雪 and 平行转弯 are each confirmed; the combined name varies by source"}
+- {en: "Steeps", lesson: "steeps", zh: "陡坡", status: confirmed, sources: ["https://www.sohu.com/a/118081834_227144", "https://gs.ctrip.com/html5/you/travels/1421/4040833.html"]}
+- {en: "Straight running", lesson: "straight-run", zh: "直滑降", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://www.bilibili.com/video/BV1Rt4y1z71t/"]}
+- {en: "Switch (reverse) skiing", lesson: "switch", zh: "倒滑", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/339647516_654928", "https://www.chinanews.com/ty/2026/01-22/10556740.shtml"], note: "snowboarders say 反脚; not used here"}
+- {en: "Trees and glades", lesson: "trees", zh: "树林滑雪", status: confirmed, sources: ["https://www.sohu.com/a/280039727_658472", "http://www.heliskichina.cn/guide/treeskiing"], note: "slang: 小树林"}
+- {en: "Wedge christie", lesson: "wedge-christie", zh: "半犁式转弯", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://www.sohu.com/a/291938405_120067376"], note: "matched by definition: wedge entry, skis brought parallel"}
+- {en: "Wedge turns", lesson: "wedge-turns", zh: "犁式转弯", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese"]}
+- {en: "Box slides: 50-50 and boardslide", lesson: "box-slides", zh: "呲箱子", status: unsure, note: "one source; box itself is 箱子, 铁箱 or 雪箱"}
+- {en: "Butters and ground tricks", lesson: "butters", zh: "平花", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK5Hdz", "https://www.bilibili.com/video/av29294321/"], note: "covers ground tricks as a group; butter alone has its own entry"}
+- {en: "Grabs", lesson: "grabs", zh: "抓板", status: confirmed, sources: ["https://m.thepaper.cn/baijiahao_25684898", "https://news.bjd.com.cn/2022/02/09/10040116.shtml", "https://www.yzwb.net/news/ty/202602/t20260210_320593.html"]}
+- {en: "Halfpipe", lesson: "halfpipe", zh: "U型槽", status: confirmed, sources: ["https://www.thepaper.cn/newsDetail_forward_29212260", "https://www.xgame.org.cn/xfeature/18662.html"], note: "also U型池; the Olympic event is U型场地技巧"}
+- {en: "Rails", lesson: "rails", zh: "铁杆", status: unsure, note: "sources disagree: 道具杆, 铁杆, 滑轨; the act of sliding is 呲杆"}
+- {en: "Side hits", lesson: "side-hits", zh: null, status: english}
+- {en: "180 spin (to switch, from switch)", lesson: "spin-180", zh: "转体180度", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK5Hdz", "https://news.bjd.com.cn/2022/02/09/10040116.shtml"], note: "转体 = spin"}
+- {en: "360 and bigger spins", lesson: "spin-360", zh: "转体360度", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK5Hdz", "https://news.bjd.com.cn/2022/02/09/10040116.shtml"], note: "转体 = spin"}
+- {en: "Straight airs and small jumps", lesson: "straight-airs", zh: "直跳", status: unsure, note: "one source; another uses 直跳 for popping on flat snow"}
+- {en: "A-frame (inside leg not tipping with the outside leg)", lesson: "a-frame", zh: "K腿", status: unsure, note: "common skier slang, but sources dispute that it equals A-frame; A字 also means a wedge"}
+- {en: "Backseat (aft stance)", lesson: "backseat", zh: "后坐", status: confirmed, sources: ["https://news.qq.com/rain/a/20250901A03PHP00", "https://huanqiu.com/article/9CaKrnK3USC", "https://www.sohu.com/a/291938405_120067376"], note: "重心后坐 in full"}
+- {en: "Banking (leaning in without angulation)", lesson: "banking", zh: "内倒", status: unsure, note: "found on one forum only; 里倒 also seen"}
+- {en: "Hip dump", lesson: "hip-dump", zh: null, status: english}
+- {en: "Lazy inside leg", lesson: "lazy-leg", zh: null, status: english}
+- {en: "Mini-wedge (inside edge released late at turn entry)", lesson: "mini-wedge", zh: "小犁式", status: unsure, note: "one source"}
+- {en: "Over-rotation (upper body leading the turn)", lesson: "over-rotation", zh: "上身带转", status: confirmed, sources: ["https://www.bilibili.com/video/BV12e4y1h7L7/", "https://jingxuan.douyin.com/m/video/7463872950861696297"], note: "coaching phrase: upper body leads the turn"}
+- {en: "Z-shaped turns and braking", lesson: "z-turns", zh: "Z字弯", status: unsure, note: "one source"}
+- {en: "Chair leg-rotation drill (the thighbone, or femur, turning in the hip socket)", lesson: "chair-leg-rotation", zh: null, status: english}
+- {en: "Dolphin turns", lesson: "dolphin-turns", zh: "豚跳", status: confirmed, sources: ["https://www.sohu.com/a/199585487_672227", "https://huanqiu.com/article/9CaKrnK5Hdz", "https://www.bilibili.com/video/BV16YzQYSEJu/"]}
+- {en: "Edging drills (slip and stop)", lesson: "edging-slip-stop", zh: null, status: english}
+- {en: "Falling leaf", lesson: "falling-leaf", zh: "落叶飘", status: confirmed, sources: ["https://www.sohu.com/a/192284920_654928", "https://www.zhihu.com/question/574926370"], note: "better known from snowboarding, but used for two skis too"}
+- {en: "Funnel turns", lesson: "funnel-turns", zh: null, status: english}
+- {en: "Garlands", lesson: "garlands", zh: null, status: english, note: "only literal translations found"}
+- {en: "Standing up from a crash", lesson: "getting-up", zh: "站起", status: confirmed, sources: ["https://www.bilibili.com/video/BV1Rt4y1z71t/", "https://www.sohu.com/a/509284538_114830"]}
+- {en: "Hockey stops and hockey turns", lesson: "hockey-stops", zh: "冰球刹", status: confirmed, sources: ["https://www.sohu.com/a/193899518_654928", "https://www.bilibili.com/video/av44032736/", "https://www.bilibili.com/video/BV16YzQYSEJu/"], note: "also 平行式刹车"}
+- {en: "Hopping", lesson: "hopping", zh: "小跳", status: unsure, note: "descriptive use only, not a settled drill name"}
+- {en: "J-turns", lesson: "j-turns", zh: "J型弯", status: confirmed, sources: ["https://m.sohu.com/a/437236852_809144/", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html"], note: "Beijing standard writes J型转弯"}
+- {en: "One-ski skiing and inside-ski lift", lesson: "one-ski", zh: "单脚滑行", status: confirmed, sources: ["https://www.bilibili.com/video/BV16YzQYSEJu/", "http://ap.goski.cn/go.php?a=1035&shareID=147496324718841&sign=5a02502b71a1d0392c1a41d87aa492ab"], note: "covers one-ski skiing; no name confirmed for the inside-ski lift"}
+- {en: "Pivot slips", lesson: "pivot-slips", zh: "轴转横滑降", status: confirmed, sources: ["https://www.bilibili.com/video/BV1Hs4y137FB/", "https://www.bilibili.com/video/BV1xb4y1L756/"], note: "the national standard describes the same move as 变向横滑降"}
+- {en: "Pole drills: dragging and holding", lesson: "pole-drills", zh: "拖杖", status: unsure, note: "dragging only, and informal"}
+- {en: "Railroad tracks", lesson: "railroad-tracks", zh: "铁轨弯", status: confirmed, sources: ["https://www.bilibili.com/video/BV1Wj41137zx/", "https://www.douyin.com/shipin/7317381150685661225"]}
+- {en: "Shuffle", lesson: "shuffle", zh: "交替滑步", status: unsure, note: "one source, for moving on the flat rather than this drill"}
+- {en: "Side-slipping", lesson: "side-slipping", zh: "横滑降", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://www.sohu.com/a/192284920_654928"], note: "slang: 推坡"}
+- {en: "Side-stepping", lesson: "side-stepping", zh: "横向蹬坡", status: confirmed, sources: ["https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://huanqiu.com/article/9CaKrnK3USC", "https://www.bilibili.com/video/BV1Rt4y1z71t/"]}
+- {en: "Stork turns", lesson: "stork-turns", zh: "鹤弯", status: confirmed, sources: ["https://www.bilibili.com/video/BV1fkKH6yEj1/", "https://zhuanlan.zhihu.com/p/103919812", "https://www.bilibili.com/video/BV16YzQYSEJu/"], note: "also 鹳鸟弯, 鹳式转弯"}
+- {en: "T-set (the wind-up and set for a spin or switch)", lesson: "t-set", zh: null, status: english}
+- {en: "White pass turns", lesson: "white-pass-turns", zh: null, status: english, note: "Chinese sources keep the English name"}
+- {en: "Base repair (P-tex)", lesson: "base-repair", zh: "板底修复", status: confirmed, sources: ["https://www.xgame.org.cn/xfit/10280.html", "https://www.xuenarui.com/maintenance"], note: "P-Tex itself stays in English"}
+- {en: "Binding mounting position (powder vs all-mountain)", lesson: "binding-mount", zh: "固定器安装点", status: unsure, note: "only one forum source for the mounting point"}
+- {en: "Boot fitting and cuff alignment", lesson: "boot-fitting", zh: "调鞋", status: unsure, note: "not enough independent mainland sources"}
+- {en: "Edge tuning: base bevel, side bevel, deburring", lesson: "edge-tuning", zh: "修刃", status: confirmed, sources: ["https://post.smzdm.com/p/ak8o7389/", "https://www.xuenarui.com/maintenance", "https://m.huanqiu.com/article/9CaKrnJYsok"]}
+- {en: "Hot waxing", lesson: "hot-waxing", zh: "打蜡", status: confirmed, sources: ["https://post.smzdm.com/p/ak8o7389/", "https://www.xuenarui.com/maintenance", "https://m.huanqiu.com/article/9CaKrnJYsok"], note: "general word for waxing; one source says 热蜡 for hot wax"}
+- {en: "Structure and stone grinding", lesson: "stone-grinding", zh: "石磨", status: unsure, note: "literal translation; not confirmed as the usual shop term"}
+
+# General vocabulary
+- {en: "edge", zh: "板刃", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "http://app.goski.cn/go.php?a=1035&shareID=149474790601572"]}
+- {en: "inside ski", zh: "内侧板", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://post.smzdm.com/p/al4m4geg"], note: "also 内板"}
+- {en: "outside ski", zh: "外侧板", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://post.smzdm.com/p/al4m4geg"], note: "also 外板"}
+- {en: "inside edge", zh: "内刃", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK3USC", "https://www.sohu.com/a/118081834_227144", "https://www.huanqiu.com/article/9CaKrnK4kme"], note: "edge on the inner side of the foot; one glossary defines it by the turn centre instead"}
+- {en: "outside edge", zh: "外刃", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK3USC", "https://www.sohu.com/a/118081834_227144"], note: "edge on the outer side of the foot"}
+- {en: "big-toe edge", zh: "内刃", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK3USC", "https://www.sohu.com/a/118081834_227144"], note: "same edge as the inside edge; no toe-based name in Chinese"}
+- {en: "little-toe edge", zh: "外刃", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK3USC", "https://www.sohu.com/a/118081834_227144"], note: "same edge as the outside edge; no toe-based name in Chinese"}
+- {en: "downhill ski", zh: "山下板", status: confirmed, sources: ["https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.sohu.com/a/339647516_654928", "https://www.sohu.com/a/118081834_227144"]}
+- {en: "uphill ski", zh: "山上板", status: confirmed, sources: ["https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.sohu.com/a/339647516_654928", "https://www.sohu.com/a/118081834_227144"]}
+- {en: "fall line", zh: "滚落线", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese"]}
+- {en: "groomed run", zh: "机压雪道", status: confirmed, sources: ["https://www.thepaper.cn/newsDetail_forward_29421866", "https://gs.ctrip.com/html5/you/travels/1421/4040833.html"]}
+- {en: "ski boot", zh: "雪鞋", status: confirmed, sources: ["https://m.huanqiu.com/article/9CaKrnK6gXC", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://post.smzdm.com/p/al4m4geg"], note: "also 雪靴"}
+- {en: "binding", zh: "固定器", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://m.huanqiu.com/article/9CaKrnK6gXC", "https://www.xgame.org.cn/xfeature/18662.html"]}
+- {en: "pole", zh: "雪杖", status: confirmed, sources: ["https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.huanqiu.com/article/9CaKrnK4kme", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html"]}
+- {en: "pole plant", zh: "点杖", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese"]}
+- {en: "ski tip", zh: "板头", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/339647516_654928", "https://www.xgame.org.cn/xfeature/18662.html"]}
+- {en: "ski tail", zh: "板尾", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.xgame.org.cn/xfeature/18662.html", "https://huanqiu.com/article/9CaKrnK3USC"]}
+- {en: "base", zh: "板底", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "http://app.goski.cn/go.php?a=1035&shareID=149474790601572"]}
+- {en: "sidecut", zh: "侧切", status: confirmed, sources: ["http://app.goski.cn/go.php?a=1035&shareID=149474790601572", "https://zh.wikipedia.org/wiki/滑雪板"]}
+- {en: "camber", zh: "拱形", status: confirmed, sources: ["http://app.goski.cn/go.php?a=1035&shareID=149474790601572", "https://www.sohu.com/a/339647516_654928"], note: "the English word is also widely used"}
+- {en: "rocker", zh: "反拱", status: unsure, note: "sources disagree: 反拱, 上翘, or English"}
+- {en: "waist width", zh: "板腰宽度", status: confirmed, sources: ["https://sports.sina.cn/others/winter/2016-02-09/detail-ifxpfhzk9154180.d.html", "https://post.smzdm.com/p/apw09wnx/"]}
+- {en: "wedge / snowplough", zh: "犁式", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/339647516_654928", "https://www.theworldofchinese.com/2022/01/slope-slang-talk-like-a-skier/"], note: "also called 八字"}
+- {en: "wedge stop", zh: "犁式制动", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://www.bilibili.com/video/BV1Rt4y1z71t/"], note: "also 犁式刹车"}
+- {en: "parallel turn", zh: "平行转弯", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.fuyuski.co/zh-hans/blog/ski-parallel-turn", "https://www.bilibili.com/video/BV1Rt4y1z71t/"], note: "also 平行式"}
+- {en: "carve / carving", zh: "刻滑", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/278649840_658472", "https://www.xgame.org.cn/xfeature/18662.html"], note: "also 卡宾"}
+- {en: "skid", zh: "搓雪", status: confirmed, sources: ["https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.sohu.com/a/278649840_658472", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html"]}
+- {en: "short turn", zh: "小弯", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/208092761_654928"], note: "小回转 is equally common"}
+- {en: "medium turn", zh: "中弯", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://m.sohu.com/a/437236852_809144/"]}
+- {en: "long turn", zh: "大弯", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/208092761_654928"], note: "大回转 is also used, but it is the race event giant slalom"}
+- {en: "traverse", zh: "斜滑降", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://www.bilibili.com/video/BV1Rt4y1z71t/"]}
+- {en: "stance", zh: "站姿", status: confirmed, sources: ["https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://www.sohu.com/a/291938405_120067376"]}
+- {en: "centre of mass", zh: "重心", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/339647516_654928"], note: "strictly centre of gravity; what skiers say"}
+- {en: "fore-aft balance", zh: "前后平衡", status: unsure, note: "only one source pairs it with fore/aft"}
+- {en: "backseat", zh: "后坐", status: confirmed, sources: ["https://news.qq.com/rain/a/20250901A03PHP00", "https://huanqiu.com/article/9CaKrnK3USC", "https://www.sohu.com/a/291938405_120067376"]}
+- {en: "angulation", zh: "反弓", status: confirmed, sources: ["https://www.sohu.com/a/278649840_658472", "https://post.smzdm.com/p/a46z3dox/", "https://m.huanqiu.com/article/9CaKrnK3LIo"]}
+- {en: "inclination", zh: "内倾", status: confirmed, sources: ["https://www.sohu.com/a/278649840_658472", "http://bbs.lvye.cn/thread-850934-2-1.html"]}
+- {en: "counter", zh: null, status: english, note: "no settled name; do not use 反弓, which is angulation"}
+- {en: "upper/lower body separation", zh: "上下身分离", status: confirmed, sources: ["https://www.sohu.com/a/193899518_654928", "https://www.bilibili.com/video/BV12e4y1h7L7/", "https://m.huanqiu.com/article/9CaKrnK3LIo"]}
+- {en: "transition", zh: "换刃", status: confirmed, sources: ["https://www.sohu.com/a/118081834_227144", "https://www.fuyuski.co/zh-hans/blog/ski-parallel-turn"], note: "literally edge change"}
+- {en: "edge change", zh: "换刃", status: confirmed, sources: ["https://www.sohu.com/a/118081834_227144", "https://www.fuyuski.co/zh-hans/blog/ski-parallel-turn", "https://sites.google.com/site/chineseskimoguls/techniques/aboutmogul"]}
+- {en: "turn entry / initiation", zh: "入弯", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://sports.sina.com.cn/others/winter/2015-12-11/doc-ifxmpxnx4952508.shtml", "https://news.qq.com/rain/a/20250901A03PHP00"]}
+- {en: "turn exit / completion", zh: "出弯", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://sports.sina.com.cn/others/winter/2015-12-11/doc-ifxmpxnx4952508.shtml", "https://news.qq.com/rain/a/20250901A03PHP00"]}
+- {en: "edging", zh: "立刃", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://sites.google.com/site/chineseskimoguls/techniques/aboutmogul", "https://www.sohu.com/a/278649840_658472"]}
+- {en: "edge angle", zh: "立刃角度", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://post.smzdm.com/p/a46z3dox/"]}
+- {en: "pressure", zh: "压力", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf"]}
+- {en: "rotation", zh: "旋转", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/291938405_120067376", "https://www.sohu.com/a/193899518_654928"]}
+- {en: "steering", zh: "驱转", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://m.sohu.com/a/437236852_809144/"]}
+- {en: "pivot", zh: "轴转", status: unsure, note: "one glossary; otherwise only inside 轴转横滑降"}
+- {en: "up-unweighting / extension", zh: "引身", status: confirmed, sources: ["https://www.sohu.com/a/278649840_658472", "https://www.bilibili.com/video/BV1Rt4y1z71t/", "https://www.sohu.com/a/118081834_227144"]}
+- {en: "crossover", zh: null, status: english, note: "Chinese sources keep the English name"}
+- {en: "slarve", zh: null, status: english}
+- {en: "ice", zh: "冰面", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://news.qq.com/rain/a/20250901A03PHP00"]}
+- {en: "hardpack", zh: "硬雪", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://gs.ctrip.com/html5/you/travels/1421/4039239.html"]}
+- {en: "powder", zh: "粉雪", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.xgame.org.cn/xfeature/18662.html"]}
+- {en: "crud", zh: "烂雪", status: unsure, note: "also used for slush"}
+- {en: "slush", zh: "湿雪", status: unsure, note: "sources disagree: 湿雪, 雪泥, 烂雪"}
+- {en: "moguls", zh: "蘑菇", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.theworldofchinese.com/2022/01/slope-slang-talk-like-a-skier/", "https://sites.google.com/site/chineseskimoguls/techniques/aboutmogul"]}
+- {en: "trees", zh: "树林", status: confirmed, sources: ["https://www.sohu.com/a/280039727_658472", "http://www.heliskichina.cn/guide/treeskiing", "https://post.smzdm.com/p/a26zn8z7/"]}
+- {en: "tree well", zh: "树井", status: confirmed, sources: ["https://news.qq.com/rain/a/20241205A03U5O00", "https://www.thepaper.cn/newsDetail_forward_29421866", "http://www.heliskichina.cn/guide/treeskiing"]}
+- {en: "avalanche", zh: "雪崩", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.thepaper.cn/newsDetail_forward_29421866"]}
+- {en: "off-piste snow", zh: "野雪", status: confirmed, sources: ["https://www.thepaper.cn/newsDetail_forward_29421866", "https://post.smzdm.com/p/a26zn8z7/", "https://www.sohu.com/a/280039727_658472"]}
+- {en: "terrain park", zh: "地形公园", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.xgame.org.cn/xfeature/18662.html"]}
+- {en: "kicker", zh: "跳台", status: confirmed, sources: ["https://m.thepaper.cn/baijiahao_25684898", "https://www.xgame.org.cn/xfeature/18662.html", "https://www.yzwb.net/news/ty/202602/t20260210_320593.html"]}
+- {en: "box", zh: "箱子", status: unsure, note: "箱子, 铁箱 and 雪箱 all appear"}
+- {en: "rail", zh: "铁杆", status: unsure, note: "sources disagree: 道具杆, 铁杆, 滑轨"}
+- {en: "halfpipe", zh: "U型槽", status: confirmed, sources: ["https://www.thepaper.cn/newsDetail_forward_29212260", "https://www.xgame.org.cn/xfeature/18662.html"], note: "also U型池"}
+- {en: "switch", zh: "倒滑", status: confirmed, sources: ["https://www.sport.gov.cn/dyzx/n5169/c946674/part/592588.pdf", "https://www.sohu.com/a/339647516_654928", "https://www.chinanews.com/ty/2026/01-22/10556740.shtml"]}
+- {en: "spin", zh: "转体", status: confirmed, sources: ["https://m.thepaper.cn/baijiahao_25684898", "https://news.bjd.com.cn/2022/02/09/10040116.shtml", "https://www.yzwb.net/news/ty/202602/t20260210_320593.html"]}
+- {en: "180", zh: "转体180度", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK5Hdz", "https://news.bjd.com.cn/2022/02/09/10040116.shtml"]}
+- {en: "360", zh: "转体360度", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK5Hdz", "https://news.bjd.com.cn/2022/02/09/10040116.shtml"]}
+- {en: "grab", zh: "抓板", status: confirmed, sources: ["https://m.thepaper.cn/baijiahao_25684898", "https://news.bjd.com.cn/2022/02/09/10040116.shtml", "https://www.yzwb.net/news/ty/202602/t20260210_320593.html"]}
+- {en: "mute grab", zh: null, status: english, note: "the Beijing grading standard keeps Mute in English"}
+- {en: "safety grab", zh: "安全抓板", status: unsure, note: "one news source"}
+- {en: "japan grab", zh: null, status: english}
+- {en: "tail grab", zh: "抓板尾", status: unsure, note: "forms vary; the Beijing grading standard keeps Tail Grab"}
+- {en: "50-50", zh: null, status: english, note: "Chinese sources write 50-50 or 5050"}
+- {en: "boardslide", zh: "横呲", status: unsure, note: "found for snowboards only"}
+- {en: "butter", zh: null, status: english, note: "usually left in English; 平花 is the wider group of ground tricks"}
+- {en: "ground tricks", zh: "平花", status: confirmed, sources: ["https://huanqiu.com/article/9CaKrnK5Hdz", "https://www.bilibili.com/video/av29294321/"]}
+- {en: "javelin turn", zh: "标枪弯", status: confirmed, sources: ["https://www.bilibili.com/video/BV1vb411a7S6/", "https://m.sohu.com/a/437236852_809144/", "http://weixin.huaxuezoo.com/wechat/article/591?catId=0"]}
+- {en: "herringbone climb", zh: "八字蹬坡", status: confirmed, sources: ["https://zhiqiang.org/outdoor/beijing-skiing-grading.html", "https://www.bilibili.com/video/BV1Rt4y1z71t/"]}
+- {en: "wax", zh: "板蜡", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.kaitn.com/maintain/79.html"]}
+- {en: "waxing", zh: "打蜡", status: confirmed, sources: ["https://post.smzdm.com/p/ak8o7389/", "https://www.xuenarui.com/maintenance", "https://m.huanqiu.com/article/9CaKrnJYsok"]}
+- {en: "scraper", zh: "刮板", status: confirmed, sources: ["https://m.huanqiu.com/article/9CaKrnJYsok", "https://post.smzdm.com/p/ak8o7389/", "https://www.kaitn.com/maintain/79.html"]}
+- {en: "base bevel", zh: "底刃角度", status: confirmed, sources: ["https://www.kaitn.com/skill/82.html", "https://zhuanlan.zhihu.com/p/408059959"]}
+- {en: "side bevel", zh: "侧刃角度", status: confirmed, sources: ["https://www.kaitn.com/alpin-tuneup.html", "http://bbs.lvye.cn/article-27817-1.html"], note: "also 边刃角度"}
+- {en: "burr", zh: "毛刺", status: confirmed, sources: ["https://m.huanqiu.com/article/9CaKrnJYsok", "https://post.smzdm.com/p/ak8o7389/", "https://www.kaitn.com/alpin-tuneup.html"]}
+- {en: "P-tex", zh: null, status: english, note: "Chinese guides write P-Tex"}
+- {en: "stone grind", zh: "石磨", status: unsure, note: "literal translation; not confirmed as the usual shop term"}
+- {en: "DIN release value", zh: "DIN值", status: confirmed, sources: ["https://m.huanqiu.com/article/9CaKrnK6gXC", "https://www.sohu.com/a/843397809_100166765", "https://gs.ctrip.com/html5/you/travels/1421/4039239.html"], note: "also 脱离值"}
+- {en: "helmet", zh: "头盔", status: confirmed, sources: ["https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.xgame.org.cn/xfeature/18662.html", "https://www.thepaper.cn/newsDetail_forward_29421866"]}
+- {en: "goggles", zh: "护目镜", status: confirmed, sources: ["https://www.xgame.org.cn/xfeature/18662.html", "https://gs.ctrip.com/html5/you/travels/1421/4039239.html"], note: "雪镜 is common in speech"}
+- {en: "green run", zh: "绿道", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.xgame.org.cn/xfeature/18662.html"]}
+- {en: "blue run", zh: "蓝道", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.xgame.org.cn/xfeature/18662.html"]}
+- {en: "black run", zh: "黑道", status: confirmed, sources: ["https://www.sohu.com/a/339647516_654928", "https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.xgame.org.cn/xfeature/18662.html"]}
+- {en: "chairlift", zh: "吊椅缆车", status: confirmed, sources: ["https://sites.google.com/stardestiny.org/youke/滑雪英文用语及其中文解释ski-terms-in-english-and-chinese", "https://www.sohu.com/a/339647516_654928"], note: "also 吊椅式缆车"}
+- {en: "instructor", zh: "滑雪教练", status: confirmed, sources: ["https://www.chinanews.com/ty/2026/01-22/10556740.shtml", "https://post.smzdm.com/p/aomlp3d6/"], note: "official job title: 滑雪社会体育指导员"}

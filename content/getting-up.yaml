@@ -1,0 +1,24 @@
+title: {en: "Getting up", zh: "站起"}
+about: {en: "Stand up after a fall without sliding away.", zh: "摔倒后站起来，雪板不滑走。"}
+steps:
+  - {en: "Practise at the side of an easy run where skiers above see you.", zh: "在简单雪道的边上练，让上方的人看得见你。", src: [I]}
+  - {en: "Take off your pole straps and uncross your skis.", zh: "摘下雪杖腕带，把交叉的雪板分开。", src: [V2, V3]}
+  - {en: "Put your skis across the hill and below your body.", zh: "双板横在山坡上，放在身体的下坡一侧。", src: [V1, V2, V3]}
+  - {en: "Lean forward over your knees and push off the snow with one hand.", zh: "身体前倾，越过膝盖，单手撑雪站起来。", src: [V2]}
+  - {en: "Stand still, check that you do not slide, then get your poles.", zh: "先站稳，确认不会滑走，再拿雪杖。", src: [V2, V3]}
+feel: {en: "You get up on the first try and your skis stay still.", zh: "一次就能站起来，雪板也不动。"}
+mistakes:
+  - see: {en: "Your skis shoot forward or back as you rise.", zh: "往上站的时候，雪板往前或往后滑走。"}
+    fix: {en: "Sit down again and turn them fully across the hill.", zh: "重新坐下，把雪板完全横过来。"}
+  - see: {en: "You push and push but stay sitting.", zh: "撑了又撑，还是坐在地上。"}
+    fix: {en: "Move your skis below your body first.", zh: "先把雪板放到身体的下坡一侧。"}
+  - see: {en: "You get halfway up, then fall back.", zh: "站到一半又坐回去。"}
+    fix: {en: "Push with your hand, not with poles behind you.", zh: "用手撑雪，不要用身后的雪杖撑。"}
+watch:
+  - {video: "hEKUUoxYw30", start: 20, see: {en: "Skis together, across the hill, below the body", zh: "双板并拢横放，在身体的下坡一侧"}}
+  - {video: "xRur27Ep8F4", start: 74, see: {en: "Chest over the knees, fist on the snow", zh: "胸口越过膝盖，拳头撑雪"}}
+  - {video: "WQbkZydXsMU", start: 57, see: {en: "Another way: hips high, hands on the snow", zh: "另一种方法：髋部抬高，双手撑雪"}}
+sources:
+  V1: {video: "WQbkZydXsMU"}
+  V2: {video: "xRur27Ep8F4"}
+  V3: {video: "hEKUUoxYw30"}

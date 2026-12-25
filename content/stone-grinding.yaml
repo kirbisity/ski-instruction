@@ -1,0 +1,26 @@
+title: {en: "Stone grinding"}
+about: {en: "A shop machine flattens the base and cuts tiny grooves in it.", zh: "雪具店用机器磨平板底，再刻出细小的纹路。"}
+steps:
+  - {en: "Take your skis to a shop, because this is machine work.", zh: "把雪板送到雪具店，因为这要用机器做。", src: [V1]}
+  - {en: "Go when the base is damaged, dry or not flat.", zh: "板底损坏、发干或不平时就去。", src: [I]}
+  - {en: "Ask for fine grooves for cold snow, coarse for wet snow.", zh: "雪冷选细纹，雪湿选粗纹。", src: [V2, W1]}
+  - {en: "Check that the pattern covers the whole base.", zh: "检查纹路是否布满整个板底。", src: [V2]}
+  - {en: "Scrape wax gently at home to keep the grooves.", zh: "在家刮蜡要轻，别把纹路刮掉。", src: [V3]}
+feel: {en: "Your skis glide freely and do not stick on wet snow.", zh: "雪板滑得很顺，在湿的雪上也不粘。"}
+mistakes:
+  - see: {en: "Your skis feel stuck on wet snow.", zh: "在湿的雪上，雪板像被粘住。"}
+    fix: {en: "Ask the shop for coarser grooves.", zh: "请雪具店磨粗一点的纹路。"}
+  - see: {en: "Your edges catch, and the skis will not slide sideways.", zh: "板刃老是卡雪，雪板没法横着滑。"}
+    fix: {en: "Ask the shop to flatten the base.", zh: "请雪具店把板底磨平。"}
+  - see: {en: "Your sharp edges still feel dull.", zh: "板刃很锋利，感觉却很钝。"}
+    fix: {en: "Ask the shop to check that the base is flat.", zh: "请雪具店检查板底是否平整。"}
+watch:
+  - {video: "QKYGmfNg4WM", start: 137, see: {en: "Even pattern from edge to edge", zh: "从一边到另一边，纹路都很均匀"}}
+  - {video: "QKYGmfNg4WM", start: 96, see: {en: "Ski runs through the grinding machine", zh: "雪板通过打磨机器"}}
+  - {video: "QKYGmfNg4WM", start: 147, see: {en: "Soft brown belt gives the last polish", zh: "用柔软的棕色带子做最后抛光"}}
+sources:
+  V1: {video: "QKYGmfNg4WM"}
+  V2: {video: "Wt5CyjOeeN0"}
+  V3: {video: "tHK8nSW0RTs"}
+  W1: {name: "Swix, guide to base structuring", url: "https://swixsport.com/us/article/wax-manual/guide-to-base-structuring"}
+  W2: {name: "Frontiers in Mechanical Engineering, 2021", url: "https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2021.659995/full"}

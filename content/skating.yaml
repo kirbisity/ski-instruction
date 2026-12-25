@@ -1,0 +1,23 @@
+title: {en: "Skating", zh: "蹬冰式滑行"}
+about: {en: "Push from ski to ski to move across flat snow.", zh: "左右脚轮流蹬，在平地上往前滑。"}
+steps:
+  - {en: "Stand with your ski tips apart and your tails close.", zh: "板头分开，板尾靠近。", src: [V1]}
+  - {en: "Tip one ski onto its inside edge and push off it.", zh: "一只板倾到内刃上，用它蹬雪。", src: [V1]}
+  - {en: "Move your whole body over the other ski and glide.", zh: "整个身体移到另一只板上，往前滑。", src: [V1, I]}
+  - {en: "Bring your free foot under your hips, then point it outward.", zh: "把空着的脚收回髋部下方，再朝外放下。", src: [I]}
+  - {en: "Push off the other side, and add poles once your legs work.", zh: "换另一侧蹬，腿练熟了再加上雪杖。", src: [V1]}
+feel: {en: "You rock from side to side and glide on each ski.", zh: "身体左右移动，每只板都能滑一段。"}
+mistakes:
+  - see: {en: "Your ski slides away when you push.", zh: "一蹬，雪板就往旁边滑走。"}
+    fix: {en: "Tip it onto its inside edge before you push.", zh: "先倾到内刃上，再蹬。"}
+  - see: {en: "Your glides are short and choppy.", zh: "每次只能滑一点点，断断续续。"}
+    fix: {en: "Move your whole body over the gliding ski.", zh: "整个身体移到正在滑的那只板上。"}
+  - see: {en: "Your ski tails hit each other.", zh: "两个板尾互相碰到。"}
+    fix: {en: "Put your foot down under your hip.", zh: "脚要落在髋部下方。"}
+watch:
+  - {video: "RUFRZcFCnlk", start: 79, see: {en: "Tips apart, one ski tipped to push", zh: "板头分开，倾斜一只板来蹬"}}
+  - {video: "RUFRZcFCnlk", start: 85, see: {en: "Inside edges grip, poles beside the feet", zh: "内刃抓住雪，雪杖在脚旁边"}}
+  - {video: "RUFRZcFCnlk", start: 96, see: {en: "Feet come back under the hips", zh: "双脚收回到髋部下方"}}
+sources:
+  V1: {video: "RUFRZcFCnlk"}
+  V2: {video: "sHgtm0dMR0A"}

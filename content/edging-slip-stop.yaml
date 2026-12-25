@@ -1,0 +1,24 @@
+title: {en: "Slip and stop"}
+about: {en: "Use your edges like a brake to slide and stop.", zh: "把板刃当刹车用，想滑就滑，想停就停。"}
+steps:
+  - {en: "Stand across the hill with your shins against the boot fronts.", zh: "横站在山坡上，小腿贴住雪鞋前侧。", src: [V1]}
+  - {en: "Roll your knees and ankles away from the hill to slide.", zh: "膝盖和脚踝往山下倾，雪板开始滑。", src: [V1, V2]}
+  - {en: "Stop rolling just before your skis are flat, or they may catch.", zh: "雪板快要放平时就停住，不然板刃可能卡住。", src: [I]}
+  - {en: "Roll your knees back into the hill to stop.", zh: "膝盖重新往山上倾，停下来。", src: [V2]}
+  - {en: "Do it again while you ski slowly across the hill.", zh: "慢慢斜滑降，边滑边重复这个练习。", src: [V2]}
+feel: {en: "The slide starts and stops smoothly, with no jerk.", zh: "滑和停都很顺，没有突然一顿。"}
+mistakes:
+  - see: {en: "Your hips swing when you change the edge.", zh: "改变板刃时，髋部跟着晃。"}
+    fix: {en: "Keep your hips still and move your knees and ankles.", zh: "髋部不动，只动膝盖和脚踝。"}
+  - see: {en: "Your skis grab and you lurch.", zh: "雪板突然抓住雪，身体往前一冲。"}
+    fix: {en: "Roll onto the edges more slowly.", zh: "立刃再慢一点。"}
+  - see: {en: "You take too long to stop.", zh: "很久才停下来。"}
+    fix: {en: "Tip your skis a little more into the hill.", zh: "雪板再往山上多倾一点。"}
+watch:
+  - {video: "SIFDZVFYfJo", start: 25, see: {en: "Both skis tipped uphill the same amount", zh: "双板往山上倾得一样多"}}
+  - {video: "TeB3pC4Qc2Y", start: 66, see: {en: "Skis almost flat as the slide starts", zh: "开始滑时，雪板几乎放平"}}
+  - {video: "TeB3pC4Qc2Y", start: 120, see: {en: "Legs tip uphill to stop", zh: "双腿往山上倾，停下来"}}
+sources:
+  V1: {video: "R9nCoxwAv7Y"}
+  V2: {video: "SIFDZVFYfJo"}
+  V3: {video: "TeB3pC4Qc2Y"}

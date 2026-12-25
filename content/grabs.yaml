@@ -1,0 +1,28 @@
+title: {en: "Grabs", zh: "抓板"}
+about: {en: "Hold your ski in the air for style.", zh: "在空中抓住雪板，让动作更好看。"}
+before: {en: "Land straight jumps cleanly every time first. Wear a helmet and use a small jump with a clear landing. Check your speed, and let go early if you feel off balance.", zh: "先做到每次直线跳跃都稳稳落地。戴好头盔，选小跳台，落地处要没人、没障碍。检查速度，感觉失去平衡就早点松手。"}
+steps:
+  - {en: "Practise the grab lying on the snow.", zh: "先躺在雪上练抓板。", src: [V1]}
+  - {en: "Jump fully before you reach.", zh: "先完整起跳，再伸手。", src: [V1]}
+  - {en: "Pull your knees up and bring the ski to your hand.", zh: "膝盖收起，把雪板送到手边。", src: [V1, V2, V3]}
+  - {en: "Hold the ski firmly, just in front of the binding.", zh: "抓紧雪板，就在固定器前面。", src: [V2, V3]}
+  - {en: "Let go and get your feet under you before you land.", zh: "松手，双脚回到身体下方再落地。", src: [I]}
+feel: {en: "The ski comes up to your hand, and your chest stays up.", zh: "雪板送到手边，胸口保持抬起。"}
+mistakes:
+  - see: {en: "You lose your balance as you take off.", zh: "起跳时失去平衡。"}
+    fix: {en: "Finish your jump before you reach.", zh: "先跳完，再伸手。"}
+  - see: {en: "You land folded over.", zh: "落地时身体折着。"}
+    fix: {en: "Keep your chest up and lift the ski higher.", zh: "胸口抬起，把雪板收得更高。"}
+  - see: {en: "Your fingers slip off.", zh: "手指滑脱。"}
+    fix: {en: "Wrap at least two fingers around the ski.", zh: "至少用两根手指扣住雪板。"}
+watch:
+  - {video: "wWgCIEpE0Ug", start: 129, see: {en: "Feet pulled up, hand under the boot", zh: "双脚收起，手在雪鞋下面"}}
+  - {video: "wWgCIEpE0Ug", start: 173, see: {en: "Ski pushed aside, other arm out", zh: "雪板推向一侧，另一只手臂打开"}}
+  - {video: "wWgCIEpE0Ug", start: 434, see: {en: "Skis crossed, hand on the outer edge", zh: "雪板交叉，手抓外侧边缘"}}
+  - {video: "wWgCIEpE0Ug", start: 345, see: {en: "Hand reaches behind the legs", zh: "手从双腿后面伸过去"}}
+sources:
+  V1: {video: "wWgCIEpE0Ug"}
+  V2: {video: "0pGgOg6PHYs"}
+  V3: {video: "HGquG0cQA5E"}
+  V4: {video: "sGnRUkBalgg"}
+  V5: {video: "otxdRersDTI"}

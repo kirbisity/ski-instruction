@@ -1,0 +1,25 @@
+title: {en: "Butters"}
+about: {en: "Spin on your ski tips while your tails lift off the snow.", zh: "用板头转圈，板尾离开雪面。"}
+before: {en: "Ski backward easily and do small 180s first. Wear a helmet on a gentle, quiet slope, and look uphill before every try. Build up slowly, because pressing the tips strains your knees.", zh: "先能轻松倒滑，并完成小的转体180度。戴好头盔，选人少的缓坡，每次开始前先看山上。压板头很费膝盖，要慢慢加大力度。"}
+steps:
+  - {en: "Stand still and roll up onto the front of your skis.", zh: "原地站着，重心滚到雪板前部。", src: [V1]}
+  - {en: "Keep your knees a little bent.", zh: "膝盖保持微弯。", src: [V1]}
+  - {en: "Try it again at walking speed.", zh: "用走路的速度再试一次。", src: [V1]}
+  - {en: "Ski across the hill and push your hips and chest forward.", zh: "斜滑降时，髋部和胸口向前推。", src: [V1, V3]}
+  - {en: "Let your tails swing around and find your landing.", zh: "让板尾甩过来，找到落地处。", src: [V1, V3]}
+feel: {en: "Your tails rise, and you turn without jumping.", zh: "板尾抬起，不用跳就能转过来。"}
+mistakes:
+  - see: {en: "Your tips never press down.", zh: "板头压不下去。"}
+    fix: {en: "Move your hips forward, not just your chest.", zh: "髋部往前移，不要只动胸口。"}
+  - see: {en: "Your spin stops.", zh: "转到一半停住。"}
+    fix: {en: "Keep your arms wide and pull them in late.", zh: "双臂打开，晚一点再收。"}
+  - see: {en: "Your heel pops out of the binding.", zh: "脚跟从固定器里脱出来。"}
+    fix: {en: "Ask a shop to test it, and never tighten it yourself.", zh: "请雪具店检测，千万别自己调紧。"}
+watch:
+  - {video: "YC4_bzjIFoE", start: 140, see: {en: "Body leans far forward, tails lift", zh: "身体远远前倾，板尾抬起"}}
+  - {video: "texfj8QsaiY", start: 25, see: {en: "On the tails: hips low, tips up", zh: "压板尾：髋部低，板头抬起"}}
+  - {video: "texfj8QsaiY", start: 31, see: {en: "Mistake: back arched, shoulders behind the hips", zh: "错误：腰往后弓，肩膀在髋部后面"}}
+sources:
+  V1: {video: "m_Zjh2xHXOc"}
+  V2: {video: "texfj8QsaiY"}
+  V3: {video: "YC4_bzjIFoE"}

@@ -1,0 +1,25 @@
+title: {en: "Wedge christie", zh: "半犁式转弯"}
+about: {en: "Start the turn in a small wedge and finish with matching skis.", zh: "用一点犁式入弯，出弯时双板平行。"}
+steps:
+  - {en: "Rise a little and let both skis go flat.", zh: "身体稍微站高，让双板都放平。", src: [V1, V2]}
+  - {en: "Turn your outside ski a little faster to open a small wedge.", zh: "外侧板转得快一点，打开一点犁式。", src: [V1]}
+  - {en: "Balance on your outside leg and keep turning it.", zh: "重心放在外侧腿上，继续转这条腿。", src: [V2]}
+  - {en: "Turn your inside ski to match after your skis point downhill.", zh: "双板朝向山下之后，转内侧板，让双板平行。", src: [V1, V2, V4]}
+  - {en: "Finish the turn with your skis side by side.", zh: "双板平行，把弯转完。", src: [V2]}
+feel: {en: "Your inside ski slides in beside the other without a hop.", zh: "内侧板自己滑过来，不用跳。"}
+mistakes:
+  - see: {en: "You cannot bring your skis together.", zh: "双板并不到一起。"}
+    fix: {en: "Stop sitting back and stand over the middle of your feet.", zh: "不要后坐，重心回到脚掌中间。"}
+  - see: {en: "Your inside ski gets stuck.", zh: "内侧板卡住，收不回来。"}
+    fix: {en: "Keep your feet level and move your inside knee with the turn.", zh: "双脚保持平齐，内侧膝盖跟着弯一起转。"}
+  - see: {en: "You hop to bring your skis together.", zh: "要跳一下，双板才能并拢。"}
+    fix: {en: "Stand on the outside ski, then slide the other one in.", zh: "站稳外侧板，再让另一只板滑过来。"}
+watch:
+  - {video: "EnA3AFOMG4A", start: 29, see: {en: "Skis almost side by side, edges letting go", zh: "双板接近平行，板刃慢慢放平"}}
+  - {video: "EnA3AFOMG4A", start: 67, see: {en: "Outside ski turns more, wedge opens", zh: "外侧板转得更多，犁式打开"}}
+  - {video: "EnA3AFOMG4A", start: 60, see: {en: "Inside ski comes in to match", zh: "内侧板收回来，和外侧板平行"}}
+sources:
+  V1: {video: "EnA3AFOMG4A"}
+  V2: {video: "x5q0yV14sas"}
+  V3: {video: "wB-fVTBMQQU"}
+  V4: {video: "JHlYtZAvXHM"}

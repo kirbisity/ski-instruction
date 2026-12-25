@@ -1,0 +1,26 @@
+title: {en: "Base repair", zh: "板底修复"}
+about: {en: "Fill deep scratches in the base with melted plastic.", zh: "用融化的塑料，填平板底的深划痕。"}
+before: {en: "This uses fire and melted plastic, so wear eye protection, gloves and long sleeves. Work in fresh air, with an extinguisher close and cleaners far away. If you cannot, use a shop.", zh: "这个工作要用火和融化的塑料，所以要戴护目用具和手套，穿长袖。在通风的地方做，灭火器放在手边，清洁剂放远。如果做不到，就交给雪具店。"}
+steps:
+  - {en: "Clean the base and let it dry completely.", zh: "清洁板底，等它完全干透。", src: [V1, V2]}
+  - {en: "Cut off loose bits and roughen the hole.", zh: "切掉松动的碎边，把坑磨粗糙。", src: [V1]}
+  - {en: "Light the plastic stick and drip it into the hole.", zh: "点燃塑料棒，滴进坑里。", src: [V1, V2]}
+  - {en: "Blow out the flame, and never shake the stick.", zh: "把火吹灭，千万不要甩塑料棒。", src: [V2]}
+  - {en: "Let it cool fully, then scrape it flat.", zh: "等它完全冷却，再刮平。", src: [V1, V2]}
+feel: {en: "The patch is flat and level with the base.", zh: "补好的地方很平，和板底一样高。"}
+mistakes:
+  - see: {en: "The patch has black specks.", zh: "补的地方有黑点。"}
+    fix: {en: "Hold the stick close and keep the flame small and blue.", zh: "塑料棒靠近板底，火苗保持又小又蓝。"}
+  - see: {en: "The patch peels off as you scrape.", zh: "刮的时候，补的地方掉了。"}
+    fix: {en: "Clean, roughen and refill it, then let it cool.", zh: "清洁、磨粗糙，重新填好，再等它冷却。"}
+  - see: {en: "You can see inside the ski, or the edge is damaged.", zh: "能看到雪板内部，或者板刃坏了。"}
+    fix: {en: "Take it to a shop.", zh: "送到雪具店。"}
+watch:
+  - {video: "AMoob2vim-8", start: 65, see: {en: "Tool shapes the hole before filling", zh: "填之前，用工具修整坑的形状"}}
+  - {video: "AMoob2vim-8", start: 270, see: {en: "Stick held close as plastic flows in", zh: "塑料棒靠近，塑料流进坑里"}}
+  - {video: "AMoob2vim-8", start: 334, see: {en: "Steel scraper moves across the patch", zh: "钢刮板刮过修补处"}}
+  - {video: "AMoob2vim-8", start: 154, see: {en: "Mistake: tall yellow flame makes black soot", zh: "错误：高高的黄色火苗产生黑烟灰"}}
+sources:
+  V1: {video: "AMoob2vim-8"}
+  V2: {video: "NA0vDNmNAEA"}
+  W1: {name: "evo, How to Repair Ski and Snowboard Bases", url: "https://www.evo.com/guides/how-to-repair-ski-snowboard-bases"}

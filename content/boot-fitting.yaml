@@ -1,0 +1,26 @@
+title: {en: "Boot fitting"}
+about: {en: "A good fit lets your leg move the ski right away.", zh: "雪鞋合脚，腿一动，雪板马上跟着动。"}
+steps:
+  - {en: "Go to a boot shop and wear your ski socks.", zh: "去雪鞋店试鞋，穿上滑雪袜。", src: [V1]}
+  - {en: "Take out the liner and check the space behind your heel.", zh: "取出 liner，看看脚跟后面有多少空间。", src: [V1]}
+  - {en: "Check that your toes touch when tall and ease off when you bend.", zh: "站直时脚趾碰到鞋头，屈腿时稍微离开。", src: [V1]}
+  - {en: "Ask the fitter to tilt the upper boot to match your leg.", zh: "请师傅调整雪鞋上半部分的倾斜，贴合你的小腿。", src: [V2, V3]}
+  - {en: "Have a certified shop reset and test your bindings before you ski.", zh: "滑雪前，请有认证的店重新调好并测试固定器。", src: [I]}
+feel: {en: "The boot holds your whole foot like a firm handshake.", zh: "雪鞋包住整只脚，像一次有力的握手。"}
+mistakes:
+  - see: {en: "Your heel lifts and your turns start late.", zh: "脚跟会抬起来，转弯总是慢半拍。"}
+    fix: {en: "Get a smaller boot. Thicker socks will not fix it.", zh: "换小一点的雪鞋。袜子穿厚没有用。"}
+  - see: {en: "Your foot feels numb or crushed.", zh: "脚发麻，或者被挤得疼。"}
+    fix: {en: "Ask the fitter to make room or try another model.", zh: "请师傅把雪鞋撑大一点，或者换一款。"}
+  - see: {en: "Your leg presses hard on one side of the boot.", zh: "小腿总是顶着雪鞋的一侧。"}
+    fix: {en: "Ask the fitter to adjust the upper boot.", zh: "请师傅调整雪鞋的上半部分。"}
+watch:
+  - {video: "eAy5WPHDB34", start: 95, see: {en: "Heel, length and width measured together", zh: "脚跟、脚长和脚宽一起量"}}
+  - {video: "eAy5WPHDB34", start: 156, see: {en: "Liner out, checking space behind the heel", zh: "取出 liner，看脚跟后面的空间"}}
+  - {video: "Fc2WxqpbTrc", start: 340, see: {en: "Lower legs compared with the upper boots", zh: "对比小腿和雪鞋上半部分"}}
+  - {video: "4bCR0AlqRZg", start: 144, see: {en: "Problem: a gap inside each calf", zh: "问题：两条小腿内侧都有空隙"}}
+sources:
+  V1: {video: "eAy5WPHDB34"}
+  V2: {video: "Fc2WxqpbTrc"}
+  V3: {video: "4bCR0AlqRZg"}
+  W1: {name: "evo, How to Choose Ski Boots", url: "https://www.evo.com/guides/how-to-choose-ski-boots"}

@@ -1,0 +1,25 @@
+title: {en: "Side-slipping", zh: "横滑降"}
+about: {en: "Slide sideways down the hill and stop when you want.", zh: "横着往山下滑，想停就停。"}
+before: {en: "Learn on a smooth slope with nothing to hit below, and look uphill first. On steep or icy ground, wear a helmet, be sure you can stop, and have a clear slope below.", zh: "先在平整的坡上学，下方不能有障碍物，出发前先看山上。在陡坡或冰面上，要戴头盔，确定自己能停下来，而且下方要开阔。"}
+steps:
+  - {en: "Stand across the hill on your uphill edges with your ankles bent.", zh: "横站在山坡上，用靠山上的板刃站稳，脚踝弯着。", src: [V2]}
+  - {en: "Turn your hips and chest a little downhill.", zh: "髋部和胸口稍微转向山下。", src: [V1]}
+  - {en: "Roll your ankles slowly away from the hill until you slide.", zh: "脚踝慢慢往山下倾，直到雪板开始滑。", src: [V1, V2]}
+  - {en: "Tip your skis back into the hill to stop.", zh: "双板重新往山上倾，就能停下。", src: [V1]}
+feel: {en: "You slide straight down and you can stop at any time.", zh: "你直着往山下滑，随时都能停。"}
+mistakes:
+  - see: {en: "Your skis slide the wrong way.", zh: "雪板滑的方向不对。"}
+    fix: {en: "Face your hips and chest a little downhill.", zh: "髋部和胸口稍微朝向山下。"}
+  - see: {en: "You drift forward or backward.", zh: "身体往前或往后偏。"}
+    fix: {en: "Move your weight back over the middle of your feet.", zh: "把重心移回脚掌中间。"}
+  - see: {en: "Your downhill edges catch.", zh: "靠山下的板刃突然卡住。"}
+    fix: {en: "Flatten your skis slowly and never tip them downhill.", zh: "慢慢放平雪板，千万不要让它往山下倾。"}
+watch:
+  - {video: "3bgenBQQ6qI", start: 38, see: {en: "Skis across the hill, standing on uphill edges", zh: "双板横着，用靠山上的板刃站稳"}}
+  - {video: "3bgenBQQ6qI", start: 103, see: {en: "Hips move out over the feet", zh: "髋部往外移，来到双脚上方"}}
+  - {video: "3bgenBQQ6qI", start: 133, see: {en: "Skis stay across while sliding down", zh: "往下滑时，双板一直横着"}}
+  - {video: "aIBhIux7ADg", start: 62, see: {en: "Ankles and knees bent, hands forward", zh: "脚踝和膝盖弯着，双手在前"}}
+sources:
+  V1: {video: "3bgenBQQ6qI"}
+  V2: {video: "aIBhIux7ADg"}
+  V3: {video: "TeB3pC4Qc2Y"}

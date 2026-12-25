@@ -1,0 +1,26 @@
+title: {en: "360 spin", zh: "转体360度"}
+about: {en: "Turn one full circle in the air and land going forward.", zh: "在空中转一整圈，落地时向前滑。"}
+before: {en: "Land easy straight jumps and 180s both ways first. Wear a helmet and use a small jump you know, with a clear, sloped landing. Never try flips without a coach and a trampoline.", zh: "先能轻松完成直线跳跃，左右两边都会转体180度。戴好头盔，选熟悉的小跳台，要有落地坡，而且没人、没障碍。没有教练和蹦床，绝不要尝试空翻。"}
+steps:
+  - {en: "Practise the full spin in ski boots on the ground.", zh: "先穿雪鞋在地面上练转一整圈。", src: [V1]}
+  - {en: "Ride in tall and turn your arms away from the spin.", zh: "身体站高滑进去，手臂向反方向转。", src: [V1, V2]}
+  - {en: "Stretch your legs and swing your arms into the spin.", zh: "双腿伸直，手臂甩向转体方向。", src: [V1, V2]}
+  - {en: "Pull your arms in and keep your head turning.", zh: "收紧手臂，头继续转。", src: [V1, V2]}
+  - {en: "Find the landing, open your arms and land softly.", zh: "找到落地处，打开手臂，轻轻落地。", src: [V1, V2]}
+feel: {en: "You stay upright and see the landing before you touch down.", zh: "身体保持直立，落地前就看到落地处。"}
+mistakes:
+  - see: {en: "You tip back and land on your tails.", zh: "身体后仰，板尾先落地。"}
+    fix: {en: "Press your shins forward and look up at takeoff.", zh: "起跳时小腿向前压，眼睛往上看。"}
+  - see: {en: "Your body tilts in the air.", zh: "身体在空中歪了。"}
+    fix: {en: "Swing both hands at the same height.", zh: "两只手甩动时保持一样高。"}
+  - see: {en: "You land in a wedge, still turning.", zh: "落地时还在转，雪板成了犁式。"}
+    fix: {en: "Keep your skis parallel to protect your knees.", zh: "雪板保持平行，保护膝盖。"}
+watch:
+  - {video: "9rx769ZQVhw", start: 501, see: {en: "Body square, skis still straight", zh: "身体端正，雪板仍然朝前"}}
+  - {video: "9rx769ZQVhw", start: 506, see: {en: "Arms level, legs up, body upright", zh: "手臂水平，双腿收起，身体直立"}}
+  - {video: "CzuwV1xDQFk", start: 200, see: {en: "Body small and tight in the spin", zh: "转体时身体收得又小又紧"}}
+sources:
+  V1: {video: "9rx769ZQVhw"}
+  V2: {video: "CzuwV1xDQFk"}
+  V3: {video: "sGnRUkBalgg"}
+  V4: {video: "HGquG0cQA5E"}

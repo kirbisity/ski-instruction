@@ -1,0 +1,24 @@
+title: {en: "Outside ski balance", zh: "外侧板承重"}
+about: {en: "Stand mostly on your outside ski for grip and control.", zh: "重量主要放在外侧板上，抓雪更牢，也更好控制。"}
+steps:
+  - {en: "Hop from foot to foot without skis, landing on one whole foot.", zh: "不穿雪板，左右脚来回跳，单脚整个脚掌落地。", src: [V1]}
+  - {en: "Lift the back of your inside ski as you turn, on easy snow.", zh: "在缓坡上转弯时，抬起内侧板的板尾。", src: [V1, V2]}
+  - {en: "Bend down as you lift, and keep the ski tip on snow.", zh: "抬的时候身体往下蹲，板头不离开雪。", src: [V1]}
+  - {en: "Press down from the ball of your outside foot to the heel.", zh: "从外侧脚的前脚掌到脚跟，都往下踩。", src: [V2]}
+  - {en: "Tip your feet and lower legs into the turn.", zh: "双脚和小腿往弯内倾。", src: [V2]}
+feel: {en: "Your outside ski grips and your inside ski feels light.", zh: "外侧板抓得牢，内侧板很轻。"}
+mistakes:
+  - see: {en: "You fall back onto your inside ski.", zh: "身体倒向内侧板。"}
+    fix: {en: "Tip from your ankles and keep your hips and shoulders out.", zh: "从脚踝开始倾，髋部和肩膀不要往里倒。"}
+  - see: {en: "You stand stiff and tall when you lift.", zh: "抬板时身体又直又僵。"}
+    fix: {en: "Bend your ankle, knee and hip as you lift.", zh: "抬板的同时，脚踝、膝盖和髋部都要弯。"}
+  - see: {en: "One side feels weaker.", zh: "有一侧感觉比较弱。"}
+    fix: {en: "Practise that side more.", zh: "多练这一侧。"}
+watch:
+  - {video: "01oQP5F9vao", start: 193, see: {en: "Body over the outside ski, inside ski light", zh: "身体在外侧板上方，内侧板很轻"}}
+  - {video: "OlvED-0gtm4", start: 128, see: {en: "Leg bent, inside ski tail off the snow", zh: "腿弯着，内侧板的板尾离开雪"}}
+  - {video: "tjUCYeqwXHc", start: 4, see: {en: "Outside leg longer than the inside leg", zh: "外侧腿比内侧腿长"}}
+sources:
+  V1: {video: "01oQP5F9vao"}
+  V2: {video: "OlvED-0gtm4"}
+  V3: {video: "tjUCYeqwXHc"}

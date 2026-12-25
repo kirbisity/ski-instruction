@@ -1,0 +1,24 @@
+title: {en: "Z-shaped turns"}
+about: {en: "Change sharp zigzag turns into round ones to control your speed.", zh: "把尖尖的折线变成圆弯，用来控制速度。"}
+steps:
+  - {en: "Stand on your new outside ski early in the turn.", zh: "一入弯，就站稳新的外侧板。", src: [V1]}
+  - {en: "Let your skis turn down the hill little by little.", zh: "让雪板一点一点转向山下。", src: [V2]}
+  - {en: "Count three as you ski across, down, then across again.", zh: "数三下：横着滑、往下滑、再横着滑。", src: [V2]}
+  - {en: "Finish the turn until your skis point slightly uphill.", zh: "把弯转完，直到雪板稍微朝山上。", src: [V1]}
+  - {en: "Drag your outside pole on easy ground to practise the round shape.", zh: "在缓坡上拖着外侧雪杖，练习转圆弯。", src: [V1]}
+feel: {en: "Your turns feel round, and you slow down without a hard brake.", zh: "弯是圆的，不用猛刹车也能慢下来。"}
+mistakes:
+  - see: {en: "You go faster and faster.", zh: "速度越来越快。"}
+    fix: {en: "Finish each turn across the hill before the next one.", zh: "先把弯转完、横过山坡，再转下一个。"}
+  - see: {en: "You swing your skis round fast, then brake.", zh: "猛地甩过雪板，然后刹车。"}
+    fix: {en: "Slow the turn down and count to three.", zh: "转慢一点，数三下。"}
+  - see: {en: "You lean back and into the hill.", zh: "身体往后仰，还往山上倒。"}
+    fix: {en: "Press your shins forward and stand on your outside ski.", zh: "小腿往前压，站稳外侧板。"}
+watch:
+  - {video: "hrUbJxSQiRc", start: 55, see: {en: "The goal: a round C shape", zh: "目标：圆圆的 C 形"}}
+  - {video: "7mrlo2gQzbg", start: 126, see: {en: "Round turns joined together", zh: "一个个圆弯连在一起"}}
+  - {video: "hrUbJxSQiRc", start: 94, see: {en: "Outside pole drags on the snow", zh: "外侧雪杖在雪上拖着"}}
+  - {video: "hrUbJxSQiRc", start: 45, see: {en: "Mistake: straight lines and sharp corners", zh: "错误：直线加尖角"}}
+sources:
+  V1: {video: "hrUbJxSQiRc"}
+  V2: {video: "7mrlo2gQzbg"}

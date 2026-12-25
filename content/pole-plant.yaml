@@ -1,0 +1,26 @@
+title: {en: "Pole plant", zh: "点杖"}
+about: {en: "A light tap with your pole helps you time each turn.", zh: "雪杖轻轻一点，帮你掌握每个弯的时机。"}
+steps:
+  - {en: "Hold both hands in front and a little to the sides.", zh: "双手放在身前，稍微向两侧打开。", src: [V1, V3]}
+  - {en: "Grip the pole with all your fingers.", zh: "所有手指都握住雪杖。", src: [V2]}
+  - {en: "Swing the pole tip forward with your wrist.", zh: "用手腕把杖尖向前摆。", src: [V1, V3]}
+  - {en: "Tap the snow on the side you will turn to next.", zh: "下一个弯往哪边转，就点哪边。", src: [V1, V3]}
+  - {en: "Ski past the tap and keep your hand forward.", zh: "滑过点杖的位置，手保持在前面。", src: [V2]}
+feel: {en: "You tap just as your skis go flat between turns.", zh: "两个弯之间，雪板刚放平时正好点到雪。"}
+mistakes:
+  - see: {en: "Your whole arm swings and turns your body.", zh: "整条手臂都在甩，身体也跟着转。"}
+    fix: {en: "Move mostly your wrist.", zh: "主要用手腕动。"}
+  - see: {en: "You stab the snow at the last moment.", zh: "最后一刻才匆忙戳雪。"}
+    fix: {en: "Start moving the pole in the middle of the turn.", zh: "在弯的中段就开始移动雪杖。"}
+  - see: {en: "You tap, but your body stays behind.", zh: "点了杖，身体却还留在后面。"}
+    fix: {en: "Tap a little later, as your body moves across.", zh: "稍晚一点，身体越过雪板时再点。"}
+watch:
+  - {video: "MC5-gg6FQXU", start: 71, see: {en: "Hands forward and wide, wrists do the work", zh: "双手在前并打开，用手腕发力"}}
+  - {video: "MC5-gg6FQXU", start: 92, see: {en: "Hand stays ahead of the body", zh: "手始终在身体前面"}}
+  - {video: "t5Mj9No_D2M", start: 906, see: {en: "Pole touches the snow ahead of the boots", zh: "杖尖在雪鞋前方碰到雪"}}
+  - {video: "qzDMHfZclg8", start: 307, see: {en: "Skis are flat as the pole touches", zh: "雪杖点雪时，雪板是平的"}}
+sources:
+  V1: {video: "qzDMHfZclg8"}
+  V2: {video: "t5Mj9No_D2M"}
+  V3: {video: "MC5-gg6FQXU"}
+  V4: {video: "TSTFLiDwOpQ"}

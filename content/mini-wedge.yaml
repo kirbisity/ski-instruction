@@ -1,0 +1,23 @@
+title: {en: "Mini-wedge"}
+about: {en: "Fix the small V that appears when your turn starts.", zh: "刚入弯时，双板会变成小小的 V 形。来改掉它。"}
+steps:
+  - {en: "Practise balancing on your outside ski first.", zh: "先练习在外侧板上保持平衡。", src: [V1]}
+  - {en: "Roll your inside ski off its big-toe edge.", zh: "让内侧板离开内刃，慢慢放平。", src: [V1]}
+  - {en: "Tip both feet together, inside foot toward its little toe.", zh: "双脚一起倾，内侧脚倾向小脚趾一侧。", src: [V2]}
+  - {en: "Press your shins forward and keep your hands in front.", zh: "小腿往前压，双手放在前面。", src: [V1]}
+  - {en: "Point your skis first and let your body follow.", zh: "先转雪板，身体再跟上。", src: [V1]}
+feel: {en: "Both skis start the turn together and no tail gets stuck.", zh: "双板一起入弯，板尾不会卡住。"}
+mistakes:
+  - see: {en: "Your inside ski is too heavy to move.", zh: "内侧板太重，动不了。"}
+    fix: {en: "Move your weight onto your outside ski.", zh: "把重量移到外侧板上。"}
+  - see: {en: "The tail of your inside ski catches.", zh: "内侧板的板尾卡住。"}
+    fix: {en: "Stop leaning back and press your shins forward.", zh: "不要后坐，小腿往前压。"}
+  - see: {en: "Your shoulders and hips turn first.", zh: "肩膀和髋部先转过去。"}
+    fix: {en: "Start the turn with your feet and legs.", zh: "用双脚和双腿开始转弯。"}
+watch:
+  - {video: "CLR0E_fGxgc", start: 411, see: {en: "Skis match all through the turn", zh: "整个弯里，双板都平行"}}
+  - {video: "CLR0E_fGxgc", start: 453, see: {en: "Both skis tipped the same way", zh: "双板往同一个方向倾"}}
+  - {video: "CLR0E_fGxgc", start: 20, see: {en: "Mistake: skis in a V, one stuck", zh: "错误：双板成 V 形，一只卡住"}}
+sources:
+  V1: {video: "CLR0E_fGxgc"}
+  V2: {video: "NFZJ8OgPsHw"}

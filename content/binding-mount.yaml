@@ -1,0 +1,27 @@
+title: {en: "Binding position"}
+about: {en: "Where your boot sits changes how your skis float, turn and spin.", zh: "雪鞋在雪板上的位置，会影响浮力、转弯和转体。"}
+before: {en: "You choose the position, but a certified shop must mount, set and test the bindings. Wrong settings can wreck a knee. Retest every season, and after any change to you, your boots or the position.", zh: "位置由你选，但必须由有资质的雪具店安装、调节和测试固定器。设置错误可能严重伤到膝盖。每个雪季都要重新测试，你的身体情况、雪鞋或安装位置有变化时也要测试。"}
+steps:
+  - {en: "Find the recommended line marked on your ski.", zh: "找到雪板上标出的推荐线。", src: [V2]}
+  - {en: "Stay on or near that line for most skiing.", zh: "大多数时候，就装在推荐线上或附近。", src: [V1, V2]}
+  - {en: "Go back a little for more float in deep snow.", zh: "想在深雪里更好浮起，稍微往后移。", src: [V1]}
+  - {en: "Go forward a little for easier spins and backward skiing.", zh: "想更容易转体和倒滑，稍微往前移。", src: [V1]}
+  - {en: "Ask a certified shop to mount and test the bindings.", zh: "请有资质的雪具店安装并测试固定器。", src: [W1]}
+feel: {en: "You feel balanced on smooth snow, and your tips stay up in powder.", zh: "在平整的雪上站得稳，在粉雪里板头不下沉。"}
+mistakes:
+  - see: {en: "Your tips dive in soft snow.", zh: "在软雪里，板头往下扎。"}
+    fix: {en: "Ask the shop to move the bindings back.", zh: "请雪具店把固定器往后移。"}
+  - see: {en: "The front feels long and hard to press.", zh: "板头感觉很长，很难压弯。"}
+    fix: {en: "Ask the shop to move the bindings forward.", zh: "请雪具店把固定器往前移。"}
+  - see: {en: "Your balance feels wrong on smooth snow.", zh: "在平整的雪上，总觉得平衡不对。"}
+    fix: {en: "Ask the shop to return to the recommended line.", zh: "请雪具店装回推荐线。"}
+watch:
+  - {video: "1SlwkRWBIs4", start: 372, see: {en: "Zero mark, with steps both ways", zh: "零刻度，前后都有标记"}}
+  - {video: "m2XMgZvYYAM", start: 332, see: {en: "Lines in front of the toe piece", zh: "固定器前端前面的刻度线"}}
+  - {video: "m2XMgZvYYAM", start: 608, see: {en: "Middle mark on the side of the boot", zh: "雪鞋侧面的中点标记"}}
+  - {video: "m2XMgZvYYAM", start: 59, see: {en: "Different skis have bindings in different places", zh: "不同雪板，固定器的位置不同"}}
+sources:
+  V1: {video: "m2XMgZvYYAM"}
+  V2: {video: "1SlwkRWBIs4"}
+  W1: {name: "Marker Griffon 13 user manual", url: "https://manualmachine.com/marker/griffon13/2386985-user-manual"}
+  W2: {name: "PowderGuide, adjusting alpine bindings", url: "https://powderguide.com/en/magazine/equipment/ski-workshop-binding-adjustment-alpine-bindings"}

@@ -1,0 +1,24 @@
+title: {en: "Basic stance", zh: "运动站姿"}
+about: {en: "This is the springy position that every ski move starts from.", zh: "这是一个有弹性的姿势，所有滑雪动作都从它开始。"}
+steps:
+  - {en: "Stand with your feet about as wide as your hips.", zh: "双脚分开，大约和髋部一样宽。", src: [I]}
+  - {en: "Bend your ankles until your shins rest on the boot fronts.", zh: "屈脚踝，让小腿贴住雪鞋前侧。", src: [V2]}
+  - {en: "Bend your knees and hips to match your ankles.", zh: "膝盖和髋部跟着脚踝一起弯。", src: [V1, V2]}
+  - {en: "Hold your hands in front of you.", zh: "双手放在身体前方。", src: [I]}
+  - {en: "Keep moving a little, and keep coming back to the middle.", zh: "身体一直小幅活动，随时回到中间。", src: [V1, V2]}
+feel: {en: "Your shins touch the boots and your whole foot carries your weight.", zh: "小腿贴着雪鞋，整个脚掌都在承重。"}
+mistakes:
+  - see: {en: "Your thighs burn and your hips are behind your heels.", zh: "大腿发酸，髋部落在脚跟后面。"}
+    fix: {en: "Bend your ankles first, then your knees and hips.", zh: "先屈脚踝，再屈膝盖和髋部。"}
+  - see: {en: "You lean hard on the boot fronts.", zh: "身体使劲压在雪鞋前侧。"}
+    fix: {en: "Come back to the middle of your feet.", zh: "让重心回到脚掌中间。"}
+  - see: {en: "You feel stiff, like a statue.", zh: "全身僵硬，像一座雕像。"}
+    fix: {en: "Keep making small bends as you ski.", zh: "滑的时候，腿一直保持小幅屈伸。"}
+watch:
+  - {video: "sQ81_D3rQXQ", start: 85, see: {en: "Ankles, knees and hips all bent", zh: "脚踝、膝盖和髋部都弯着"}}
+  - {video: "7HZ9jmq4kwo", start: 188, see: {en: "Same joints, only a little bent", zh: "同样的关节，只弯一点点"}}
+  - {video: "sQ81_D3rQXQ", start: 109, see: {en: "Mistake: knees bent, hips behind the heels", zh: "错误：膝盖弯了，髋部却在脚跟后面"}}
+sources:
+  V1: {video: "sQ81_D3rQXQ"}
+  V2: {video: "7HZ9jmq4kwo"}
+  V3: {video: "UcB3Os-EKWw"}

@@ -1,0 +1,25 @@
+title: {en: "Dolphin turns", zh: "豚跳"}
+about: {en: "Lift your ski tips, then dive them into the next turn.", zh: "板头先抬起，再扎进下一个弯。"}
+before: {en: "Be a confident parallel skier and wear a helmet. Use an easy, smooth run with nobody close and clear space below. Learn the low version before you jump or try bumps.", zh: "先练好平行转弯，并戴好头盔。选简单平整的雪道，附近没人，下方开阔。先学离地很低的版本，再去跳或滑蘑菇。"}
+steps:
+  - {en: "Stand still and push both feet forward until the tips lift.", zh: "原地站好，双脚前推，直到板头抬起。", src: [V1]}
+  - {en: "Pull your feet back and lift your heels.", zh: "双脚往后收，脚跟提起。", src: [V1]}
+  - {en: "Join both moves while you ski across the hill.", zh: "斜滑降时，把两个动作连起来。", src: [V1]}
+  - {en: "As a turn ends, push your feet ahead and press the tails.", zh: "弯快结束时，双脚前推，压住板尾。", src: [V1, V2]}
+  - {en: "Pull your feet back and press the tips into the next turn.", zh: "双脚收回，把板头压进下一个弯。", src: [V1, V2]}
+feel: {en: "Your tips leave the snow first and touch down first.", zh: "板头先离开雪面，也先落回雪面。"}
+mistakes:
+  - see: {en: "Your whole body jumps up.", zh: "整个身体往上跳。"}
+    fix: {en: "Move your feet, not your head.", zh: "动的是双脚，不是头。"}
+  - see: {en: "Your upper body falls back.", zh: "上身往后倒。"}
+    fix: {en: "Push your feet ahead and do not lean back.", zh: "双脚往前推，身体不要后仰。"}
+  - see: {en: "Your tails slap the snow first.", zh: "板尾先拍到雪上。"}
+    fix: {en: "Pull your heels up sooner.", zh: "早一点提起脚跟。"}
+watch:
+  - {video: "7GmzyOwZqsc", start: 223, see: {en: "Tips lift, then the tails rise", zh: "板头先抬起，然后板尾抬起"}}
+  - {video: "7GmzyOwZqsc", start: 280, see: {en: "The same move while sliding", zh: "滑行中做同样的动作"}}
+  - {video: "r8_c3le3XNI", start: 109, see: {en: "Tails high, tips aimed at the snow", zh: "板尾抬高，板头对准雪面"}}
+  - {video: "r8_c3le3XNI", start: 33, see: {en: "Skis stay with the shape of the bumps", zh: "雪板贴着雪包的起伏走"}}
+sources:
+  V1: {video: "7GmzyOwZqsc"}
+  V2: {video: "r8_c3le3XNI"}

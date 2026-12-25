@@ -1,0 +1,23 @@
+title: {en: "Side hits"}
+about: {en: "Jump off small bumps and banks beside the run.", zh: "利用雪道旁的小雪包和雪坡起跳。"}
+before: {en: "Land small jumps first and wear a helmet. Check the takeoff, landing and space after, and have a friend signal if you cannot see. Look uphill, and skip crowds and slow zones.", zh: "先学会小跳台落地，并戴好头盔。检查起跳处、落地处和前方空间，看不到落地处时，请朋友打手势。先看山上，人多或减速区不要跳。"}
+steps:
+  - {en: "Practise small jumps on flat snow.", zh: "先在平地雪面上练小跳。", src: [V1]}
+  - {en: "Check that the landing is clear and nobody is coming.", zh: "确认落地处没人，也没人滑过来。", src: [I]}
+  - {en: "Choose your line early and ride up without turning late.", zh: "早点选好线路，滑上去后不要临时转弯。", src: [I]}
+  - {en: "Stretch your whole body as your feet reach the edge.", zh: "双脚到边缘时，全身伸展。", src: [V1]}
+  - {en: "Land on the downhill side with soft legs.", zh: "落在下坡那一面，双腿放软。", src: [V2]}
+feel: {en: "You land softly on the downhill side and keep skiing.", zh: "轻轻落在下坡面上，然后继续滑。"}
+mistakes:
+  - see: {en: "You barely leave the ground.", zh: "几乎没有离开地面。"}
+    fix: {en: "Stretch up right at the edge.", zh: "正好在边缘处向上伸展。"}
+  - see: {en: "You land on flat snow.", zh: "落在平地上。"}
+    fix: {en: "Check your speed and aim for the downhill side.", zh: "检查速度，瞄准下坡那一面。"}
+watch:
+  - {video: "eC3_uWTBExQ", start: 196, see: {en: "Relaxed skier aims at the bump", zh: "放松地对准雪包滑过去"}}
+  - {video: "z3imDw76vwY", start: 355, see: {en: "Knees bent, hands forward at takeoff", zh: "起跳时膝盖弯曲，双手向前"}}
+  - {video: "z3imDw76vwY", start: 359, see: {en: "Body tall, skis just off the snow", zh: "身体伸直，雪板刚离开雪面"}}
+sources:
+  V1: {video: "z3imDw76vwY"}
+  V2: {video: "eC3_uWTBExQ"}
+  V3: {video: "HGquG0cQA5E"}

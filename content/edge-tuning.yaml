@@ -1,0 +1,28 @@
+title: {en: "Edge tuning", zh: "修刃"}
+about: {en: "Smooth, sharp edges help your skis grip hard snow.", zh: "光滑锋利的板刃，能帮雪板抓住硬雪。"}
+before: {en: "Edges cut skin, so wear strong gloves and eye protection, and never test them with bare fingers. Clamp the ski and practise on an old pair. Check that the brakes work before you ski.", zh: "板刃会割伤皮肤，所以要戴结实的手套和护目用具，绝不要用手指直接试刃。固定好雪板，先用旧雪板练习。滑雪前，检查雪板的刹车是否正常。"}
+steps:
+  - {en: "Run a towel along the edge to find rough spots.", zh: "用毛巾擦过板刃，找出粗糙的地方。", src: [V1]}
+  - {en: "Rub off rust and rough spots with a diamond stone.", zh: "用 diamond stone 磨掉锈和毛刺。", src: [V1]}
+  - {en: "File the side edge with a guide that holds the angle.", zh: "用能固定角度的工具，锉板刃的侧面。", src: [V2, V3]}
+  - {en: "Polish the side edge with finer, wet stones.", zh: "用更细的湿磨石抛光板刃侧面。", src: [V3]}
+  - {en: "Make one very light pass along the base edge.", zh: "沿着板刃底面，非常轻地磨一次。", src: [V4]}
+feel: {en: "A towel slides along the edge without catching.", zh: "毛巾滑过板刃，不会被勾住。"}
+mistakes:
+  - see: {en: "Your skis slide out on ice.", zh: "在冰面上，雪板往外滑。"}
+    fix: {en: "Sharpen the side edges.", zh: "把板刃侧面磨锋利。"}
+  - see: {en: "You file the base edge by hand.", zh: "自己徒手锉板刃底面。"}
+    fix: {en: "Stop, and let a shop set that angle.", zh: "停下，让雪具店来做这个角度。"}
+  - see: {en: "Your ski grabs and is hard to turn.", zh: "雪板老是卡雪，很难转弯。"}
+    fix: {en: "Smooth the rough spots, or ask a shop for help.", zh: "磨掉毛刺，或者请雪具店帮忙。"}
+watch:
+  - {video: "qNjMQeBzMWI", start: 39, see: {en: "Finger points to damage on the edge", zh: "手指指出板刃上的损伤"}}
+  - {video: "qNjMQeBzMWI", start: 51, see: {en: "Small stone held against the edge", zh: "小磨石贴着板刃"}}
+  - {video: "sNF0vQndo6Y", start: 317, see: {en: "Guide slides along the clamped ski", zh: "工具沿着固定好的雪板移动"}}
+  - {video: "HpwbWEPABoA", start: 21, see: {en: "Thin stone makes one light pass", zh: "薄磨石轻轻磨一次"}}
+sources:
+  V1: {video: "qNjMQeBzMWI"}
+  V2: {video: "IP622fZJxlo"}
+  V3: {video: "sNF0vQndo6Y"}
+  V4: {video: "HpwbWEPABoA"}
+  W1: {name: "evo, Edge Bevel Guide for Skis", url: "https://www.evo.com/guides/ski-edge-bevel"}

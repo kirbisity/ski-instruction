@@ -1,0 +1,29 @@
+title: {en: "Turn phases"}
+about: {en: "Initiation, shaping and release are the start, middle and end of a turn.", zh: "入弯、shaping 和 release，就是一个弯的开头、中间和结尾。"}
+steps:
+  - {en: "Tip both skis at the start, before you turn them across.", zh: "入弯时先让双板倾斜，再让它们转过来。", src: [V1, V5, V7]}
+  - {en: "Bend your new inside leg and stretch your new outside leg.", zh: "新的内侧腿弯曲，新的外侧腿伸长。", src: [V1]}
+  - {en: "Balance on your long outside leg in the middle of the turn.", zh: "转到中间时，站稳伸长的外侧腿。", src: [V1]}
+  - {en: "Soften your legs at the end so your body can cross over.", zh: "快结束时双腿放软，让身体越过雪板。", src: [V1, V4]}
+  - {en: "Roll both feet onto the new edges and start again.", zh: "双脚一起换刃，开始下一个弯。", src: [V1, V4]}
+feel: {en: "Your edges grip more until the middle, then slowly let go.", zh: "转到中间之前，板刃越抓越牢，然后慢慢松开。"}
+mistakes:
+  - see: {en: "Your edges only grip near the end of the turn.", zh: "弯快转完了，板刃才抓住雪。"}
+    fix: {en: "Tip both skis right at the start.", zh: "一入弯就让双板倾斜。"}
+  - see: {en: "You throw your skis across at the start.", zh: "一入弯就把雪板甩横。"}
+    fix: {en: "Tip your skis first, then let them turn.", zh: "先倾斜雪板，再让它们转。"}
+  - see: {en: "Your next turn starts late.", zh: "下一个弯总是开始得太晚。"}
+    fix: {en: "Bend your old outside leg instead of pushing up.", zh: "弯原来的外侧腿，不要往上蹬。"}
+watch:
+  - {video: "lw6zuBo5nCo", start: 96, see: {en: "Start: new edges begin to grip", zh: "开头：新的板刃开始抓雪"}}
+  - {video: "UcB3Os-EKWw", start: 864, see: {en: "Middle: inside leg bent, outside leg longer", zh: "中间：内侧腿弯，外侧腿更长"}}
+  - {video: "UcB3Os-EKWw", start: 387, see: {en: "Between turns: skis flat, legs bent", zh: "两个弯之间：雪板放平，双腿弯着"}}
+sources:
+  V1: {video: "UcB3Os-EKWw"}
+  V2: {video: "VGcKaTVmKw4"}
+  V3: {video: "90RChr1otpQ"}
+  V4: {video: "OKCvnIV6pQU"}
+  V5: {video: "RGgF-hQrZqc"}
+  V6: {video: "xux0sPbbmK8"}
+  V7: {video: "Uev-_x8je9o"}
+  D1: {name: "Alpine Skiing Technical Skills Performance Guide", url: "https://thesnowpros.org/wp-content/uploads/2025/01/alpine-ski-performance_guide-jan24.pdf"}

@@ -1,0 +1,26 @@
+title: {en: "Straight jumps"}
+about: {en: "Jump without spinning and land with soft legs.", zh: "跳起来，不转体，落地时双腿要软。"}
+before: {en: "Stop reliably on blue runs and wear a helmet. Check the takeoff, landing and space beyond on the smallest jump. Go only when the landing is empty, then leave it at once.", zh: "先能在蓝道上稳稳停下，并戴好头盔。选最小的跳台，先检查起跳处、落地坡和前方空间。确认落地区没人再出发，落地后马上离开。"}
+steps:
+  - {en: "Practise the jump on flat snow first.", zh: "先在平地雪面上练起跳。", src: [V2]}
+  - {en: "Ride in with your shins on your boots.", zh: "滑进去时，小腿贴住雪鞋前侧。", src: [V3]}
+  - {en: "Bend a little, but not deeply.", zh: "稍微弯腿，不要蹲太深。", src: [V1]}
+  - {en: "Stretch your whole body as your feet reach the edge.", zh: "双脚到跳台边缘时，全身伸展。", src: [V1, V2]}
+  - {en: "Keep your hands forward and bend your legs to land.", zh: "双手保持向前，落地时弯腿。", src: [V2]}
+feel: {en: "You leave the jump tall and land with your skis flat.", zh: "起跳时身体伸直，落地时雪板是平的。"}
+mistakes:
+  - see: {en: "You land on your tails and fall back.", zh: "板尾先落地，人往后倒。"}
+    fix: {en: "Bend less and push off your toes.", zh: "少蹲一点，用脚尖蹬起。"}
+  - see: {en: "You do not get much height.", zh: "跳不高。"}
+    fix: {en: "Draw a line on flat snow and jump on it.", zh: "在平地上画一条线，练习到线起跳。"}
+  - see: {en: "Your speed feels wrong.", zh: "感觉速度不对。"}
+    fix: {en: "Turn away before the jump.", zh: "在跳台前转弯离开。"}
+watch:
+  - {video: "IH8PVRBJ5AQ", start: 94, see: {en: "Legs bent a little, not a deep squat", zh: "双腿微弯，没有深蹲"}}
+  - {video: "IH8PVRBJ5AQ", start: 96, see: {en: "Body almost straight at the top", zh: "在跳台顶端，身体几乎伸直"}}
+  - {video: "IH8PVRBJ5AQ", start: 98, see: {en: "Body upright, hands forward in the air", zh: "空中身体直立，双手向前"}}
+  - {video: "z3imDw76vwY", start: 566, see: {en: "Hips and knees bend after landing", zh: "落地后，髋部和膝盖弯曲"}}
+sources:
+  V1: {video: "z3imDw76vwY"}
+  V2: {video: "IH8PVRBJ5AQ"}
+  V3: {video: "lv2iNYEmfF4"}

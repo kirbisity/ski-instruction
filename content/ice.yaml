@@ -1,0 +1,26 @@
+title: {en: "Ice", zh: "冰面"}
+about: {en: "Use one sharp edge early and smoothly to grip very hard snow.", zh: "尽早、柔和地用一条锋利的板刃，抓住很硬的雪。"}
+before: {en: "Link turns and stop well on softer snow first. Wear a helmet and have sharp edges. Avoid steep ice, and any icy slope with trees, rocks or a drop below.", zh: "先在较软的雪上，学会连续转弯和稳稳停下。戴好头盔，板刃要锋利。避开结冰的陡坡，也避开下方有树、石头或断崖的冰坡。"}
+steps:
+  - {en: "Stand low with your hands in front.", zh: "站低一点，双手放在身前。", src: [V1, V3]}
+  - {en: "Stretch your uphill leg as you roll into the turn.", zh: "倾向新弯时，山上腿伸长。", src: [V1]}
+  - {en: "Balance on the new outside ski from the start.", zh: "一开始就在新的外侧板上保持平衡。", src: [V1, V3]}
+  - {en: "Press slowly and smoothly, without twisting your skis.", zh: "慢慢、柔和地加压，不要扭雪板。", src: [V1]}
+  - {en: "Keep your chest facing downhill until the turn ends.", zh: "胸口朝向山下，直到弯结束。", src: [V1, V3]}
+feel: {en: "Your outside ski holds its line without a long skid.", zh: "外侧板稳稳走在线上，不会长长地打滑。"}
+mistakes:
+  - see: {en: "Your outside ski slides out from under you.", zh: "外侧板从脚下滑走。"}
+    fix: {en: "Stop leaning uphill and stand over that ski.", zh: "别往山上靠，站到外侧板上方。"}
+  - see: {en: "Your skis break away as the turn ends.", zh: "弯快结束时，雪板突然打滑。"}
+    fix: {en: "Keep your chest facing downhill.", zh: "胸口保持朝向山下。"}
+  - see: {en: "The run is too icy for you.", zh: "这条雪道太冰，你应付不了。"}
+    fix: {en: "Side slip to easier ground.", zh: "横滑降到更容易的地方。"}
+watch:
+  - {video: "R0cDTAOucSk", start: 115, see: {en: "Outside ski tips early in the turn", zh: "刚入弯，外侧板就倾斜"}}
+  - {video: "R0cDTAOucSk", start: 119, see: {en: "Outside leg long, body over that ski", zh: "外侧腿伸长，身体在外侧板上方"}}
+  - {video: "xElVm8cE1A0", start: 59, see: {en: "Legs bent, hands forward", zh: "双腿弯曲，双手向前"}}
+  - {video: "R0cDTAOucSk", start: 294, see: {en: "Mistake: shoulders turn with the skis", zh: "错误：肩膀跟着雪板转"}}
+sources:
+  V1: {video: "R0cDTAOucSk"}
+  V2: {video: "xElVm8cE1A0"}
+  V3: {video: "rGnEC3FRB4U"}

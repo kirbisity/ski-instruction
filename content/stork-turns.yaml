@@ -1,0 +1,25 @@
+title: {en: "Stork turns", zh: "鹤弯"}
+about: {en: "Lift the tail of your inside ski to balance on the outside ski.", zh: "抬起内侧板的板尾，练习用外侧板平衡。"}
+steps:
+  - {en: "Ski across the hill and lift your uphill heel.", zh: "斜滑降时，抬起山上脚的脚跟。", src: [V2]}
+  - {en: "Keep the tip of that ski on the snow.", zh: "这块雪板的板头不离开雪面。", src: [V1, V2]}
+  - {en: "Stand with your weight over the downhill ski.", zh: "重量压在山下板上。", src: [V2]}
+  - {en: "Start a turn, then lift the tail of the new inside ski.", zh: "先入弯，再抬起新内侧板的板尾。", src: [V1]}
+  - {en: "Steer with your outside leg until the turn ends.", zh: "用外侧腿驱转，直到弯结束。", src: [V1]}
+feel: {en: "You finish the turn without putting the lifted foot down.", zh: "整个弯滑完，抬起的脚都没有放下。"}
+mistakes:
+  - see: {en: "You fall to the inside.", zh: "身体倒向弯内。"}
+    fix: {en: "Move your upper body out over the outside ski.", zh: "上身移到外侧板上方。"}
+  - see: {en: "The tip of the lifted ski leaves the snow.", zh: "抬起的雪板，板头离开了雪面。"}
+    fix: {en: "Pull your inside foot back.", zh: "把内侧脚往后收。"}
+  - see: {en: "Your body bends to lift the ski.", zh: "弯着身体去抬雪板。"}
+    fix: {en: "Lift your knee and keep your body straight.", zh: "抬膝盖，身体保持直立。"}
+watch:
+  - {video: "RSfK6s74mjk", start: 79, see: {en: "Inside tail high, with the knee up", zh: "内侧板尾抬高，膝盖提起"}}
+  - {video: "RSfK6s74mjk", start: 18, see: {en: "Body balanced over the outside ski", zh: "身体稳稳压在外侧板上方"}}
+  - {video: "SpQ_JpsTyQY", start: 152, see: {en: "Weight stays on the downhill ski", zh: "重量一直在山下板上"}}
+  - {video: "SpQ_JpsTyQY", start: 177, see: {en: "Mistake: body turned into the hill", zh: "错误：身体转向山上"}}
+sources:
+  V1: {video: "RSfK6s74mjk"}
+  V2: {video: "SpQ_JpsTyQY"}
+  V3: {video: "GmeYwqoSJ2Q"}

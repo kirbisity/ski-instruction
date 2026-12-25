@@ -1,0 +1,24 @@
+title: {en: "DIRT"}
+about: {en: "DIRT means how long, how much, how fast and when you move.", zh: "DIRT 就是动作做多久、做多大、做多快、什么时候做。"}
+steps:
+  - {en: "Pick one movement, like tipping your skis.", zh: "选一个动作，比如倾斜雪板。", src: [I]}
+  - {en: "Change only one thing at a time, such as how fast you tip.", zh: "一次只改一样，比如倾斜的快慢。", src: [D1, I]}
+  - {en: "Make each turn shorter and quicker, then make them grow again.", zh: "弯越转越小、越转越快，再慢慢变大。", src: [V1]}
+  - {en: "Turn your skis more slowly to make longer turns.", zh: "想转大弯，雪板就转慢一点。", src: [V3]}
+feel: {en: "You can change the size of your turns when you want to.", zh: "想转大弯或小弯，你都能做到。"}
+mistakes:
+  - see: {en: "Your turns are sharp, like the letter Z.", zh: "弯很尖，像字母 Z。"}
+    fix: {en: "Spread the movement over the whole turn.", zh: "把动作分散到整个弯里。"}
+  - see: {en: "Every turn is the same on every run.", zh: "不管在哪条雪道，转的弯都一样。"}
+    fix: {en: "Make your turns shrink, then grow.", zh: "让弯先变小，再变大。"}
+  - see: {en: "Your edges grip late and in a rush.", zh: "立刃太晚、太急。"}
+    fix: {en: "Start tipping as soon as the last turn lets go.", zh: "上一个弯一放松，就开始倾斜雪板。"}
+watch:
+  - {video: "W65ySVTs7Xs", start: 706, see: {en: "Path gets narrower, so turns get shorter", zh: "路线越来越窄，弯也越来越小"}}
+  - {video: "qa52l0Uw9ks", start: 639, see: {en: "Long turn: small tip that lasts long", zh: "大弯：倾斜小，时间长"}}
+  - {video: "lw6zuBo5nCo", start: 839, see: {en: "Short turn: legs tipped, chest facing downhill", zh: "小弯：双腿倾斜，胸口朝山下"}}
+sources:
+  V1: {video: "W65ySVTs7Xs"}
+  V2: {video: "lw6zuBo5nCo"}
+  V3: {video: "qa52l0Uw9ks"}
+  D1: {name: "Alpine Skiing Technical Skills Performance Guide", url: "https://thesnowpros.org/wp-content/uploads/2025/01/alpine-ski-performance_guide-jan24.pdf"}

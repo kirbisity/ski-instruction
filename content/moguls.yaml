@@ -1,0 +1,26 @@
+title: {en: "Moguls", zh: "蘑菇"}
+about: {en: "Fold and stretch your legs so your body rides smoothly over bumps.", zh: "双腿收起再伸长，让身体平稳滑过雪包。"}
+before: {en: "Make controlled short turns on a fairly steep, smooth run first. Wear a helmet and ski small, soft bumps slowly, with a way out. Stop before you get tired, to protect your knees.", zh: "先在较陡的平整雪道上，学会可控的小弯。戴好头盔，慢慢滑又小又软的雪包，并选有路可以离开的地方。累之前就停下，保护膝盖。"}
+steps:
+  - {en: "Stand low with your shins on your boots.", zh: "站低，小腿贴住雪鞋前侧。", src: [V1]}
+  - {en: "Let your legs fold as you ride up the bump.", zh: "滑上雪包时，让双腿收起来。", src: [V3]}
+  - {en: "Turn your skis on top of the bump.", zh: "在雪包顶上转动雪板。", src: [V1]}
+  - {en: "Stretch your legs as you go down the back.", zh: "从雪包背面下去时，伸长双腿。", src: [V1, V2]}
+  - {en: "Keep your chest and hands up.", zh: "胸口和双手保持抬起。", src: [V3]}
+feel: {en: "Your head stays level while your legs fold and stretch.", zh: "双腿一收一伸，头部始终平稳。"}
+mistakes:
+  - see: {en: "The bump throws you into the air.", zh: "被雪包弹到空中。"}
+    fix: {en: "Go slowly and fold your legs more.", zh: "慢慢滑，双腿多收一些。"}
+  - see: {en: "Your feet shoot ahead of you.", zh: "双脚冲到身体前面。"}
+    fix: {en: "Pull your heels back under your hips.", zh: "把脚跟收回到髋部下方。"}
+  - see: {en: "Your chest drops toward your knees.", zh: "胸口掉向膝盖。"}
+    fix: {en: "Keep your chest up and bring your feet to you.", zh: "挺起胸口，把双脚往身体收。"}
+watch:
+  - {video: "BzpC_DIVqxQ", start: 140, see: {en: "Knees and hips fold, chest stays up", zh: "膝盖和髋部弯曲，胸口抬着"}}
+  - {video: "BzpC_DIVqxQ", start: 138, see: {en: "Legs long, feet under the hips", zh: "双腿伸长，双脚在髋部下方"}}
+  - {video: "exKGlz_cmnk", start: 79, see: {en: "Deep fold, with hands wide and forward", zh: "双腿深弯，双手打开并向前"}}
+  - {video: "BzpC_DIVqxQ", start: 233, see: {en: "Mistake: feet far ahead of the hips", zh: "错误：双脚远远冲到髋部前面"}}
+sources:
+  V1: {video: "exKGlz_cmnk"}
+  V2: {video: "QMuTBK9-kYM"}
+  V3: {video: "BzpC_DIVqxQ"}

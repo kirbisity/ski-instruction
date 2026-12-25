@@ -1,0 +1,22 @@
+title: {en: "Lazy inside leg"}
+about: {en: "Wake up your inside leg so both skis work together.", zh: "让内侧腿也动起来，双板一起工作。"}
+steps:
+  - {en: "Go slowly on an easy, quiet run.", zh: "在人少的简单雪道上慢慢滑。", src: [V1]}
+  - {en: "Stand on your outside ski and lift the inside one.", zh: "站稳外侧板，抬起内侧板。", src: [V1]}
+  - {en: "Hold the lifted ski level, with tip and tail at one height.", zh: "抬起的雪板保持水平，板头和板尾一样高。", src: [V1]}
+  - {en: "Put it down with little weight, and keep your foot working.", zh: "轻轻放下，少承重，但脚要一直用力。", src: [V1, V3]}
+  - {en: "Tip both feet together into the turn.", zh: "双脚一起往弯内倾。", src: [V3]}
+feel: {en: "Both skis point the same way and tip the same amount.", zh: "双板方向一样，倾斜也一样多。"}
+mistakes:
+  - see: {en: "Your ski tips drift apart.", zh: "两个板头越分越开。"}
+    fix: {en: "Tighten your inside foot and ankle to guide the ski.", zh: "内侧脚和脚踝绷住，控制好雪板。"}
+  - see: {en: "Your inside ski will not tip.", zh: "内侧板倾不过去。"}
+    fix: {en: "Pull that foot back a little and bend the ankle.", zh: "把内侧脚往后收一点，弯脚踝。"}
+watch:
+  - {video: "YmZBDx6kKcY", start: 354, see: {en: "Both skis side by side, tipped the same", zh: "双板平行，倾斜一样多"}}
+  - {video: "YmZBDx6kKcY", start: 175, see: {en: "Lifted inside ski held level", zh: "抬起的内侧板保持水平"}}
+  - {video: "YmZBDx6kKcY", start: 129, see: {en: "Mistake: the skis point different ways", zh: "错误：双板朝着不同的方向"}}
+sources:
+  V1: {video: "YmZBDx6kKcY"}
+  V2: {video: "6hy5S7CjSak"}
+  V3: {video: "NFZJ8OgPsHw"}

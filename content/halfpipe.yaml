@@ -1,0 +1,25 @@
+title: {en: "Halfpipe", zh: "U型槽"}
+about: {en: "Ride up one wall, turn, then cross to the other wall.", zh: "滑上一侧的墙，转弯，再滑向另一侧。"}
+before: {en: "Ski steep, firm snow and land small jumps first. Wear a helmet, choose the smallest pipe, and ride it once without jumping. Wait until it is clear, and never stop on the flat bottom.", zh: "先能滑又陡又硬的雪，并能完成小跳台落地。戴好头盔，选最小的U型槽，先不跳，完整滑一遍。等前面没人再出发，绝不要停在平坦的槽底。"}
+steps:
+  - {en: "Ride straight across the bottom and straight up the wall.", zh: "直着穿过槽底，直着滑上墙。", src: [V1, V2]}
+  - {en: "Stay at a right angle to the snow under you.", zh: "身体始终与脚下的雪面垂直。", src: [V1]}
+  - {en: "On your first run, turn gently, halfway up or lower.", zh: "第一趟，在墙的一半高度或更低处轻轻转弯。", src: [V1]}
+  - {en: "Add a small jump and land where you took off.", zh: "加一个小跳，落回起跳的位置。", src: [V1]}
+  - {en: "Go higher only when small jumps land cleanly every time.", zh: "每次小跳都落得稳，才能跳更高。", src: [V1]}
+feel: {en: "You slow down as you rise, then turn and ride down smoothly.", zh: "往上滑时变慢，转弯，再顺畅地滑下来。"}
+mistakes:
+  - see: {en: "You go too fast.", zh: "速度太快。"}
+    fix: {en: "Ride straighter up the wall.", zh: "更直地滑上墙。"}
+  - see: {en: "You hit the wall hard when you land.", zh: "落地时重重撞在墙上。"}
+    fix: {en: "Jump later and land where you took off.", zh: "晚一点起跳，落回起跳的位置。"}
+  - see: {en: "You land on the flat bottom.", zh: "落在平坦的槽底。"}
+    fix: {en: "Jump away from the wall more softly.", zh: "起跳时别太用力往墙外跳。"}
+watch:
+  - {video: "otxdRersDTI", start: 159, see: {en: "Almost straight across, short turn at each wall", zh: "几乎直着横穿，在每面墙短短转弯"}}
+  - {video: "otxdRersDTI", start: 119, see: {en: "Legs bend gently, not a crouch", zh: "双腿微弯，不是下蹲"}}
+  - {video: "otxdRersDTI", start: 208, see: {en: "Turns partway up, body tilts with the wall", zh: "在墙的半腰转弯，身体随墙倾斜"}}
+  - {video: "bNkCIwqYW7Q", start: 52, see: {en: "Legs up, arms wide at the top", zh: "在墙顶，双腿收起，手臂打开"}}
+sources:
+  V1: {video: "otxdRersDTI"}
+  V2: {video: "bNkCIwqYW7Q"}

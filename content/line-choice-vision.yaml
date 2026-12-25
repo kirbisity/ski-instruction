@@ -1,0 +1,27 @@
+title: {en: "Look ahead"}
+about: {en: "Look where you want to go, and plan your turns early.", zh: "看你想去的地方，提前想好怎么转。"}
+before: {en: "Enter trees only if you can stop both ways. Wear a helmet, drop pole straps, stay with a partner and avoid tree wells. Outside the ski area, you need avalanche training, gear and today's forecast.", zh: "左右两个方向都能停稳，才可以进树林。戴好头盔，手不要套雪杖腕带，和同伴一起滑，远离树井。离开滑雪场范围，还必须有雪崩培训、雪崩装备和当天的雪崩预报。"}
+steps:
+  - {en: "Turn your head into the new turn before your skis tip.", zh: "雪板倾斜之前，头先转向新的弯。", src: [V5]}
+  - {en: "Look past the middle of the turn, not at your skis.", zh: "看弯的后半段，不要看雪板。", src: [V5, I]}
+  - {en: "Look at the gaps between trees, two or three turns ahead.", zh: "看树和树之间的空隙，提前看两三个弯。", src: [V1, V2]}
+  - {en: "Stay far from tree trunks, where deep, loose snow can trap you.", zh: "远离树干，那里又深又松的雪会困住你。", src: [I]}
+  - {en: "Stop often and plan the next short piece.", zh: "多停几次，想好下一小段怎么滑。", src: [V1, V2]}
+feel: {en: "You know where the next turn goes before you get there.", zh: "还没滑到，你就知道下一个弯在哪里。"}
+mistakes:
+  - see: {en: "You drift toward the tree.", zh: "身体慢慢滑向那棵树。"}
+    fix: {en: "Look at the gap, not at the tree.", zh: "看空隙，不要看树。"}
+  - see: {en: "Your turns feel late and rushed.", zh: "转弯总是太晚、太急。"}
+    fix: {en: "Look two or three turns ahead in trees.", zh: "在树林里，提前看两三个弯。"}
+  - see: {en: "You lose control in the trees.", zh: "在树林里控制不住。"}
+    fix: {en: "Ski a shorter piece, then stop and plan again.", zh: "每次滑短一点，停下来再计划。"}
+watch:
+  - {video: "HlTKtm28ii4", start: 139, see: {en: "Head up, hands out in front", zh: "抬头，双手放在前面"}}
+  - {video: "HlTKtm28ii4", start: 228, see: {en: "Aim for the open snow between trees", zh: "看准树之间开阔的雪"}}
+  - {video: "1mCdMezMypE", start: 64, see: {en: "Eyes aim far along the turn", zh: "眼睛看向弯的远处"}}
+sources:
+  V1: {video: "HlTKtm28ii4"}
+  V2: {video: "w1n4RESKj-o"}
+  V3: {video: "04lRa4TffGs"}
+  V4: {video: "HTfWLIxo3Vc"}
+  V5: {video: "1mCdMezMypE"}

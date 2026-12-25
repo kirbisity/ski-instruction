@@ -1,0 +1,25 @@
+title: {en: "Banking"}
+about: {en: "Your whole body leans in, so your weight falls on the inside ski.", zh: "整个身体倒向弯内，重量落在内侧板上。"}
+steps:
+  - {en: "Bend your ankles, knees and hips, with your hands in front.", zh: "脚踝、膝盖和髋部弯曲，双手放在身前。", src: [V1]}
+  - {en: "Move your upper body out over the outside ski.", zh: "上身移到外侧板上方。", src: [V1]}
+  - {en: "Bend your inside leg to make that ski lighter.", zh: "内侧腿弯曲，让内侧板变轻。", src: [V1]}
+  - {en: "Draw a line around the turn with your outside pole.", zh: "用外侧雪杖沿着弯画线。", src: [V5]}
+  - {en: "Plant your pole down the hill as the turn ends.", zh: "弯快结束时，向山下点杖。", src: [V2]}
+feel: {en: "Your inside ski feels so light that you could lift it.", zh: "内侧板很轻，随时都能抬起来。"}
+mistakes:
+  - see: {en: "Your outside ski slides away.", zh: "外侧板滑开了。"}
+    fix: {en: "Move your upper body out over it.", zh: "上身移到外侧板上方。"}
+  - see: {en: "You cannot lift your uphill ski.", zh: "山上板抬不起来。"}
+    fix: {en: "Bring your shoulders back over the downhill ski.", zh: "肩膀回到山下板上方。"}
+watch:
+  - {video: "xwRRbIcY5mY", start: 178, see: {en: "Upper body out over the outside ski", zh: "上身移到外侧板上方"}}
+  - {video: "xwRRbIcY5mY", start: 227, see: {en: "Inside leg pulled up while skiing", zh: "滑行时，内侧腿往上收"}}
+  - {video: "xwRRbIcY5mY", start: 41, see: {en: "Mistake: head, hips and feet lean in one line", zh: "错误：头、髋、脚斜成一条线"}}
+  - {video: "lT4DYWruf_M", start: 255, see: {en: "Mistake: body tips in with the legs", zh: "错误：上身跟着腿一起倾倒"}}
+sources:
+  V1: {video: "xwRRbIcY5mY"}
+  V2: {video: "lT4DYWruf_M"}
+  V3: {video: "xn7xTatIqw0"}
+  V4: {video: "7mrlo2gQzbg"}
+  V5: {video: "hrUbJxSQiRc"}

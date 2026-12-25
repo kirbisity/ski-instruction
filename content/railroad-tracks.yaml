@@ -1,0 +1,23 @@
+title: {en: "Railroad tracks", zh: "铁轨弯"}
+about: {en: "Tip both skis together and let them turn by themselves.", zh: "两块雪板一起倾斜，让雪板自己转弯。"}
+steps:
+  - {en: "Stand in the middle of both skis, feet hip width apart.", zh: "站在雪板正中，双脚与髋同宽。", src: [V1]}
+  - {en: "Roll both ankles and knees to one side together.", zh: "脚踝和膝盖一起向同一侧倾。", src: [V1]}
+  - {en: "Keep your hips quiet.", zh: "髋部保持稳定，不要乱动。", src: [V2]}
+  - {en: "Put most of your weight on the outside ski.", zh: "大部分重量放在外侧板上。", src: [V2]}
+  - {en: "Wait for the skis to turn you.", zh: "等雪板带着你转弯。", src: [V1]}
+feel: {en: "You look back and see two clean, thin lines in the snow.", zh: "回头看，雪上有两条干净的细线。"}
+mistakes:
+  - see: {en: "Your tracks look smeared.", zh: "雪痕很糊。"}
+    fix: {en: "Go slower on a flatter run and only tip your skis.", zh: "换更平的雪道，滑慢些，只做倾斜雪板的动作。"}
+  - see: {en: "One ski turns later than the other.", zh: "一块雪板比另一块转得晚。"}
+    fix: {en: "Count out loud and roll both skis together.", zh: "大声数拍子，两块雪板一起倾。"}
+  - see: {en: "You go too fast.", zh: "速度太快。"}
+    fix: {en: "Move to an easier slope.", zh: "换到更缓的坡。"}
+watch:
+  - {video: "rhDChWfnWoU", start: 53, see: {en: "Both skis and shins lean the same way", zh: "两块雪板和两条小腿倾向同一侧"}}
+  - {video: "35R6nuNHbo4", start: 69, see: {en: "Knees bent a little, weight in the middle", zh: "膝盖微弯，重心在正中"}}
+  - {video: "35R6nuNHbo4", start: 89, see: {en: "Two thin lines in the snow", zh: "雪上留下两条细线"}}
+sources:
+  V1: {video: "rhDChWfnWoU"}
+  V2: {video: "35R6nuNHbo4"}

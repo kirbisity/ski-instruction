@@ -1,0 +1,26 @@
+title: {en: "Carving", zh: "刻滑"}
+about: {en: "Ride on your edges so the skis turn you without sliding.", zh: "用板刃滑行，让雪板带你转弯，不搓雪。"}
+before: {en: "Link parallel turns and stop reliably first. Wear a helmet and pick a wide, quiet, gentle run. Look uphill before every turn, because carving can carry you back up the hill.", zh: "先学会连续的平行转弯，并能稳稳停下。戴好头盔，选一条宽阔、人少的缓坡。每次转弯前先看山上，因为刻滑可能会带着你往山上滑。"}
+steps:
+  - {en: "Tip your ankles and wait for the skis to turn.", zh: "脚踝倾斜，等雪板自己转。", src: [V1, V2]}
+  - {en: "Move your hips to the inside of the turn.", zh: "髋部向弯的内侧移动。", src: [V1, V3]}
+  - {en: "Keep your weight on the outside ski.", zh: "重量保持在外侧板上。", src: [V3]}
+  - {en: "Bend your inside leg and let your outside leg get long.", zh: "内侧腿弯曲，外侧腿伸长。", src: [V2, V3]}
+  - {en: "Finish each turn across the hill to control your speed.", zh: "每个弯都转到雪板横过来，控制速度。", src: [V1, V2]}
+feel: {en: "Your skis hold their line and leave two thin tracks.", zh: "雪板稳稳走在线上，留下两条细痕。"}
+mistakes:
+  - see: {en: "Your track is smeared.", zh: "雪痕很糊。"}
+    fix: {en: "Wait, and only tip your skis.", zh: "等一等，只倾斜雪板。"}
+  - see: {en: "Your weight falls onto the inside ski.", zh: "重量倒在内侧板上。"}
+    fix: {en: "Bring your upper body back over the outside ski.", zh: "上身回到外侧板上方。"}
+  - see: {en: "You keep going faster.", zh: "速度越来越快。"}
+    fix: {en: "Tip more and finish further across the hill.", zh: "加大立刃角度，把弯转得更完整。"}
+watch:
+  - {video: "vaPDpU1_OrU", start: 611, see: {en: "Legs tipped, with the body more upright", zh: "双腿倾斜，上身更直立"}}
+  - {video: "LrmCNarCzIY", start: 387, see: {en: "Both skis tipped the same amount", zh: "两块雪板倾斜角度相同"}}
+  - {video: "LrmCNarCzIY", start: 653, see: {en: "Hips inside the feet, two clean grooves", zh: "髋部在双脚内侧，两条干净的雪痕"}}
+  - {video: "vaPDpU1_OrU", start: 483, see: {en: "Inside leg folded, outside leg long", zh: "内侧腿收起，外侧腿伸长"}}
+sources:
+  V1: {video: "LrmCNarCzIY"}
+  V2: {video: "vaPDpU1_OrU"}
+  V3: {video: "dqE5uoD98P0"}

@@ -1,0 +1,25 @@
+title: {en: "Front and back balance"}
+about: {en: "Stay over the middle of your skis so the whole edge can grip.", zh: "站在雪板中间，让整条板刃都能抓住雪。"}
+steps:
+  - {en: "Feel your toes, then your heels, then your shins lightly touching the boots.", zh: "先感觉脚趾，再感觉脚跟，最后小腿轻贴雪鞋。", src: [V1]}
+  - {en: "Bend your ankles, knees and hips together to get lower.", zh: "想蹲低，就让脚踝、膝盖和髋部一起弯。", src: [V3]}
+  - {en: "Keep your shoulders over your hips and your hips over your feet.", zh: "肩膀在髋部上方，髋部在双脚上方。", src: [V2]}
+  - {en: "Use your legs to get taller or lower, not your back.", zh: "身体高低靠腿来调整，不靠弯腰。", src: [V2]}
+  - {en: "Tip your whole body with the slope when it gets steeper.", zh: "坡变陡时，整个身体跟着坡面一起倾。", src: [V3]}
+feel: {en: "You feel your whole foot and a light touch on your shins.", zh: "整个脚掌都有感觉，小腿轻轻碰到雪鞋。"}
+mistakes:
+  - see: {en: "Your thighs burn and your skis run away.", zh: "大腿发酸，雪板往前跑。"}
+    fix: {en: "Bend your ankles every time you get lower.", zh: "每次蹲低时，脚踝也要弯。"}
+  - see: {en: "Your ski tails skid as the turn starts.", zh: "刚入弯，板尾就滑开。"}
+    fix: {en: "Stand on your whole foot and press your shins less.", zh: "用整个脚掌站稳，小腿少压一点。"}
+  - see: {en: "Bumps throw your upper body around.", zh: "遇到雪包，上身被颠得乱晃。"}
+    fix: {en: "Bend and stretch your legs over the bumps.", zh: "过雪包时，用腿的屈伸来缓冲。"}
+watch:
+  - {video: "mYr5sp3736I", start: 235, see: {en: "Ankles, knees and hips bend together", zh: "脚踝、膝盖和髋部一起弯"}}
+  - {video: "LWnRtzmlB0Y", start: 234, see: {en: "Turn start: body ahead of the outside foot", zh: "入弯：身体在外侧脚的前面"}}
+  - {video: "mYr5sp3736I", start: 103, see: {en: "Mistake: stiff ankles leave the hips behind", zh: "错误：脚踝僵硬，髋部落在后面"}}
+  - {video: "LWnRtzmlB0Y", start: 46, see: {en: "Mistake: sitting with hips behind the heels", zh: "错误：坐着滑，髋部在脚跟后面"}}
+sources:
+  V1: {video: "LWnRtzmlB0Y"}
+  V2: {video: "au9QHvKc3ow"}
+  V3: {video: "mYr5sp3736I"}

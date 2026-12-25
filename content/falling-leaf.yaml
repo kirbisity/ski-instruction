@@ -1,0 +1,24 @@
+title: {en: "Falling leaf", zh: "落叶飘"}
+about: {en: "Drift forward and back down the hill, like a falling leaf.", zh: "像落叶一样，向前飘、向后飘，慢慢下山。"}
+steps:
+  - {en: "Stand across the hill and look down the hill.", zh: "横着站在坡上，眼睛看向山下。", src: [V1]}
+  - {en: "Flatten your skis until they just start to slip.", zh: "慢慢放平雪板，直到刚开始下滑。", src: [V1]}
+  - {en: "Move your feet back and forth under you to change the drift.", zh: "双脚在身体下面前后移动，改变飘的方向。", src: [V2]}
+  - {en: "Turn your toes a little uphill, then sweep them back down.", zh: "脚尖稍微转向山上，再扫回山下。", src: [V1]}
+  - {en: "Make every move small.", zh: "每个动作都要小。", src: [V1]}
+feel: {en: "You drift one way, stop, then drift the other way smoothly.", zh: "先飘向一边，停住，再顺畅地飘向另一边。"}
+mistakes:
+  - see: {en: "An edge catches suddenly.", zh: "板刃突然卡住。"}
+    fix: {en: "Bring your feet closer and tip your skis more gently.", zh: "双脚靠近些，雪板倾斜得更柔和。"}
+  - see: {en: "You only drift one way.", zh: "只会往一个方向飘。"}
+    fix: {en: "Turn your toes further uphill, then sweep them down.", zh: "脚尖多转向山上一些，再扫回山下。"}
+  - see: {en: "You stare at your skis.", zh: "一直盯着雪板。"}
+    fix: {en: "Look at something down the hill.", zh: "看着山下的某个东西。"}
+watch:
+  - {video: "CqW2AnC01kc", start: 37, see: {en: "Relaxed body, chest facing down the hill", zh: "身体放松，胸口朝向山下"}}
+  - {video: "CqW2AnC01kc", start: 102, see: {en: "Legs turn more than the body", zh: "腿转得比上身多"}}
+  - {video: "wwf0QrcDXC8", start: 128, see: {en: "Feet pulled back, chest ahead of them", zh: "双脚收后，胸口在双脚前面"}}
+  - {video: "wwf0QrcDXC8", start: 137, see: {en: "Feet pushed ahead, hips behind", zh: "双脚推前，髋部在后面"}}
+sources:
+  V1: {video: "CqW2AnC01kc"}
+  V2: {video: "wwf0QrcDXC8"}

@@ -1,0 +1,24 @@
+title: {en: "Inclination and angulation", zh: "内倾与反弓"}
+about: {en: "Inclination leans your whole body, and angulation bends you at the hips.", zh: "内倾是整个身体倾斜，反弓是在髋部弯折。"}
+steps:
+  - {en: "Start the turn with a small roll of your feet.", zh: "入弯时，双脚先轻轻倾斜。", src: [V3]}
+  - {en: "Let your whole body lean into the turn.", zh: "让整个身体倾向弯内。", src: [V3]}
+  - {en: "Bend your inside leg more as you lean.", zh: "身体越倾，内侧腿弯得越多。", src: [V3]}
+  - {en: "Move your hips in while your chest stays more upright.", zh: "髋部向弯内移，胸口更直立。", src: [V2]}
+  - {en: "Bring your hips back under your shoulders as the turn ends.", zh: "出弯时，髋部回到肩膀下方。", src: [V2]}
+feel: {en: "Your outside ski stays heavy, and your eyes stay level.", zh: "外侧板一直有压力，眼睛保持水平。"}
+mistakes:
+  - see: {en: "Your lower back bends sideways and hurts.", zh: "腰向侧面弯，还会疼。"}
+    fix: {en: "Bend at your hips, and use less angle.", zh: "从髋部弯折，反弓小一点。"}
+  - see: {en: "Your outside ski feels light when you lean.", zh: "身体倾斜时，外侧板变轻。"}
+    fix: {en: "Bend your inside leg more.", zh: "内侧腿再多弯一点。"}
+  - see: {en: "Your shoulders reach outward first.", zh: "肩膀先向外伸。"}
+    fix: {en: "Move your hips first.", zh: "先动髋部。"}
+watch:
+  - {video: "C8gJE2yyhek", start: 200, see: {en: "Whole body leans in, almost one straight line", zh: "整个身体倾斜，几乎成一条直线"}}
+  - {video: "m3POsh_lFNw", start: 290, see: {en: "Legs lean, and the body bends back upright", zh: "双腿倾斜，上身折回直立"}}
+  - {video: "HjvNDQHwXtA", start: 553, see: {en: "Bend at the hips, not the lower back", zh: "在髋部弯折，不是在腰部"}}
+sources:
+  V1: {video: "HjvNDQHwXtA"}
+  V2: {video: "m3POsh_lFNw"}
+  V3: {video: "C8gJE2yyhek"}

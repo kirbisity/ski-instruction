@@ -1,0 +1,24 @@
+title: {en: "Gliding wedge", zh: "犁式直滑降"}
+about: {en: "Point your ski tips together to control your speed.", zh: "板头靠近，板尾分开，用来控制速度。"}
+steps:
+  - {en: "Start with your skis flat and side by side.", zh: "先让双板放平、平行。", src: [V1, V3]}
+  - {en: "Turn your toes in and push both heels out the same amount.", zh: "脚尖往里转，两个脚跟往外推得一样多。", src: [V1, V2, V3]}
+  - {en: "Keep your shins on the boot fronts and your knees relaxed.", zh: "小腿贴住雪鞋前侧，膝盖放松。", src: [V1, V3]}
+  - {en: "Look downhill with your hands in front of you.", zh: "看着山下，双手放在身体前方。", src: [V2, V3]}
+  - {en: "Push your heels wider to slow down or stop.", zh: "想减速或停下，就把脚跟再推开一些。", src: [V1, V3]}
+feel: {en: "Both skis push snow aside and you slow down in a straight line.", zh: "双板把雪推开，你直着往下滑，慢慢减速。"}
+mistakes:
+  - see: {en: "You lean back and feel scared.", zh: "身体后仰，心里害怕。"}
+    fix: {en: "Stay forward and turn your toes in.", zh: "重心保持在前面，脚尖往里转。"}
+  - see: {en: "You drift to one side.", zh: "滑着滑着偏向一侧。"}
+    fix: {en: "Push both heels out by the same amount.", zh: "两个脚跟往外推得一样多。"}
+  - see: {en: "Your ski tips cross.", zh: "两个板头交叉。"}
+    fix: {en: "Keep a gap as big as your fist between the tips.", zh: "板头之间留出一个拳头的距离。"}
+watch:
+  - {video: "tXUbCPuc4nw", start: 82, see: {en: "Feet wide, hands forward, weight in the middle", zh: "双脚分开，双手在前，重心居中"}}
+  - {video: "tXUbCPuc4nw", start: 18, see: {en: "Tips close but not crossed", zh: "板头靠近，但不交叉"}}
+  - {video: "n-UBie4Ioqo", start: 150, see: {en: "Heels much wider to brake", zh: "板尾分得更开，用来刹车"}}
+sources:
+  V1: {video: "n-UBie4Ioqo"}
+  V2: {video: "tXUbCPuc4nw"}
+  V3: {video: "k4wXlzIp-l0"}

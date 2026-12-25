@@ -1,0 +1,25 @@
+title: {en: "Box slides"}
+about: {en: "Slide along a flat box, first straight, then sideways.", zh: "在平的 box 上滑过去，先直着滑，再横着滑。"}
+before: {en: "Stop reliably on blue runs and hop cleanly on snow first. Wear a helmet and start on a low, wide, flat box. Check the end and the landing, and go one at a time.", zh: "先能在蓝道上稳稳停下，也能在雪上利落地跳起。戴好头盔，从低、宽、平的 box 开始。检查尽头和落地处，一次只上一个人。"}
+steps:
+  - {en: "Ride straight onto the box and look at its end.", zh: "直着滑上 box，眼睛看尽头。", src: [V1, V2]}
+  - {en: "Keep both skis flat and do not steer.", zh: "两块雪板放平，不要转弯。", src: [V1, V2]}
+  - {en: "To slide sideways, jump and turn your legs fully across.", zh: "想横着滑，就跳起，双腿转到完全横过来。", src: [V1, V2]}
+  - {en: "Keep your chest facing down the box and your feet wide.", zh: "胸口朝向 box 尽头，双脚分开。", src: [V1, V2]}
+  - {en: "Jump and turn back straight at the end.", zh: "到尽头时跳起，转回直线。", src: [V1]}
+feel: {en: "You slide smoothly, with your body right over the box.", zh: "滑得很顺，身体就在 box 正上方。"}
+mistakes:
+  - see: {en: "Your feet shoot out.", zh: "双脚突然滑出去。"}
+    fix: {en: "Keep your skis flat, not on their edges.", zh: "雪板放平，不要立刃。"}
+  - see: {en: "You fall onto your back.", zh: "仰面摔倒。"}
+    fix: {en: "Move a little weight to your front foot.", zh: "重量稍微移到前脚。"}
+  - see: {en: "You cannot turn back straight.", zh: "转不回直线。"}
+    fix: {en: "Keep your arms still until you jump off.", zh: "跳下之前，手臂不要动。"}
+watch:
+  - {video: "GNHUImbT3lM", start: 74, see: {en: "Skis flat and straight along the box", zh: "雪板放平，沿着 box 直滑"}}
+  - {video: "GNHUImbT3lM", start: 167, see: {en: "Both skis across, body over the box", zh: "雪板横着，身体在 box 正上方"}}
+  - {video: "GNHUImbT3lM", start: 201, see: {en: "Feet wide, one arm forward, one back", zh: "双脚分开，双臂一前一后"}}
+  - {video: "GNHUImbT3lM", start: 101, see: {en: "Practice: skis turn one way, chest the other", zh: "练习：雪板转一边，胸口转另一边"}}
+sources:
+  V1: {video: "GNHUImbT3lM"}
+  V2: {video: "zPfJ3W1QVQY"}

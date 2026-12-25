@@ -1,0 +1,24 @@
+title: {en: "Wedge turns", zh: "犁式转弯"}
+about: {en: "Turn left and right while your skis stay in a wedge.", zh: "保持犁式，向左转、向右转。"}
+steps:
+  - {en: "Start in a balanced wedge with your hands in front.", zh: "先做好平稳的犁式，双手放在前面。", src: [V2]}
+  - {en: "Turn both feet and thighs toward the new direction.", zh: "双脚和大腿一起转向新的方向。", src: [V1]}
+  - {en: "Put a little more weight on the outside ski, left when turning right.", zh: "外侧板多承重一点，右转时是左板。", src: [V1]}
+  - {en: "Bend your inside leg and turn it too.", zh: "内侧腿弯一点，也一起转。", src: [V3]}
+  - {en: "Wait and let the turn grow slowly.", zh: "别着急，让弯慢慢转出来。", src: [V1, V2]}
+feel: {en: "You leave smooth, round tracks and your upper body stays calm.", zh: "雪上的弯又圆又顺，上身很稳。"}
+mistakes:
+  - see: {en: "Your tracks look like the letter Z.", zh: "滑出来的线像字母 Z。"}
+    fix: {en: "Turn slowly, and glide a moment between turns.", zh: "慢慢转，两个弯之间先直着滑一小段。"}
+  - see: {en: "Your shoulders twist first.", zh: "肩膀先转过去。"}
+    fix: {en: "Keep your chest calm and turn only your legs.", zh: "胸口保持稳定，只用腿来转。"}
+  - see: {en: "Your inside leg just drags along.", zh: "内侧腿只是被拖着走。"}
+    fix: {en: "Turn it and bend it on purpose.", zh: "主动转内侧腿，也主动弯它。"}
+watch:
+  - {video: "JHlYtZAvXHM", start: 172, see: {en: "Wedge held through the turn, soft knees", zh: "整个弯都保持犁式，膝盖放松"}}
+  - {video: "bEBIAfZ0iW4", start: 138, see: {en: "Quiet upper body, hands forward", zh: "上身稳定，双手在前"}}
+  - {video: "bEBIAfZ0iW4", start: 145, see: {en: "Smooth, round tracks in the snow", zh: "雪上留下又圆又顺的线"}}
+sources:
+  V1: {video: "n-UBie4Ioqo"}
+  V2: {video: "bEBIAfZ0iW4"}
+  V3: {video: "JHlYtZAvXHM"}

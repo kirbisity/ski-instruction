@@ -1,0 +1,25 @@
+title: {en: "Hop turns"}
+about: {en: "Jump and turn your legs while your upper body stays still.", zh: "跳起来转动双腿，上身保持不动。"}
+before: {en: "Wear a helmet and start in boots on flat, non-slip snow. Go steep only when you can side-slip, stop and hold an edge there, with no rocks, trees or cliffs below.", zh: "戴好头盔，先穿雪鞋在平整、不滑的雪地上练。在陡坡上，你要先能横滑降、能停下、能立刃站稳，而且下方没有石头、树和悬崖，才可以跳。"}
+steps:
+  - {en: "Hop in your boots and turn your feet from side to side.", zh: "穿着雪鞋跳，双脚左右转。", src: [V1]}
+  - {en: "Keep your chest facing the same way.", zh: "胸口始终朝同一个方向。", src: [V1]}
+  - {en: "Touch the snow with your pole just as your feet land.", zh: "双脚落地的同时点杖。", src: [V1]}
+  - {en: "Put your skis on, then bend your legs and jump on an easy slope.", zh: "穿上雪板，在缓坡上屈腿再跳起来。", src: [V2, I]}
+  - {en: "Turn your legs in the air and land on your edges.", zh: "在空中转腿，落地时用板刃抓住雪。", src: [V2]}
+feel: {en: "Your chest stays still, and your pole and feet land together.", zh: "胸口不动，点杖和落地同时完成。"}
+mistakes:
+  - see: {en: "Your whole body turns.", zh: "整个身体都跟着转。"}
+    fix: {en: "Put your hands on your head and hop again.", zh: "双手放在头上，再跳一次。"}
+  - see: {en: "Your pole touches after you land.", zh: "脚已经落地了，才点杖。"}
+    fix: {en: "Say \"touch\" out loud as your feet land.", zh: "落地的时候，喊一声“点”。"}
+  - see: {en: "Your skis run away after you land.", zh: "落地后，雪板往前跑。"}
+    fix: {en: "Finish turning your legs before you land.", zh: "落地之前，双腿就要转到位。"}
+watch:
+  - {video: "Y4e1tRkmbPA", start: 35, see: {en: "Legs turned, chest still", zh: "腿在转，胸口不动"}}
+  - {video: "Y4e1tRkmbPA", start: 68, see: {en: "Small wrist move for the pole touch", zh: "手腕轻轻一动，完成点杖"}}
+  - {video: "5cHK3QbPqa4", start: 63, see: {en: "Steep slope: skis level in the air", zh: "陡坡：雪板在空中保持水平"}}
+  - {video: "5cHK3QbPqa4", start: 65, see: {en: "Landed with bent legs, pole down the hill", zh: "落地时屈腿，雪杖点在山下侧"}}
+sources:
+  V1: {video: "Y4e1tRkmbPA"}
+  V2: {video: "5cHK3QbPqa4"}

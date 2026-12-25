@@ -15,7 +15,8 @@ The videos belong to their makers, who have no connection with this project. Eac
 - `content/`: the words of each lesson, in English and Chinese.
 - `course.yaml`: the units, the order of the lessons, and the words on the buttons.
 - `terms.yaml`: Chinese ski terms with their sources. The site uses only the `confirmed` ones and leaves the rest in English.
-- `src/`: the 3D skier (`skier.js`), the move for each lesson (`motions.js`), the workshop scenes (`gear.js`) and the viewer (`stage.js`).
+- `src/`: the 3D skier (`skier.js`), the move for each lesson (`motions.js`), the workshop scenes (`gear.js`), the sky, snow, spray and trees (`scene.js`) and the viewer (`stage.js`).
+- `art/`: scripts that made the pictures in `site/scene/`: the sky with mountains (`panorama.py`) and the snowy firs (`trees.py` in Blender, then `firs.py`).
 - `site/`: styles, page scripts, 3D models, and one picture per lesson.
 - `notes/`: longer research notes behind the lessons. `[V1]` marks a claim from that numbered video, `[D1]` or `[W1]` a document or web page, `[M]` a value read by eye off a video frame, `[I]` general knowledge or an estimate.
 - `docs/`: the finished website. Don't edit it by hand.
@@ -30,6 +31,6 @@ uvx --with pyyaml python build.py
 npm install three@0.186 esbuild && sh build3d.sh
 ```
 
-The 3D models were made for the author's own ski game. The viewer uses [three.js](https://threejs.org) (MIT License).
+The 3D models were made for the author's own ski game. The sky photo (kloofendal_48d_partly_cloudy_puresky), firs (fir_tree_01), snow (snow_02) and wood (brown_planks_03) are from [Poly Haven](https://polyhaven.com), CC0. The viewer uses [three.js](https://threejs.org) (MIT License).
 
 Corrections are welcome, especially from instructors and from Chinese-speaking skiers: please open an issue.

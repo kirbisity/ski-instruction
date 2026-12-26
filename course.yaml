@@ -63,7 +63,7 @@ about:
       - {en: "Claude, an AI made by Anthropic, wrote each lesson in its own words from the videos below. The words were checked against notes from the videos, but mistakes are still possible.", zh: "每节课由 Anthropic 的 AI Claude 根据下面的视频，用自己的话写成。文字已对照资料检查，但仍可能有错。"}
       - {en: "The 3D skier is a teaching drawing, not a recording of a real person. Angles and timing are made clear, not exact.", zh: "3D 滑雪者是教学示意，不是真人动作记录。角度和时机是为了看得清楚，并不精确。"}
       - {en: "The 3D models were made for this project's own ski game. The 3D engine is three.js, used under the MIT License.", zh: "3D 模型来自作者自己的滑雪游戏。3D 引擎是 three.js，采用 MIT 许可证。"}
-      - {en: "The sky photo, the scanned firs, and the snow and wood surfaces are from Poly Haven, free for anyone to use (CC0). The mountains are computer-made, not a real place.", zh: "天空照片、扫描冷杉、雪面和木纹来自 Poly Haven，可自由使用（CC0）。远处的山是电脑生成的，不是真实地点。"}
+      - {en: "The sky photo, the scanned firs, and the snow and wood surfaces are from Poly Haven, free for anyone to use (CC0). The rock surface is from ambientCG, also CC0. The mountains are computer-made, not a real place.", zh: "天空照片、扫描冷杉、雪面和木纹来自 Poly Haven，可自由使用（CC0）。岩石表面来自 ambientCG，同样是 CC0。远处的山是电脑生成的，不是真实地点。"}
   - name: {en: About the Chinese pages, zh: 关于中文}
     text:
       - {en: "A Chinese ski term is used only when at least two sources agree on it. The other names stay in English.", zh: "滑雪术语只有在至少两个来源一致时才用中文，其他名称保留英文。"}

@@ -4,6 +4,7 @@
 // Body frame: f forward, u up, r the skier's right; r = f x u.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 const { cos, sin, atan2, sqrt, min, max, abs, PI } = Math;
@@ -160,6 +161,9 @@ const FINISH = {
   TopSheet_SL: { clearcoat: .25, clearcoatRoughness: .3, specularIntensity: .5, paint: `{ float z=vRest.z, w=smoothstep(.0,.004,abs(z+vRest.x*2.2-.44)-.05)*smoothstep(.0,.004,abs(z+vRest.x*2.2+.46)-.035); float tip=smoothstep(.62,.624,z+abs(vRest.x)*1.5); vec3 c=diffuseColor.rgb; c=mix(vec3(.86,.87,.88),c,w); c=mix(c,vec3(.012,.014,.02),tip); c=mix(c,vec3(.012,.014,.02),1.-smoothstep(.0,.004,abs(abs(z+vRest.x*2.2-.44)-.066)-.006)); diffuseColor.rgb=c; }` },
 };
 
+// broken grey shapes on the trousers
+const CAMO = '{ vec3 q=vRest*vec3(17.,11.,17.); float a=n3(q+n3(q*2.3)*1.4), b=n3(q*1.4+19.+n3(q*3.1)*1.1); vec3 c=vec3(.085,.095,.115); c=mix(c,vec3(.21,.225,.25),smoothstep(.50,.53,a)); c=mix(c,vec3(.024,.027,.034),smoothstep(.56,.59,b)); c=mix(c,vec3(.36,.375,.40),smoothstep(.70,.73,a)); diffuseColor.rgb*=c; }';
+
 /** A soft tube through rings of [point, radius across, radius deep]; rebuilt every frame. */
 class Tube {
   constructor(rings, material, sides = 18, long = .9) {
@@ -215,15 +219,15 @@ const paint = (root, colours) => root.traverse(o => {
 
 const DARK = '#1b2230', STEEL = ['#c9ced6', .3, .9];
 const KIT = {
-  jacket_main: ['#1a5fc4', .7], jacket_accent: ['#12336f', .7], jacket_trim: [DARK, .7], jacket_lining: ['#0b2b66', .9],
-  helmet_shell: ['#e9ecf0', .42], helmet_trim: ['#dfe4ec', .5], helmet_vent: '#2a3140', helmet_pad: '#39414f', helmet_strap: DARK,
-  goggle_frame: DARK, goggle_lens: ['#c8641a', .06, .9], goggle_strap: '#c8102e',
-  boot_shell: ['#dfe3e8', .38], boot_cuff: ['#c8102e', .4], boot_sole: DARK, boot_buckle: STEEL, boot_strap: DARK, boot_liner: '#2a3140', boot_tongue: '#2a3140',
+  jacket_main: ['#b9730a', .78], jacket_accent: ['#a26206', .78], jacket_trim: [DARK, .7], jacket_lining: ['#6b430a', .9],
+  helmet_shell: ['#1f6b3c', .4], helmet_trim: ['#174f2d', .5], helmet_vent: '#2a3140', helmet_pad: '#39414f', helmet_strap: DARK,
+  goggle_frame: DARK, goggle_lens: ['#c8641a', .06, .9], goggle_strap: '#11161f',
+  boot_shell: ['#23272e', .4], boot_cuff: ['#c9c51c', .4], boot_sole: DARK, boot_buckle: STEEL, boot_strap: DARK, boot_liner: '#2a3140', boot_tongue: '#2a3140',
   binding_plate: '#2a3140', binding_housing: ['#20283a', .5], binding_metal: STEEL, binding_brake: DARK, binding_accent: '#c8102e',
   pole_grip: DARK, pole_shaft: ['#aeb7c4', .35, .7], pole_basket: '#c8102e', pole_tip: STEEL,
-  TopSheet_SL: ['#c8102e', .5], Base: [DARK, .35], Edge: STEEL, Sidewall: '#20283a',
+  TopSheet_SL: ['#173a7a', .5], Base: [DARK, .35], Edge: STEEL, Sidewall: '#20283a',
 };
-export const WRONG = { jacket_main: '#e2493b', jacket_accent: '#9c1f18', jacket_lining: '#6d1510' };
+export const WRONG = { jacket_main: '#c40d1c', jacket_accent: '#8f0a16', jacket_lining: '#6d1510' };
 
 export class Skier {
   static async load(base) { return new Skier(await load(base, PARTS)); }
@@ -261,10 +265,10 @@ export class Skier {
     this.skis = skinned('ski', 2);
     [this.jacket] = skinned('jacket', 1);
 
-    const trousers = cloth('#3b414d', { folds: .0022, attribute: 'rest', paint: '{ float q=vRest.y/.9, s=atan(vRest.z,vRest.x); diffuseColor.rgb*=mix(1.,.55,smoothstep(.885,.89,q)); diffuseColor.rgb*=1.-.45*(1.-smoothstep(.02,.05,abs(abs(s)-.02))); }' });
+    const trousers = cloth('#ffffff', { folds: .0022, attribute: 'rest', paint: CAMO + '{ float q=vRest.y/.9, s=atan(vRest.z,vRest.x); diffuseColor.rgb*=mix(1.,.55,smoothstep(.885,.89,q)); diffuseColor.rgb*=1.-.45*(1.-smoothstep(.02,.05,abs(abs(s)-.02))); }' });
     const skinTone = textured(new THREE.MeshPhysicalMaterial({ color: '#c08663', roughness: .55, sheen: .3, sheenColor: new THREE.Color('#d8765a') }), { folds: .0002, weave: 0 }), buff = cloth('#141b2b', { folds: .003, attribute: 'rest' }, .9), chinCloth = cloth('#141b2b', { folds: .0 }, .9);
     const glove = cloth('#1c2027', { folds: .0012, weave: .00003 }, .6), gauntlet = cloth('#1c2027', { folds: .002, attribute: 'rest' }, .7);
-    this.legs = [0, 1].map(() => new Tube(64, trousers, 36)); this.seat = new Tube(9, cloth('#3b414d', { folds: .003, attribute: 'rest' }), 32, .3);
+    this.legs = [0, 1].map(() => new Tube(64, trousers, 36)); this.seat = new Tube(9, cloth('#ffffff', { folds: .003, attribute: 'rest', paint: CAMO }), 32, .3);
     this.scarf = new Tube(6, buff);
     g.add(...this.legs.map(l => l.mesh), this.seat.mesh, this.scarf.mesh);
     const ball = (sx, sy, sz, m) => { const o = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), m); o.scale.set(sx, sy, sz); o.castShadow = true; return o; };
@@ -278,6 +282,11 @@ export class Skier {
       for (let n = 0; n < 4; n++) { const finger = new THREE.Mesh(new THREE.TorusGeometry(.0275, .0128 - .0008 * abs(n - 1.3), 10, 18, PI * 1.55).rotateX(PI / 2), glove); finger.position.set(.004, .023 - n * .0215, 0); finger.rotation.y = -2.4; finger.castShadow = true; h.add(finger); }
       h.add(fist, thumb); h.matrixAutoUpdate = false; g.add(h); return h;
     });
+    // backpack: x forward, y up the back
+    const pack = cloth('#2b3957', { folds: .004 }, .8), trim = cloth('#0f141d', { folds: .001 }, .8), soft = (x, y, z, w, h, d, m, r = .035) => { const o = new THREE.Mesh(new RoundedBoxGeometry(d, h, w, 5, r), m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; return o; };
+    this.pack = new THREE.Group(); this.pack.matrixAutoUpdate = false; g.add(this.pack);
+    this.pack.add(soft(0, 0, 0, .26, .41, .14, pack, .065), soft(-.05, -.06, 0, .20, .21, .10, pack, .05), soft(-.098, .0, 0, .14, .008, .010, trim, .004), soft(-.035, .13, 0, .22, .13, .12, pack, .055), ...[-.085, .085].map(z => soft(-.05, -.02, z, .018, .36, .10, trim, .008)));
+    this.straps = [0, 1].map(() => { const t = new Tube(14, trim, 8, .5); g.add(t.mesh); return t; });
     this.cuffsGlove = [0, 1].map(() => { const t = new Tube(4, gauntlet, 18, .12); g.add(t.mesh); return t; });
     this.colours = { right: KIT, wrong: { ...KIT, ...WRONG } };
   }
@@ -325,6 +334,8 @@ export class Skier {
     const spine = matrix(spineAt, T);
     moved(this.jacket.bones.spine, spine, [0, .954, 0]);
     moved(this.jacket.bones.neck, spine, [0, .954, 0]);
+    put(this.pack, matrix(at(k.waist, T, -.215, .25, 0), T));
+    this.straps.forEach((strap, i) => { const z = i ? 1 : -1; strap.set([[-.15, .40, .08], [-.10, .475, .085], [-.03, .505, .092], [.04, .49, .10], [.10, .44, .11], [.145, .37, .118], [.165, .29, .125], [.16, .21, .135], [.13, .14, .15], [.08, .10, .165], [.02, .08, .172], [-.05, .07, .165], [-.12, .07, .14], [-.18, .08, .10]].map(([x, y, w]) => [at(k.waist, T, x, y, z * w), .02, .006]), T.r); });
     k.arms.forEach((arm, i) => {
       const side = i ? 1 : -1, n = i ? 'r' : 'l';
       // rest arm: 25 degrees out from straight down

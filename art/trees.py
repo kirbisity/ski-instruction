@@ -4,7 +4,7 @@ PLANTS_FOLDER holds Poly Haven's fir_tree_01 (CC0) as prepared for the author's 
 import bpy, sys, struct, math, numpy as np, os
 src, out, *more = sys.argv[sys.argv.index('--') + 1:]
 which = more[0] if more else 'abc'; H = int(more[1]) if len(more) > 1 else 768
-SUN = (math.radians(38), math.radians(26.6))   # height, and turn from +x towards downhill
+SUN = (math.radians(19), math.radians(62))   # height, and turn from +x towards downhill
 bpy.ops.wm.read_factory_settings(use_empty=True)
 S = bpy.context.scene
 
@@ -30,7 +30,7 @@ def material(name, diff, snow):
     L.new(mix.outputs[2], b.inputs['Base Color']); b.inputs['Roughness'].default_value = .8
     return m
 
-sun = bpy.data.objects.new('sun', bpy.data.lights.new('sun', 'SUN')); S.collection.objects.link(sun); sun.data.energy = 4.2; sun.data.angle = .01; sun.data.color = (1, .94, .86)
+sun = bpy.data.objects.new('sun', bpy.data.lights.new('sun', 'SUN')); S.collection.objects.link(sun); sun.data.energy = 5.2; sun.data.angle = .01; sun.data.color = (1, .90, .76)
 h, a = SUN; d = np.array([math.cos(h) * math.cos(a), -math.cos(h) * math.sin(a), math.sin(h)])
 from mathutils import Vector
 sun.rotation_euler = Vector(d).to_track_quat('Z', 'Y').to_euler()

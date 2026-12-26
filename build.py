@@ -129,7 +129,7 @@ def lesson_page(p, k):
 def home_page(p):
     units = "".join(f'<section class="unit" id="unit-{i}"><h2><b>{i}</b>{p.say(u["name"])}</h2><p>{p.say(u["goal"])}</p><ul class="cards">{"".join(map(p.card, u["lessons"]))}</ul></section>' for i, u in enumerate(UNITS, 1))
     jump = "".join(f'<a href="#unit-{i}"><b>{i}</b>{p.say(u["name"])}</a>' for i, u in enumerate(UNITS, 1))
-    body = f"""<main><div id="hero">{p.stage('carving', True)}<div class="in"><h1>{p.w('headline')}</h1><p>{p.w('intro', n=len(ORDER))}</p>
+    body = f"""<main><div id="hero">{p.stage('line-choice-vision', True)}<div class="in"><h1>{p.w('headline')}</h1><p>{p.w('intro', n=len(ORDER))}</p>
 <p class="start"><a class="go" id="start" href="{ORDER[0]}/" data-on="{p.w('continue')}">{p.w('start')}</a><a href="fix/">{p.w('fix')}</a></p></div></div>
 <div class="in" id="lessons"><div id="tools"><input id="find" type="search" placeholder="{p.w('search')}" aria-label="{p.w('search')}"><p id="count" data-text="{p.w('count')}"></p></div>
 <nav id="jump" aria-label="{p.w('units')}">{jump}</nav><p id="none" hidden>{p.w('none')}</p>{units}</div></main>"""
